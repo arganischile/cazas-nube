@@ -1320,6 +1320,20 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Colección de planos y diseños de muebles de carpintería (PDF) — Artur Lima MX · `oficios-tecnicos-manuales-mx` · 2026-11-28 · sesión MX (tarde)
+- **Qué es:** colección de planos/diseños para fabricar muebles de madera («Mira los planos», «Crea tus muebles», «Solicita/Pide tu colección», «Accede al material»), moneda USD; formato y precio no visibles por API (el cierre parece ser por solicitud/WhatsApp).
+- **Por qué es ganador:** cohorte 7+ **24 / 37** en MX (conteo exacto, < 50), un solo page_id, 9 fechas de creación distintas (10-16 → 11-28), máx. ≈ 43 d, ads creados hoy y el 11-27 (operador vivo); sin ficha ni tarjeta previas. Mismo molde ya probado en IT (MrGeppetto 34/34, «100+ progetti a €27») y RO (Liveno).
+- **Qué hacer:** modelar «+N planos de muebles en PDF con medidas» llevándolo a **FR** (0 operadores con `plans meubles bois pdf menuiserie`) y a **BR** (solo parmagnani_serralheria con 1 ad, «20 projetos de móveis industriais em PDF»); IT/RO ya tienen jugadores. Ángulo: colección a ticket mínimo, PDF con lista de materiales y cortes. Flag: el page_name es un nombre de persona (sin cara visible en títulos): confirmar en la PC que no es marca personal.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1105381259334549>
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (formato, precio, escalera n/e). Snapshot: https://www.facebook.com/ads/library/?id=1619567792815574
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 · escalera n/e · Decisión: —
+
+**Señales del día MX 2026-11-28 (tarde)**
+- EduTec Academy (480588345147390): 13/27 con 7+ d (MXN, «⭐ 5/5» sin producto en el título + lote de hoy de una app de comida mexicana): producto no identificable por API; verificar en la PC qué vende.
+- Carlos Medina (570406022821396): 0/50 piso (189 est., USD, «Curso Inverter» / «Cámaras frigoríficas» / «Curso en Videos», todo ≤ 3 d): nombre de persona, re-medir ~12-03.
+- Diagnostico Express (1372065712666261): 0/7 (USD, «Una falla por página, en tu celular», «+120 diagnósticos de aire split», ≤ 3 d); Taller del Electricista (1435714826302093): 0/9, todo de hoy (BRL, «Manual del Electricista Residencial»).
+- Oficio Visual 0/1 (soldadura + 3 bonos), Academ Solaris 2 ads (+1000 planos de fabricación $99, 25 d), EducaTech 2 ads (+130 manuales $99 MXN): sin cohorte.
+
 ### 🎯 «Aprende a usar tu péndulo en 7 días» (guía/mini-curso de péndulo) — Regarte MX · `esoterismo-pendulo-regarte-mx` · 2026-11-28 · sesión MX
 - **Qué es:** guía o mini-curso para aprender a usar el péndulo en 7 días (esoterismo/espiritualidad), moneda USD; formato (PDF/video) y precio no visibles por API. Un solo creativo-título repetido en todos los ads.
 - **Por qué es ganador:** cohorte 7+ **≥ 14 / 108 est.** en MX (piso: 14 ads creados 11-19, 11-20 y 11-21 a 7,3-9,5 d aparecen en la tanda de 50; por diferencia con los 44 más nuevos serían ≈ 64), un solo page_id con nombre de marca y sin cara · ≥ 8 fechas de creación distintas entre 11-19 y 11-27, el más nuevo con 1,3 d (operador vivo) · sin ficha ni tarjeta previas.

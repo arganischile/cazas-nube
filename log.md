@@ -277,3 +277,5 @@
 ## [2026-11-28] caza-auto | IT B perforar catechismo-kit-emilia-zabala-it (tarde) → 0 candidatos a bandeja
 ## [2026-11-28] caza-auto | FR B svg-cricut-makes-fr (tarde) → 0 candidatos a bandeja
 ## [2026-11-28] caza-auto | RO B perforar atlas-psicoterapia-ro (tarde) → 0 candidatos a bandeja
+
+## [2026-11-28] caza-auto | MX B oficios-tecnicos-manuales-mx (tarde) → 1 candidatos a bandeja
