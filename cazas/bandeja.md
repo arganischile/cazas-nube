@@ -422,6 +422,8 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-11-28 (tarde, modo B catechismo-kit): nada que pase la vara que no tenga ya tarjeta; se barrió Emilia Zabala 16/19 (señal, ya con tarjeta del 11-23; SKU nuevo «700 attività cattoliche» desde hoy), Granello di Senape 0/15 (≤3,9 d; €7,90 «30 incontri» + Avvento; re-medir ~12-01/03), clones apagados (Mariana Williams, Prima la Storia, Catechesi 360, Percorso di Catechesi, Laura Mendonça) y FR/RO catequesis = 0. Señal BR fuera de mercado: Cantinho aprenda mais 16/16 «catequese pronta R$ 9,90». Evidencia: API; snapshot y embudo no verificados desde la nube. Informe: `RAW/cazas-auto/2026-11-28-it-B-catechismo-kit-emilia-zabala-it-tarde.md`
+
 ### 🎯 «520 mappe mentali · dall'A1 al C2» — mapas mentales de idiomas en PDF (€12,90) — Lingua Chiara IT · `mappe-mentali-lingue-it` · 2026-11-28 · sesión IT
 - **Qué es:** pack de 520 mapas mentales para aprender idiomas (inglés, español, francés) de A1 a C2 + 5 bonus; €12,90 pago único, acceso inmediato (por títulos de los ads); formato probable PDF/imágenes, no visible por API.
 - **Por qué es ganador:** cohorte 7+ **29 / ≥50 activos** en IT (tanda inglés 11-20) + ≥26 de la tanda español 11-19 · un solo page_id (p. 1034177656443347) · creativos desde 11-03, tandas 11-10, 11-19, 11-20 y 11-27 (≥5 fechas, operador vivo ≥25 d) · marca de nicho sin cara · mismo molde en 3 idiomas (inglés, español, «Mappa del Francese™»).
