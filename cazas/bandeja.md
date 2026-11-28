@@ -1641,6 +1641,11 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-11-28 (tarde): nada que pase la vara; se barrió contabilidad/gestión (declaración de renta, nómina excel, kit de nómina, flujo de caja, libro contable, presupuesto familiar, cotizaciones, inventario, control de gastos) + 12 conteos por page_id.
+**Señales del día CO (tarde, cuadernos-contabilidad-atril-co)**
+- Edwindigital (p. 630965730107298) 26/26 con 7+ d, packs Excel finanzas PEN/USD $6, pero ningún ad < 49 d: posible zombi (re-medir ~12-05). Finanzas personales (p. 456320050908004) 10/10 COP, más nuevo 45 d: posible zombi, producto sin verificar.
+- Mis Finanzas Pro (BRL, 4/13; 8 ads de las últimas 24 h) y Mateo Rivas (4/8) = mismo molde Excel finanzas de negocio; re-medir ~12-05. Cuánto Gano Deals: «Kit de nómina $20.930» BF, 2 ads ≈ 2,7 d.
+
 CO 2026-11-28: nada que pase la vara; se barrió fichas de fotografía con celular (retratos, mascotas, producto, edición, viaje, pareja/bodas) + cruce BR/FR/RO/IT.
 **Señales del día CO**
 - Fichas Foto Pro 26/26 estable (ya con tarjeta del 11-20); clones nuevos de hoy todos ≤ 4,6 d: Disparo Claro ≈17 ads, Clara Montes «130 atajos» 5, Fotografía Resuelta 4, Modo M 1/4 (re-medir ~12-02).
