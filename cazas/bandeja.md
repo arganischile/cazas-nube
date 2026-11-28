@@ -1093,6 +1093,9 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-11-28 (tarde): nada que pase la vara; se barrió atlas psihoterapie (0), atlas vizual nutriție (0), stomatologie ghid ilustrat (0), TCC exerciții PDF (0), kinetoterapie ghid PDF (0), ghid nutriție PDF, psihologie fișe, fișe terapie PDF, fișe TCC (ALL), fișe ilustrate + cruce IT/FR/PT/BR y 8 conteos por page_id. Informe: `RAW/cazas-auto/2026-11-28-ro-B-atlas-psicoterapia-ro-tarde.md`. Evidencia: API; snapshot y embudo no verificados desde la nube.
+Señales del día RO: Atlas Terapeutic Vizual ≥36/50 piso (ya tiene tarjeta, sigue); red «90 fișe TCC» RO (Bussola TCC, TCC Gata, Avenlo, Κάρτες Παθολογίας, Med Atlas, Nova Kits) con 0 activos → cementerio/churn; Ședința Pregătită 4/4 de ≤3,5 d (EUR, «90 fișe TCC scrise direct în română») → re-medir ~12-03; MyoPlanches y KayakFiches (SKU «fișe ilustrate», 1 ad de hoy c/u, USD) aparecen hoy; NeuroKit Clínico en RO = 10 activos pero con creativos FR/PT (ya tarjeta FR).
+
 RO 2026-11-28 (mañana): nada que pase la vara; se midieron por page_id Rowan House Press 8/23, Crearis Digital 4/12, Kit Online 8/48 (multilingüe), Atlas Terapeutic Vizual 37/50 piso (ya tiene tarjeta), Nova Skills 0/4, Edulabs 5/15. Informe: `RAW/cazas-auto/2026-11-28-ro-C-operadores-ro.md`. Evidencia: API; snapshot y embudo no verificados desde la nube.
 Señales del día RO: Rowan House Press 15 ads de 11-23/24 cruzan 7 d ~11-30/12-01 → re-medir 12-02, podría llegar a ≥20; Crearis Digital 12 activos, 8 cruzan 7 d hasta 12-03 (techo ≈12) → re-medir 12-03; Nova Skills apagó su biblioteca (32→4 activos): la tarjeta del 11-26 pierde fuerza; Edulabs lanzó oferta Black Friday (5 ads del 11-27).
 
