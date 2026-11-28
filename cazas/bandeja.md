@@ -1874,6 +1874,24 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Planner digital 2027 para tablet — Planner Lovers EEUU · `planners-digitales-goodnotes-planner-lovers-us` · 2026-11-28 · sesión EU
+- **Qué es:** planner digital hipervinculado 2027 para tablet (iPad/GoodNotes), copy en español, 45 portadas, «un solo planner»; precio no visible (USD).
+- **Por qué es ganador:** cohorte 15/17 con 7+ d · ad más viejo ≈ 31 d · 3 fechas de creación, 1 ad creado hace ~4 d (operador vivo) · página de marca sin persona · mismo molde que RMKLY/Methodyco en otro hardware.
+- **Qué hacer:** modelar tal cual (planner PDF hipervinculado por año, pack de portadas) · destino sugerido BR o PT (planner digital 2027 en portugués) y IT/FR · ángulo «del papel a la tablet», «paga una vez, sirve todos los años».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=128972030308501>
+- **Landing:** no disponible (sin URL en el copy; embudo no verificado desde la nube: verificar en la PC antes de decidir).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EU (tarde) 2026-11-28**
+- RMKLY (p. 468755899654132, tarjeta 11-23): ≥16/50 piso con 7+ d (est. 108); tanda de «Black Friday 30 %» de hoy.
+- MäksēLife (p. 386168148605388): 31/50 piso con 7+ d (est. 157) pero una sola fecha de creación (tanda única, ≈ 7,4 d): posible zombi, sin tarjeta; re-medir ~12-02.
+- Simple Planner Co (p. 696596030198103): 11/15 con 7+ d, planners GoodNotes temáticos (Stardew Valley) USD ≈ 5,79: nicho de gamers; observar.
+- Methodyco: 0/50 (tandas ≤ 2,5 d), «Kindle Scribe» incluido; re-medir ~12-05.
+- Cementerio (solo ALL): Organized Me 41/41 (AUD, 221 d), «student digital notes template» y «bullet journal digital template» dan 0 en ACTIVE.
+- Pendientes de medir: EaseUp Planners 5/5 y 8/8 (ADHD/hyperlinked), My Digital Prayers 6/6 (1 fecha), Ultimate Life OS 3/3.
+
+
 EU 2026-11-28 (mañana): nada que pase la vara; se re-midieron 10 operadores US (Digital Accademy, Realifestation, Bop Jazz, Amen Core, Mapa do Inglês, RMKLY, Methodyco, Fenix Library, Session Ready, Emily D), todos ya con tarjeta o con cohorte 0.
 
 **Señales del día EU (mañana) 2026-11-28**
