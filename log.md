@@ -273,3 +273,4 @@
 ## [2026-11-28] caza-auto | MX A huella → 1 candidatos a bandeja
 ## [2026-11-28] caza-auto | CO B fichas-fotografia-celular-co → 0 candidatos a bandeja
 ## [2026-11-28] caza-auto | EU B templates-remarkable-rmkly-us → 1 candidatos a bandeja
+## [2026-11-28] caza-auto | BR B perforar manuais-visuais-oficios-ideias-praticas-br (tarde) → 1 candidatos a bandeja

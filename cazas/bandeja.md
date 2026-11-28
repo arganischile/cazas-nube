@@ -26,6 +26,22 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «120 fichas de códigos OBD2» por US$ 5,90 — Diagnóstico Certo BR/IT/FR/PT · `fichas-diagnostico-obd2-diagnostico-certo-br` · 2026-11-28 (tarde) · sesión BR
+- **Qué es:** fichas imprimibles de diagnóstico por código de falla para mecánicos («120 fichas de códigos OBD2», variantes diésel/transmisión/U-code/lavadoras), US$ 4,90-5,90 y pack con 4 bonos a US$ 9,90 (€ 5,90 en IT/FR); formato probable PDF, entrega no verificada.
+- **Por qué es ganador:** cohorte 7+ **≥ 25 / 91** en BR (búsqueda angosta: 25 de 40 ads con 7+ d, el más viejo ≈ 15 d; piso) y ≥ 27 / 74 IT, ≥ 23 / 62 FR · un solo page_id, ≥ 12 fechas de creación, ads creados hoy (operador vivo) · sin marca personal · **ojo:** creativos en ES/EN/IT/FR, ninguno en portugués: el alcance en BR puede ser incidental (mismos ad_id en BR/PT/IT/FR/RO); su clon en portugués «Peça Certa · App para Mecânicos» (R$ 27, 300 fichas) tiene 0/6 con 7+ d (lanzado el 11-26).
+- **Qué hacer:** modelar «120 fichas de diagnóstico por código» (mecánica general, diésel, transmisión) en el idioma local · destino sugerido: Portugal, Rumania (el operador ya corre IT y FR en su idioma, con 62-74 ads) · ángulo: «una ficha por cada código: qué revisar antes de cambiar la pieza» + bonos; en Brasil, esperar a que Peça Certa muestre cohorte (re-medir ~12-05).
+- **Ads Library:** BR <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1298250496706583> · IT <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1298250496706583> · FR <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1298250496706583>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC antes de decidir.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-11-28-br-B-manuais-visuais-oficios-ideias-praticas-br-tarde.md`
+
+**Señales del día BR (2026-11-28, tarde, B perforar):**
+- Ideias Práticas (1456766554178326): ≥ 34 con 7+ d en los 50 visibles de 56 (Gestor de Frota 10 a R$ 47,90, Soldador 7, Costura 9, Fôrma 6, Solar 4): sigue vivo y crece; ya tiene tarjeta.
+- Método Eletricista Pro (1150716634782598): 14/29 con 7+ d (11-26: 14/26), estable; ya tiene tarjeta. Copia en el mismo molde: André Eletricista (1427401663792972) 0/8 («30 mapas e 40 guias visuais», R$ 19,90, todo de hoy).
+- Refrigeración visual (nodo nuevo): Rotinavia 0/3, Mapa do Técnico 0/9 (diagnóstico visual split/inverter), Refrigera Sys 0/1 (70 mapas), Vendas online 2/2 (50 mapas); todos < 10 d.
+- Gurgel dos Santos «30 mapas + 40 guias € 5,90» PT: 9 ads (11-10 a 11-17) ya apagados: PT intentado, cementerio.
+- Atlas Digital (1342175415650748): 4/17 con 7+ d (diagramas bomba com boia); Ferramentas do Técnico 0/5.
+
 ### 🎯 Fábrica «+100 mapas/guias visuais em PDF» multi-SKU — Tudo sobre unhas BR · `fabrica-100-mapas-guias-visuais-tudo-sobre-unhas-br` · 2026-11-28 (mañana) · sesión BR
 - **Qué es:** página con nombre ajeno (manicura) que corre una fábrica de packs «100 mapas / guias / protocolos visuais» en PDF por tema (Excel, desenho mecânico, direito, implantodontia, CFTV, APH, estrias, piercing, moldes de caixas, tabuada…), BRL; precio y entrega no verificados.
 - **Por qué es ganador:** cohorte 7+ **≥ 22 / 105** activos de un solo page_id (piso: 7 visibles en la lista general + 15 más que salen con `search_terms` `guia`/`moldes` + page_ids; el resto no se ve por el tope de 50) · ≥ 10 fechas de creación, el más viejo ≈ 96 d, tanda nueva de ≈ 0,8 d (operador vivo) · ojo: ningún SKU suelto pasa de 6 ads con 7+ d; el volumen es del operador, no de un producto.
