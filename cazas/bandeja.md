@@ -711,6 +711,14 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+FR 2026-11-28 (tarde): nada que pase la vara; se barrió fichiers SVG Cricut, guides visuels Cricut, fichiers découpe laser, modèles laser bois, sublimation designs PNG, projets Cricut débutant, stickers imprimables, fichiers STL impression 3D, motifs broderie machine, papercraft patron pdf (ALL), Cricut + 9 conteos por page_id. Informe: `RAW/cazas-auto/2026-11-28-fr-B-svg-cricut-makes-fr-tarde.md`
+
+**Señales del día FR (2026-11-28 tarde):**
+- Emily Makes (969941379528103): 12/12 con 7+ d, pero todo de una sola tanda del 11-09 (BF -70 %, ≈ 19 d); ya tiene tarjeta del 11-19. Anna Makes (930545303483240) baja a 6/6 (era 24/24).
+- Inspiracion Studio (1096725376864125): «Plus de 130 guides visuels pour Cricut Design Space» 6/12 con 7+ d, 6 fechas, ALL 98, opera hace ≈ 94 d sin pasar de ~12 activos; molde gemelo en IT: Creative Factory (883400961532439, «Oltre 130 guide visive»), para la sesión IT. Re-medir ~12-03.
+- Trenly Group (604874792719971): «+150 guides visuels pour Inkscape et Ink/Stitch» 6/14 (4 en francés); L'Atelier des Makers (783381314854304): bibliotecas STL y patrones 6/15, la tanda del 11-23 cruza 7 d ~11-30.
+- Lanzamientos sin cohorte: La bibliothèque de découpe laser 0/15 («3 000 projets», 11-24/26), CutVault PRO 0/4, Les brodeuses 1/8 (motifs broderie machine, 49 € pago único, EUR); re-medir ~12-03.
+
 ### 🎯 Fiches de revisión IFSI (estudiantes de enfermería) — SkillNova FR · `fiches-ifsi-skillnova-fr` (nodo nuevo, hijo de `psicopatologia-fichas-visuales-fr`) · 2026-11-28 · sesión FR
 - **Qué es:** fiches de colores para estudiantes de enfermería (IFSI), por las 15 UE del référentiel y de S1 a S6: «une maladie = une page», 130 fiches de pathologies, pharmacologie y calculs de doses, cas cliniques corrigés. Ángulos: «Prête pour tes partiels ?» y regalo («le cadeau qu'elle va vraiment utiliser»). El precio y el formato no se ven por API.
 - **Por qué es ganador:** 11/16 ads activos en FR con 7+ d, todos de un solo page_id (10 de la tanda 11-16 con el mismo molde «Prête pour tes partiels ?» y 1 del 11-20). El ad más viejo tiene ≈ 11 d. Hay 5 ads nuevos de hoy y 46 en ALL. El operador está vivo: corre tandas desde el 11-13 y apaga las que no rinden. Es una fábrica sin cara (MXN) que también testeó patchwork y ABA en FR y conservó solo IFSI. Hay más operadores con el mismo molde, pero ninguno con cohorte (PathoFiches 0/4, PharmaFiches 4/4, Kit Online).
