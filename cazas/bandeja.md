@@ -711,6 +711,8 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+FR 2026-11-29 (tarde): lint de la cola (domingo), repetido; nada que pase la vara; sin búsquedas.
+
 FR 2026-11-29 (domingo): lint de la cola, sin búsquedas; nada que pase la vara. Re-mediciones FR vencidas para el C del lunes: Boîte à Ressources Neuro, Belle Plume, Atelier Visuel, Mémofiches, EDT Labs, Nodivra, Fenix Library, Hugo Jean, Maestra Elena.
 
 FR 2026-11-28 (tarde): nada que pase la vara; se barrió fichiers SVG Cricut, guides visuels Cricut, fichiers découpe laser, modèles laser bois, sublimation designs PNG, projets Cricut débutant, stickers imprimables, fichiers STL impression 3D, motifs broderie machine, papercraft patron pdf (ALL), Cricut + 9 conteos por page_id. Informe: `RAW/cazas-auto/2026-11-28-fr-B-svg-cricut-makes-fr-tarde.md`
