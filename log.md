@@ -283,3 +283,4 @@
 ## [2026-11-28] caza-auto | CO B perforar cuadernos-contabilidad-atril-co (tarde) → 0 candidatos a bandeja
 
 ## [2026-11-29] caza-auto | EU lint de la cola (domingo) → 0 candidatos a bandeja
+## [2026-11-29] caza-auto | BR lint de la cola (domingo) → 0 candidatos a bandeja
