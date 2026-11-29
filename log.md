@@ -304,3 +304,5 @@
 ## [2026-11-29] caza-auto | RO lint de la cola (domingo tarde) → 0 candidatos a bandeja
 
 ## [2026-11-29] caza-auto | MX lint de la cola (domingo tarde) → 0 candidatos a bandeja
+
+## [2026-11-29] caza-auto | CO lint de la cola (domingo tarde) → 0 candidatos a bandeja
