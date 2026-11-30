@@ -1766,6 +1766,13 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-11-30 (tarde): nada que pase la vara; se barrió teoría del piano en colores, piano desde cero pdf, teoría musical guía visual, escalas y acordes piano colores (CO) y 3 page_ids con 0 ads activos.
+**Señales del día CO (tarde, B piano-teoria-visual-prisma)**
+- ModStudy (p. 639333009273729): 32/32 con 7+ d por creación (tandas 11-16 a 11-23; «192 acordes dibujados sobre las teclas», «Una regla para los 12 tonos»; USD) pero 0 ACTIVE hoy; no estaba en el repo; re-medir ~12-04.
+- La Biblia del Piano / Arthur Moreira (p. 1355338791004082): ≥50/50 piso (132 est., 10-31 a 11-14, «¿Ya es tarde para el piano?»), 0 ACTIVE; página renombrada a persona (juzgar marca personal en la PC).
+- Prisma Piano (p. 1437920272732095): 35/40 por creación (revivió 11-23/29), 0 ACTIVE hoy; mismo molde piano en colores / sin partitura.
+- Destino: RO sin ads de piano visual (0); IT/FR ya tienen Acordes en Claro y Douglas Fenwick; BR DaCapo Digital Natal.
+
 CO 2026-11-30 (mañana): nada que pase la vara; se midieron 16 operadores por page_id (modo C), todo lo que cruza 10 ya tiene tarjeta.
 **Señales del día CO (mañana, operadores)**
 - Mini Genios (p. 739087692611672): 29/32 con 7+ d (tanda «+1000 ebooks vendidos», oferta sin identificar; ad nuevo hoy) + SKU kinusaiga US$12 ya con ads de 11-22/25 pasando 7 d; verificar en la PC qué vende el ebook; re-medir ~12-04.
