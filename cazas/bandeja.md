@@ -445,6 +445,31 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+465 Esercizi di Calcio in Video · 5 €» — biblioteca de ejercicios de fútbol en video — Julien Mercier IT · `video-esercizi-calcio-it` (nodo hijo de allenamenti-calcio-sedute-it) · 2026-11-30 (tarde) · sesión IT
+- **Qué es:** biblioteca de 465+ ejercicios de fútbol en video para entrenadores y padres, «non è un PDF», ticket 5 € (por el título de los ads); USD; plataforma de entrega y precio final no visibles por API. Resto de los ads con título de prueba social «⭐⭐⭐⭐⭐ (4,9/5)».
+- **Por qué es ganador:** cohorte 7+ **40 / 50 activos** en IT (piso; est. 165) · un solo page_id (p. 1166635379877274) · creaciones desde 11-02 con ≥ 10 tandas (11-04, 11-08, 11-12, 11-15, 11-17, 11-20, 11-22, 11-24, 11-26, 11-27) y 3 ads de hoy → operador vivo, ≥ 3 semanas · FR y PT sin competidor (0), RO solo escuelas.
+- **Qué hacer:** verificar en la PC embudo, plataforma, precio y **marca personal (nombre de página = persona; los títulos no muestran cara)**; modelar «ejercicios de fútbol en video a 5 € + prueba social 4,9/5» · destino: Italia ya corre; llevar a PT, FR, RO, BR (hoy sin competidor digital en PT/FR/RO) · ángulo «l'allenamento di domani è già pronto».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1166635379877274>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Snapshot: https://www.facebook.com/ads/library/?id=971321825755714
+- Score 3/4 provisorio (cohorte, longevidad y precio OK; marca personal y embudo sin verificar) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-11-30-it-B-allenamenti-calcio-sedute-it-tarde.md`
+
+### 🎯 «Solo oggi a €10!» — sesiones de entrenamiento de fútbol listas (PDF probable) — Allenamento di Calcio IT · `allenamenti-calcio-sedute-it` · 2026-11-30 (tarde) · sesión IT
+- **Qué es:** pack de sesiones de entrenamiento de fútbol listas para el mister, oferta «solo oggi» a 10 €; moneda BRL (operador brasileño); formato y contenido no visibles por API. Mismo molde que Allenamenti Calcio Pronti («500+ sedute da 9,90 €») y Allenamento Calcio Pro (14,90 $).
+- **Por qué es ganador:** cohorte 7+ **10 / 10 activos** en IT (conteo exacto) · un solo page_id (p. 1170911806114677) · creaciones en ≥ 4 fechas desde mediados de agosto hasta 11-17 (5 ads de hace ~13 d) → operador vivo, ~3,5 meses · 3 páginas con el mismo molde en IT.
+- **Qué hacer:** verificar en la PC embudo, contenido y precio; modelar «sedute di allenamento pronte por categoría a ~10 €» · destino: Italia ya corre (con ≥ 3 clones); PT/FR/RO en 0 · ángulo «la seduta è già scritta» (el de Allenamenti Calcio Pronti rinde más ads).
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=1170911806114677>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Snapshot: https://www.facebook.com/ads/library/?id=1157123420030985
+- Score 2/4 provisorio (cohorte justa en la vara, longevidad OK; embudo sin verificar) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-11-30-it-B-allenamenti-calcio-sedute-it-tarde.md`
+
+**Señales del día IT (tarde, 2026-11-30, allenamenti-calcio)**
+- Allenamenti Calcio Pronti (p. 1264730710065283): 8/33 con 7+ d (lote 11-24 cumple 7 d el 12-01; «500+ sedute da 9,90 €», Mister Pro 28,50 €); proyección ~27+ → re-medir ~12-01/03.
+- Super Allenatore (p. 1295313596996070): 18/21 pero mezcla app «Creali tu» (~10 ads) + manual 1 contro 1 a 39 € + manuales por categoría (~7); no es bajo ticket ni un solo eje ≥ 10; observar.
+- Seduta Pronta (p. 1562079646978467): 2/8 (≤ 8,3 d; «300 esercizi», «tutta la stagione 19,90 €»); re-medir ~12-05. MyMhodo (p. 842989022221976) «720 allenamenti» 0/4 (≤ 7,1 d), re-medir ~12-03.
+- Raul Mancinni (p. 467285099811885, futsal «+1.000 allenamenti», plataforma, USD): 10 ads de hoy, 0 cohorte; re-medir ~12-07. SidelineCalm 24 schede 14,90 € (1/2).
+- FR/PT: 0 en «séances entraînement football pdf» / «treinos de futebol prontos»; RO solo escuelas (servicios): ventana abierta fuera de Italia.
+
 ### 🎯 «+90 Protocolli Somatici» / «+120 Attività del Nervo Vago» / «1.500 metafore terapeutiche» — packs de recursos para terapeutas (PDF) — Isabel Navarro IT · `schede-tcc-psicoterapeuti-it` · 2026-11-30 · sesión IT
 - **Qué es:** packs digitales de recursos para terapeutas y público (protocolos somáticos, actividades de nervio vago, metáforas terapéuticas ilustradas); creativos en italiano y español sobre la misma página, moneda BRL (operador brasileño); formato probable PDF, precio no visible por API.
 - **Por qué es ganador:** cohorte 7+ **43 / 50 activos** en IT (piso, est. 52) · un solo page_id (p. 110050558601097) · ads desde 2026-07-20 (≥ 10 tandas: 07-20, 08-25, 08-27, 09-09, 09-18, 09-22, 10-07, 10-22, 10-29, 11-17, 11-25) y 7 ads nuevos de hace ~5 d → operador vivo, ~4 meses · red clon naciendo: Resources for Therapists 0/23 (hoy, «Diagrammi illustrati»), Metafore Terapeutiche Illustrate 0/3 y Cartas que Destraban 1/2 (de hoy), PsiOS y Recursos Terapeuticos 0/3 («Mappe mentali terapeutiche», ≤ 8 d).
