@@ -309,3 +309,5 @@
 ## [2026-11-30] caza-auto | EU huella (sin nodo) → 2 candidatos a bandeja
 
 ## [2026-11-30] caza-auto | BR huella (sin nodo) → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | IT B perforar schede-tcc-psicoterapeuti-it → 1 candidato a bandeja

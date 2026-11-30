@@ -430,6 +430,22 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+90 Protocolli Somatici» / «+120 Attività del Nervo Vago» / «1.500 metafore terapeutiche» — packs de recursos para terapeutas (PDF) — Isabel Navarro IT · `schede-tcc-psicoterapeuti-it` · 2026-11-30 · sesión IT
+- **Qué es:** packs digitales de recursos para terapeutas y público (protocolos somáticos, actividades de nervio vago, metáforas terapéuticas ilustradas); creativos en italiano y español sobre la misma página, moneda BRL (operador brasileño); formato probable PDF, precio no visible por API.
+- **Por qué es ganador:** cohorte 7+ **43 / 50 activos** en IT (piso, est. 52) · un solo page_id (p. 110050558601097) · ads desde 2026-07-20 (≥ 10 tandas: 07-20, 08-25, 08-27, 09-09, 09-18, 09-22, 10-07, 10-22, 10-29, 11-17, 11-25) y 7 ads nuevos de hace ~5 d → operador vivo, ~4 meses · red clon naciendo: Resources for Therapists 0/23 (hoy, «Diagrammi illustrati»), Metafore Terapeutiche Illustrate 0/3 y Cartas que Destraban 1/2 (de hoy), PsiOS y Recursos Terapeuticos 0/3 («Mappe mentali terapeutiche», ≤ 8 d).
+- **Qué hacer:** verificar en la PC embudo, precio y si hay cara (¡nombre de página = persona, pero los títulos no muestran cara: juzgar marca personal!); modelar «pack de protocolos/actividades ilustradas para terapeutas» · destino: Italia ya corre (cohorte 43); medir PT/FR/RO (hoy sin medir) · ángulo «lo strumento da tenere accanto alla seduta».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&is_targeted_country=false&media_type=all&search_type=page&sort_data[direction]=desc&sort_data[mode]=total_impressions&view_all_page_id=110050558601097>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Snapshot: https://www.facebook.com/ads/library/?id=1752602445813691
+- Score 3/4 provisorio (cohorte y longevidad OK; marca personal y precio sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado.
+
+**Señales del día IT (mañana, 2026-11-30, schede-tcc)**
+- Bookbay Digital (p. 1339613552570777): 11/50 piso con 7+ d, pero los 11 son creativos en ucraniano; los italianos (TCC, 12 sedute, 5,6 d) cruzan 7 d ~12-02 → re-medir; sigue sin pasar.
+- Harmonis. (p. 972845282578888): 19/19 pero todos creados mayo-junio 2026, ninguno de los últimos 30 d → posible zombi, no pasa.
+- Pensieri Leggeri (p. 105227808738850): 0/12 (≤ 4,2 d; «Sfida a 27 €» ansia/Black Friday, EUR); re-medir ~12-05.
+- Luna Noire (toolkit trauma, 25 ads USD) y Nova Skills (kit EMDR, BOB): 0 activos (ALL = cementerio de julio-noviembre).
+- Resources for Therapists (p. 887696784418388): 0/23, todo ≤ 6,8 d (BRL); parte de la red de Isabel Navarro, re-medir ~12-03.
+
 IT 2026-11-28 (tarde, modo B catechismo-kit): nada que pase la vara que no tenga ya tarjeta; se barrió Emilia Zabala 16/19 (señal, ya con tarjeta del 11-23; SKU nuevo «700 attività cattoliche» desde hoy), Granello di Senape 0/15 (≤3,9 d; €7,90 «30 incontri» + Avvento; re-medir ~12-01/03), clones apagados (Mariana Williams, Prima la Storia, Catechesi 360, Percorso di Catechesi, Laura Mendonça) y FR/RO catequesis = 0. Señal BR fuera de mercado: Cantinho aprenda mais 16/16 «catequese pronta R$ 9,90». Evidencia: API; snapshot y embudo no verificados desde la nube. Informe: `RAW/cazas-auto/2026-11-28-it-B-catechismo-kit-emilia-zabala-it-tarde.md`
 
 ### 🎯 «520 mappe mentali · dall'A1 al C2» — mapas mentales de idiomas en PDF (€12,90) — Lingua Chiara IT · `mappe-mentali-lingue-it` · 2026-11-28 · sesión IT
