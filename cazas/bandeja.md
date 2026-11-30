@@ -1187,6 +1187,8 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-11-30 (tarde): nada que pase la vara; se barrió fișe vizuale drept, barou, SSM, magistratură, cod civil/penal, legislația muncii, concurs poliție (Tuformulaexactashop 0 activos; Drept-academy, Studilex, Legalistul apagados; señal: Quillmark Editions 7/7 de hoy con el creativo «⭐», producto no identificado).
+
 ### 🎯 Serie de reseñas «⭐ (4,9/5,0)» — oferta no identificada — Digital Books RO · `resenas-digitalbooks-ro` · 2026-11-30 · sesión RO
 - **Qué es:** página con un solo creativo de reseñas («⭐⭐⭐⭐⭐ (4,9/5,0)», USD); el producto no se ve por API. Misma huella que Neuralforkids/Diagram Books, redes que mezclaban recetas, croché y guías.
 - **Por qué es ganador:** cohorte 40 con 7+ d de 50 activos (piso; más viejo ≈ 15,5 d) de un solo page_id; ads creados en 5 fechas distintas y tanda nueva del 11-27 → no zombi; cruce IT/FR/PT/BR con la misma página: 65 est. activos (país no desglosado).

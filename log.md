@@ -324,3 +324,4 @@
 
 ## [2026-11-30] caza-auto | IT B perforar allenamenti-calcio-sedute-it (tarde) → 2 candidatos a bandeja
 ## [2026-11-30] caza-auto | FR B dessin-portrait-debutants-fr (tarde) → 1 candidatos a bandeja
+## [2026-11-30] caza-auto | RO B perforar fise-vizuale-drept-ssm-ro (tarde) → 0 candidatos a bandeja
