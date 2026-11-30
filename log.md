@@ -319,3 +319,5 @@
 
 ## [2026-11-30] caza-auto | CO C operadores-co → 0 candidatos a bandeja
 ## [2026-11-30] caza-auto | EU B guias-visuales-examen-digital-accademy-us (tarde) → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | BR B perforar moldes-bordado-riscos (tarde) → 1 candidato a bandeja

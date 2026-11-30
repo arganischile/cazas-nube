@@ -26,6 +26,21 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «4 painéis por R$ 12,90» + «+200 modelos de bordados de Natal por R$ 10» — Mundo da Pedagogia BR · `moldes-bordado-riscos` · 2026-11-30 (tarde) · sesión BR
+- **Qué es:** página que rota ofertas digitales baratas en BRL: «Os 4 painéis por apenas R$ 12,90» (paneles de aula/pedagogía), «Apenas R$ 10» y «+200 Modelos» (moldes/riscos de bordado), hoy empujando «+200 Modelos Bordados de Natal»; formato probable PDF imprimible, entrega y precio real no verificados.
+- **Por qué es ganador:** cohorte 7+ **16 / 31** (31 activos = 31 en ALL) en BR · un solo page_id, ≥ 7 fechas de creación, ads creados hoy (operador vivo) · sin cara en el nombre de la página. **Ojo:** la cohorte es una sola tanda del 11-22 (13 ads «4 painéis» + 3 de R$ 10/«+200 modelos», 7,1-7,3 d; otro ad cruza 7 d en minutos); los bordados de Natal del 11-27/30 aún tienen 0 con 7+ d. PT/IT/FR/RO = 0 (ALL).
+- **Qué hacer:** modelar «+200 moldes de bordado de Navidad por ~€ 3-5» (PDF de riscos listos para imprimir) · destino sugerido: Portugal, Italia, Francia (0 competidores nativos) · ángulo: precio-piso «por menos de R$ 10» + temporada de Natal; re-medir ~12-03 para ver si los bordados cruzan 7 d.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1039269859262453)
+- **Landing:** no verificada (la API no trae URL de landing); verificar en la PC qué es «4 painéis» y «+200 modelos».
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR (2026-11-30, tarde, B perforar bordado):**
+- Isabela Luz (p. 1381697678368188) «150 riscos para bordado por R$ 10» 0/53 con 7+ d (más viejo ≈ 2,7 d); Luana Silva «Por apenas R$ 10» 0/32 (≤ 2,7 d); Meus Achadinhos Online «+200 modelos por menos de R$ 10» 3 ads ≤ 3 d: red de clones R$ 10 en bordado, re-medir ~12-05.
+- Nannyvarie (papel e linha Natal) se desinfló: 4/6 con 7+ d (era 39/45 el 11-19).
+- Casa Pjshare «Bordado Chinês do Zero» 17 ads de hoy (página mixta ecom/cursos), Patricia Nutri «Vivendo de Bordado Chinês» 11 ads USD ≈ 3 d (curso); Maria Schneider «gráficos de ponto cruz de bebê» 5 de hoy; Ateliê dos Fios «+750 traços bordado russo» zombi (4 ads de septiembre).
+
+
 BR 2026-11-30 (A huella): nada que pase la vara; se barrió `guia prático pdf` (BR/PT), `planilha pronta`, `mapas mentais pdf` (PT), `acesso vitalício pdf` + 11 conteos.
 
 **Señales del día BR (2026-11-30, mañana, A huella):**
