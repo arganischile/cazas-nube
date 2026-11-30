@@ -735,6 +735,15 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+FR 2026-11-30 (C operadores): nada que pase la vara; se barrieron 27 operadores FR por page_id + agenda Calistenia (Coach Kaito Nakamura FR: 0). Informe: `RAW/cazas-auto/2026-11-30-fr-C-operadores-fr.md`
+
+**Señales del día FR (2026-11-30):**
+- Maestra Elena (1394028280466352, BRL): «+500 activités maternelle dès 5 €» sube a 21/21 con 7+ d, pero en solo 2 fechas (11-17 y 11-21) y con nombre de persona: no pasa el filtro de operador vivo (≥ 3 fechas). Si suma una tanda nueva, va a tarjeta. Re-medir ~12-03.
+- Kaito Vale (1141489242390653, EUR): 32/32 con 7+ d (10-19→11-13), pero sin títulos: la oferta no se ve por API. Abrir en la PC: https://www.facebook.com/ads/library/?id=1754353398998758
+- Ya con tarjeta, siguen fuertes: FocusDaily 39/39, Amélie Boissieu 37/50 piso (est. 71), EDT Labs 27/36, Esprit Académique 26/50 piso, Camille Laurent 25/50 piso, Mission parent 24/26, Make you Happy 23/28, La fée du budget 18/23, Lumen Arte 13/38 (25 ads nuevos del 11-27), SkillNova 10/11.
+- SKU nuevos sin cohorte: PsiOS «Les Séminaires de Lacan en 85 cartes» 0/8, Esprit «+300 Cartes Mentales Espagnol» 0/24, Camille Laurent «🚨 Dernière chance 🚨» 0/21 (producto n/i), Make you Happy «formation investissement 67 €» 0/5 (BF), Japanese No Detours re-lanzó 0/20 el 11-30. Re-medir ~12-03/07.
+- Se apagaron o cayeron en FR: Car Station 1/3 (era 25/45), Maju 0 (ALL 538), Biblioteca Práctica 0, Atelier Visuel 0, Nodivra 0, Boîte à Ressources Neuro 0, La Bible sur papier 0, Mémofiches 7/7 (anestesia apagada), Pretty Little Teacher 9/50 piso (re-lanzó la promo de fin de año).
+
 FR 2026-11-29 (tarde): lint de la cola (domingo), repetido; nada que pase la vara; sin búsquedas.
 
 FR 2026-11-29 (domingo): lint de la cola, sin búsquedas; nada que pase la vara. Re-mediciones FR vencidas para el C del lunes: Boîte à Ressources Neuro, Belle Plume, Atelier Visuel, Mémofiches, EDT Labs, Nodivra, Fenix Library, Hugo Jean, Maestra Elena.
