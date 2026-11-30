@@ -306,3 +306,4 @@
 ## [2026-11-29] caza-auto | MX lint de la cola (domingo tarde) → 0 candidatos a bandeja
 
 ## [2026-11-29] caza-auto | CO lint de la cola (domingo tarde) → 0 candidatos a bandeja
+## [2026-11-30] caza-auto | EU huella (sin nodo) → 2 candidatos a bandeja

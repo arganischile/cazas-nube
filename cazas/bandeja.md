@@ -1926,6 +1926,31 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mini-curso grabado de soldadura en casa + cheat sheets (≈ US$ 58) — Quinn Morrissette Studio US · `soldadura-curso-quinn-morrissette-us` · 2026-11-30 · sesión EU
+- **Qué es:** curso para aprender MIG/TIG/Stick «en casa, en 1 día» («Welding School Cost $15k, But This Is only $58») + «5 Welding Cheatsheets»; formato probable video grabado + PDF (no confirmado); precio ≈ US$ 58 por el título.
+- **Por qué es ganador:** ≥ 20 ads con 7+ d de un solo page_id (piso; est. 585 activos, de los 50 más nuevos solo 7 pasan 7 d) · ≥ 10 fechas de creación, desde ≈ 120 d hasta tandas de 4-6 d (11-25/26) · ≥ 1 ad creado hace < 30 d · mismo molde rotando títulos «Weld Settings Made Simple», «Stop Guessing Your Weld Settings». Ojo: nombre de página = persona (¿cara?).
+- **Qué hacer:** modelar mini-curso grabado + cheat sheets de ajustes por proceso/espesor · destino sugerido BR / IT / FR / PT / RO (hueco: 0 ads en los 5 con ALL; BR solo cursos presenciales) · ángulo «la escuela cuesta 15 mil, esto cuesta 58».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=101975594666133)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC formato, precio y marca personal.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+### 🎯 «American Mahjong Course + 2026 Hands Guide» — American MAH JONGG US · `mahjong-curso-american-mah-jongg-us` · 2026-11-30 · sesión EU
+- **Qué es:** curso para aprender a leer la carta anual de American Mahjong + guía de manos 2026; formato probable curso grabado + PDF (no confirmado); precio no visible; EUR.
+- **Por qué es ganador:** 17 ads con 7+ d de 28 activos (conteo completo) de un solo page_id · ≥ 10 fechas de creación (≈ 52 d → hoy) · 1 ad de hoy (operador vivo) · página de marca sin persona · corre también en IT/FR/BR/PT/RO en inglés (44 ALL, ~6 meses) sin molde nativo.
+- **Qué hacer:** observar más que modelar: la carta anual es específica de EEUU; el molde trasladable es «curso + guía anual de la carta» para un juego local · público probable 55+, **el dueño decide si roza el nicho excluido «actividades adulto mayor»** · ángulo «leé la carta, no la memorices».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1022736447594735)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC formato y precio.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+**Señales del día EU 2026-11-30**
+- Mapa do Inglês (p. 1170077372866827, tarjeta 11-24): 22/22 en US (todos con 7+ d, hasta ≈ 36 d; era 21/26 el 11-28); re-medir ~12-05.
+- Fenix Library (p. 1455853117614278): 0/50 piso (est. 230, todo ≤ 2,3 d: suelo pélvico masculino, Economics, Life & Health, Boiler Operator); re-medir ~12-05.
+- Notorio Media (p. 1261298507061288): 0/50 piso (est. 99; sewing patterns 723, nursing notes $27, 200 therapy sessions, glutes; ≤ 3,3 d); re-medir ~12-03.
+- Smarter Guides HQ (p. 1459644813890377): 0/50 piso (est. 59; guías dibujadas de exámenes CPT/EMT/CHHA/PTCE/CBLE; ≤ 1,3 d); re-medir ~12-03.
+- Sin cohorte (todo ≤ 5 d): Lernext (120 Cardboard Projects) 0/16, Travel Agent Starter Kit 0/13, Lighter Mind 0/11, Maestrías Digitales 0/50 piso, Jay Farías 0/50 piso. Meem Arabic 10/10 (todo 7+ d, < vara). Create Your Digital Dream (PLR «200 products with resell rights $19»): 4/10, reventa de PLR, no entra.
+
 ### 🎯 Planner digital 2027 para tablet — Planner Lovers EEUU · `planners-digitales-goodnotes-planner-lovers-us` · 2026-11-28 · sesión EU
 - **Qué es:** planner digital hipervinculado 2027 para tablet (iPad/GoodNotes), copy en español, 45 portadas, «un solo planner»; precio no visible (USD).
 - **Por qué es ganador:** cohorte 15/17 con 7+ d · ad más viejo ≈ 31 d · 3 fechas de creación, 1 ad creado hace ~4 d (operador vivo) · página de marca sin persona · mismo molde que RMKLY/Methodyco en otro hardware.
