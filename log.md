@@ -312,3 +312,5 @@
 
 ## [2026-11-30] caza-auto | IT B perforar schede-tcc-psicoterapeuti-it → 1 candidato a bandeja
 ## [2026-11-30] caza-auto | FR C operadores operadores-fr → 0 candidatos a bandeja
+
+## [2026-11-30] caza-auto | RO A huella (sin nodo) → 1 candidato a bandeja

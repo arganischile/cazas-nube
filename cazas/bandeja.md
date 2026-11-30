@@ -1130,6 +1130,20 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Serie de reseñas «⭐ (4,9/5,0)» — oferta no identificada — Digital Books RO · `resenas-digitalbooks-ro` · 2026-11-30 · sesión RO
+- **Qué es:** página con un solo creativo de reseñas («⭐⭐⭐⭐⭐ (4,9/5,0)», USD); el producto no se ve por API. Misma huella que Neuralforkids/Diagram Books, redes que mezclaban recetas, croché y guías.
+- **Por qué es ganador:** cohorte 40 con 7+ d de 50 activos (piso; más viejo ≈ 15,5 d) de un solo page_id; ads creados en 5 fechas distintas y tanda nueva del 11-27 → no zombi; cruce IT/FR/PT/BR con la misma página: 65 est. activos (país no desglosado).
+- **Qué hacer:** identificar en la PC qué vende; si cae en recetarios o croché (excluidos) se descarta de entrada; si es guía/PDF modelable, llevarlo a BR/PT/IT/FR (la página ya corre ahí).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1460770633775833&media_type=all
+- **Landing:** embudo no verificado desde la nube (la API no trae URL ni cuerpo): verificar en la PC antes de decidir.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (más viejo ≈ 15,5 d), snapshot no verificado.
+
+**Señales del día RO 2026-11-30 (mañana, modo A)**
+- Rachel Benneett M. (422138120985987) 5/18 («500 de activități», 29,99 lei; antes 0/10): 5 ads de ≈ 11-27 cruzan 7 d hacia 12-03; re-medir ~12-04.
+- Easy Notes Studio 0/21: 19 ads de una tanda de ≈ 11-27 cruzan 7 d ~12-04; re-medir 12-04. Teach Luma 0/9, 9 ads de hoy («Tot anul de lecții de istorie V–VIII — gata»), misma fábrica.
+- Neurocarte 3/6 («NEUROCARTEA — 15 minute pe zi»); Ars Practica 0/4 (fișe de diagnostic, COP); JoacăCuRost y Neuralforkids apagaron (0 activos).
+
 RO 2026-11-28 (tarde): nada que pase la vara; se barrió atlas psihoterapie (0), atlas vizual nutriție (0), stomatologie ghid ilustrat (0), TCC exerciții PDF (0), kinetoterapie ghid PDF (0), ghid nutriție PDF, psihologie fișe, fișe terapie PDF, fișe TCC (ALL), fișe ilustrate + cruce IT/FR/PT/BR y 8 conteos por page_id. Informe: `RAW/cazas-auto/2026-11-28-ro-B-atlas-psicoterapia-ro-tarde.md`. Evidencia: API; snapshot y embudo no verificados desde la nube.
 Señales del día RO: Atlas Terapeutic Vizual ≥36/50 piso (ya tiene tarjeta, sigue); red «90 fișe TCC» RO (Bussola TCC, TCC Gata, Avenlo, Κάρτες Παθολογίας, Med Atlas, Nova Kits) con 0 activos → cementerio/churn; Ședința Pregătită 4/4 de ≤3,5 d (EUR, «90 fișe TCC scrise direct în română») → re-medir ~12-03; MyoPlanches y KayakFiches (SKU «fișe ilustrate», 1 ad de hoy c/u, USD) aparecen hoy; NeuroKit Clínico en RO = 10 activos pero con creativos FR/PT (ya tarjeta FR).
 
