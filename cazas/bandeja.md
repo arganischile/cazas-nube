@@ -1371,6 +1371,14 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-11-30 (mañana): nada que pase la vara; se barrió mapas mentales × oratoria, liderazgo, finanzas, derecho, psicología, contabilidad, administración.
+
+**Señales del día MX 2026-11-30 (mañana)**
+- Miss Sandra (762084750328079): 0/10 en MX (USD, sin título, el más viejo ≈ 6,4 d): re-medir ~12-02.
+- Sinapse Visual (1312003592005982): ≥ 35 ads «Oratoria en mapas» y 0 activos hoy: cementerio.
+- Mente Académica (1239880759219492): «210 Trastornos Mentales» ≈ 28 ads de 10-17 d (BRL); operador ya con tarjeta, solo señal. Mapario Mental y Sophie Laurent corren clones.
+- Cuaderno de Derecho (1426557477213473): 0/3 (USD, «16 materias de Derecho en tu celular», +300 preguntas); Paga y Recibe en Casa 0/2 («96 Mapas Mentales de Derecho Civil», MXN).
+
 ### 🎯 Colección de planos y diseños de muebles de carpintería (PDF) — Artur Lima MX · `oficios-tecnicos-manuales-mx` · 2026-11-28 · sesión MX (tarde)
 - **Qué es:** colección de planos/diseños para fabricar muebles de madera («Mira los planos», «Crea tus muebles», «Solicita/Pide tu colección», «Accede al material»), moneda USD; formato y precio no visibles por API (el cierre parece ser por solicitud/WhatsApp).
 - **Por qué es ganador:** cohorte 7+ **24 / 37** en MX (conteo exacto, < 50), un solo page_id, 9 fechas de creación distintas (10-16 → 11-28), máx. ≈ 43 d, ads creados hoy y el 11-27 (operador vivo); sin ficha ni tarjeta previas. Mismo molde ya probado en IT (MrGeppetto 34/34, «100+ progetti a €27») y RO (Liveno).
