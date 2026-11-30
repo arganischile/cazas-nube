@@ -1700,6 +1700,12 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-11-30 (mañana): nada que pase la vara; se midieron 16 operadores por page_id (modo C), todo lo que cruza 10 ya tiene tarjeta.
+**Señales del día CO (mañana, operadores)**
+- Mini Genios (p. 739087692611672): 29/32 con 7+ d (tanda «+1000 ebooks vendidos», oferta sin identificar; ad nuevo hoy) + SKU kinusaiga US$12 ya con ads de 11-22/25 pasando 7 d; verificar en la PC qué vende el ebook; re-medir ~12-04.
+- Edu Digital ≥16/50 piso (130 est., sube; «La Mente del Estratega · 6 libros PDF», ad de hoy), Claridad y Acción 50/50 piso (sin ad nuevo desde 11-17), Rafael Piano Fácil 23/41, Arte en Tus Manos 28/33, Mundo de La Costura 33/33, Fichas Foto Pro 25/28, Magia Cursos 16/18: estables, ya con tarjeta.
+- Apagados: Atividades Anos Iniciais (0 activos, ALL 109; la cohorte 10/14 del 11-27 desapareció), ProCemento (0, ALL 382), Mundo Creativo y ObraClara (0 en CO). Acordes en Claro cayó a 6/36; Entre hilos 1/20 (19 ads nuevos 11-25→29, «escríbeme para obtener tus moldes», re-medir ~12-07).
+
 CO 2026-11-28 (tarde): nada que pase la vara; se barrió contabilidad/gestión (declaración de renta, nómina excel, kit de nómina, flujo de caja, libro contable, presupuesto familiar, cotizaciones, inventario, control de gastos) + 12 conteos por page_id.
 **Señales del día CO (tarde, cuadernos-contabilidad-atril-co)**
 - Edwindigital (p. 630965730107298) 26/26 con 7+ d, packs Excel finanzas PEN/USD $6, pero ningún ad < 49 d: posible zombi (re-medir ~12-05). Finanzas personales (p. 456320050908004) 10/10 COP, más nuevo 45 d: posible zombi, producto sin verificar.
