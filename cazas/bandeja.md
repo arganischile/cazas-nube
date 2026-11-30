@@ -1987,6 +1987,12 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-11-30 (tarde, B perforar): nada que pase la vara; se barrió visual study guide exam, illustrated exam prep guide pdf, NCLEX, real estate, contractor license, electrician cheat sheets + 6 conteos por page_id.
+**Señales del día EU (tarde, 2026-11-30)**
+- Zentra Digital (p. 1105623172639006): 3/50 hoy («210 Visual Psychopathology Study Sheets», USD, est. 78), pero ~13 ads cruzan 7 d el 12-01 y ~17 el 12-02/03: re-medir 12-01 tarde/12-02; mismo molde que Harta Tulburărilor (RO) y Mente Académica (MX).
+- Digital Accademy: 50/50 piso (est. 83), ya con tarjeta del 11-24. Ready Room Academy 0/50 (≤ 4,4 d, exámenes FAA/CNA/EPA 608/CWI), Grace Whitman 0/5, Ellen Williams 0/7: tandas nuevas.
+
+
 ### 🎯 Mini-curso grabado de soldadura en casa + cheat sheets (≈ US$ 58) — Quinn Morrissette Studio US · `soldadura-curso-quinn-morrissette-us` · 2026-11-30 · sesión EU
 - **Qué es:** curso para aprender MIG/TIG/Stick «en casa, en 1 día» («Welding School Cost $15k, But This Is only $58») + «5 Welding Cheatsheets»; formato probable video grabado + PDF (no confirmado); precio ≈ US$ 58 por el título.
 - **Por qué es ganador:** ≥ 20 ads con 7+ d de un solo page_id (piso; est. 585 activos, de los 50 más nuevos solo 7 pasan 7 d) · ≥ 10 fechas de creación, desde ≈ 120 d hasta tandas de 4-6 d (11-25/26) · ≥ 1 ad creado hace < 30 d · mismo molde rotando títulos «Weld Settings Made Simple», «Stop Guessing Your Weld Settings». Ojo: nombre de página = persona (¿cara?).
