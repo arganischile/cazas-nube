@@ -26,6 +26,14 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-11-30 (A huella): nada que pase la vara; se barrió `guia prático pdf` (BR/PT), `planilha pronta`, `mapas mentais pdf` (PT), `acesso vitalício pdf` + 11 conteos.
+
+**Señales del día BR (2026-11-30, mañana, A huella):**
+- Mapa do Inglês PT 40/44 con 7+ d (ads PT-PT € 11,90, el más viejo ≈ 34 d): ya tiene tarjeta (US 11-24); confirma hueco en Portugal.
+- Adam Smith (p. 1293367963866737) PT «200 mapas mentais de engenharia civil» + planillas de orçamento LSF: 27 activos, 0 con 7+ d hoy, 15 cruzan ~12-02 (USD); re-medir.
+- Fernanda Menes BR 35 ads de una sola tanda de hoy (⭐4,9/5); Neuropratika «+1.000 recursos de TO Infantil» 5 de hoy: re-medir ~12-05.
+- Ana Clara «443 fichas de fonoaudiologia R$ 17,90» y Lívia Aguiar «92 fichas visuais radiológico»: 1-3 ads de hoy, sin cohorte.
+
 ### 🎯 «120 fichas de códigos OBD2» por US$ 5,90 — Diagnóstico Certo BR/IT/FR/PT · `fichas-diagnostico-obd2-diagnostico-certo-br` · 2026-11-28 (tarde) · sesión BR
 - **Qué es:** fichas imprimibles de diagnóstico por código de falla para mecánicos («120 fichas de códigos OBD2», variantes diésel/transmisión/U-code/lavadoras), US$ 4,90-5,90 y pack con 4 bonos a US$ 9,90 (€ 5,90 en IT/FR); formato probable PDF, entrega no verificada.
 - **Por qué es ganador:** cohorte 7+ **≥ 25 / 91** en BR (búsqueda angosta: 25 de 40 ads con 7+ d, el más viejo ≈ 15 d; piso) y ≥ 27 / 74 IT, ≥ 23 / 62 FR · un solo page_id, ≥ 12 fechas de creación, ads creados hoy (operador vivo) · sin marca personal · **ojo:** creativos en ES/EN/IT/FR, ninguno en portugués: el alcance en BR puede ser incidental (mismos ad_id en BR/PT/IT/FR/RO); su clon en portugués «Peça Certa · App para Mecânicos» (R$ 27, 300 fichas) tiene 0/6 con 7+ d (lanzado el 11-26).
