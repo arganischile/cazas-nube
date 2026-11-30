@@ -775,6 +775,23 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Método de dibujo realista a lápiz para principiantes «Le dessin s'apprend, ça n'est pas un don» — The Pencil Method FR · `methode-dessin-realiste-pencil-method-fr` (nodo nuevo, hijo de `dessin-portrait-debutants-fr`) · 2026-11-30 · sesión FR
+- **Qué es:** un método paso a paso de dibujo realista con grafito y lápices de color para adultos que «no tienen don»: «Votre premier portrait en 30 jours», «Un visage se décrit en cinq nombres», «Apprenez à voir, le reste suit», «20 minutes par jour». En Black Friday vende «toute la bibliothèque», por capítulos y con garantía de 30 días. Precio y formato no se ven por API: «le livre ouvert, à côté de votre feuille» hace pensar en un libro, digital o impreso.
+- **Por qué es ganador:** cohorte FR **≥42/50 piso** (est. 99 activos); los únicos 8 de menos de 7 d son la tanda de cierre de BF de hoy. Ads desde el 08-31 (≈ 91 d), en 8 fechas distintas (09-29, 10-08, 11-01, 11-11, 11-15/16…). En IT+PT+BR+RO suma otros 50/50 piso con 7+ d (est. 62), con creativos en italiano y portugués europeo. Página de marca, sin cara en los títulos (fantasma probable). Un solo operador, CAD.
+- **Qué hacer:** modelarlo como PDF «méthode de dessin réaliste en 30 jours» (proporciones con medidas, valores de gris, lápices de color por función) con el ángulo «no es un don, es un método» + «20 min por día». Destino sugerido: **RO** (no se vio ningún creativo en rumano) y **BR** (los creativos PT están en portugués europeo). FR/IT/PT ya los ocupa este operador. Si resulta ser un libro impreso, pasarlo a PDF imprimible (el dolor se resuelve con conocimiento).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1176022415596444
+- **Landing:** no verificada desde la nube (`thepencilmethod.com` no resuelve desde la nube; la API no trae la URL). Snapshots para abrir en la PC: https://www.facebook.com/ads/library/?id=3572881789547762 · https://www.facebook.com/ads/library/?id=969707089194757
+- Score 3/4 (embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día FR (2026-11-30 tarde):**
+- Lumen Arte (1070053346183652, ya con tarjeta 11-24): la tanda del 11-27 empuja hooks de mayores de 60 («Ma mère, 64 ans, premier dessin», «60 ans à dire je ne sais pas dessiner»). Es dibujo para adultos, no actividades para adulto mayor, pero conviene que el dueño lo mire.
+- Florence Art et Dessin (101500255698631, CAD): 12/23 con 7+ d, pero vende un magazine mensual impreso («des tutos livrés à ta porte») con nombre de persona: no pasa.
+- Clara Hayes (1235102829697325, EUR): «50 fleurs à l'aquarelle, pas à pas» / «Metallic Watercolor Workbook, 103 pages», ~3 con 7+ d en 6 fechas; Harmonia Studio (606744882527931) acuarela botánica, todo ≤ 4 d. Re-medir ~12-05.
+- Joshua Wane (1157133927493497): fábrica multilingüe (manga en FR/NL/PL/RO/HU + Bambu Studio); manga FR 5 ads de ≈ 12 d; no pasa.
+
+FR 2026-11-30 (tarde, B perforar `dessin-portrait-debutants-fr`): 1 tarjeta (The Pencil Method); se barrió apprendre dessiner, dessin réaliste, aquarelle débutant, dessin débutant, dessiner manga, portrait crayon, cours dessin ligne, crayons de couleur, peinture acrylique débutant (ALL) + 4 conteos por page_id. Informe: `RAW/cazas-auto/2026-11-30-fr-B-dessin-portrait-debutants-fr-tarde.md`
+
 FR 2026-11-30 (C operadores): nada que pase la vara; se barrieron 27 operadores FR por page_id + agenda Calistenia (Coach Kaito Nakamura FR: 0). Informe: `RAW/cazas-auto/2026-11-30-fr-C-operadores-fr.md`
 
 **Señales del día FR (2026-11-30):**

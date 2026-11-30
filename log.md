@@ -323,3 +323,4 @@
 ## [2026-11-30] caza-auto | BR B perforar moldes-bordado-riscos (tarde) → 1 candidato a bandeja
 
 ## [2026-11-30] caza-auto | IT B perforar allenamenti-calcio-sedute-it (tarde) → 2 candidatos a bandeja
+## [2026-11-30] caza-auto | FR B dessin-portrait-debutants-fr (tarde) → 1 candidatos a bandeja
