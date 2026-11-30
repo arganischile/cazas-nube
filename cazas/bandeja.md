@@ -1430,6 +1430,13 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-11-30 (tarde): nada que pase la vara; se barrió farmacología, ECG, dosis/goteo, laboratorio, urgencias y ventilación mecánica en enfermería.
+
+**Señales del día MX 2026-11-30 (tarde)**
+- Cardiologia Completa (1170978486080270): 17/22 con 7+ d en MX (BRL, 5 tandas, reapareció tras apagarse el 11-27) pero oferta no identificada por API; verificar en la PC qué vende antes de decidir.
+- Todo en un Clic (499035733286274): 0/26, «Kit de Enfermería +1,500 Tarjetas por $39 MXN», 26 ads creados hoy; re-medir ~12-07 (si cruzan 7 d con ≥10, tarjeta).
+- PharmaSystem (1564757733384842): 0/4 hoy («+1.600 fichas de fármacos», USD); Doctor PDF (114914206902993): 3/16 («Fichas visuales para tus guardias»); re-medir ~12-07.
+
 MX 2026-11-30 (mañana): nada que pase la vara; se barrió mapas mentales × oratoria, liderazgo, finanzas, derecho, psicología, contabilidad, administración.
 
 **Señales del día MX 2026-11-30 (mañana)**
