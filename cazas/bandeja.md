@@ -1258,6 +1258,12 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-01 (tarde, modo B): nada que pase la vara; se barrió ghid supraviețuire pdf, fără curent electric, rezerve de urgență, kit supraviețuire, conservarea alimentelor, abilități pierdute, manual de supraviețuire (+ IT/FR/BR/PT = 0).
+
+**Señales del día RO 2026-12-01 (tarde, modo B)**
+- Știința Bunicilor/Textomat (1385991297929264): volvió de 0 a 15 activos (USD, apagón/sin frigider, «Ghidul + 5 cadouri»); 14 creados 11-24 cruzan 7 d esta noche → re-medir 12-02 (cohorte esperada ≈ 14/15, posible tarjeta).
+- Alexandru Radu (1422550064268516): 0/5 (todo creado hoy, «Manualul militar: 50 de fișe»); molde «200 de abilități» como Textomat; persona, juzgar en la PC.
+
 RO 2026-12-01 (mañana): nada que pase la vara; se barrió documente după deces, dosar de familie, succesiune, organizator documente, testament (Mente que sana 0/9, todo de hoy, pivotó a libro para mujeres; Ghețu 0/3 lead magnet; Señales: sin operador vivo de documentos de familia en RO).
 RO 2026-11-30 (tarde): nada que pase la vara; se barrió fișe vizuale drept, barou, SSM, magistratură, cod civil/penal, legislația muncii, concurs poliție (Tuformulaexactashop 0 activos; Drept-academy, Studilex, Legalistul apagados; señal: Quillmark Editions 7/7 de hoy con el creativo «⭐», producto no identificado).
 

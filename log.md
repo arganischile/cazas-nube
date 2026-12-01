@@ -339,3 +339,4 @@
 ## [2026-12-01] caza-auto | BR B perforar kit-documentos-consultorio-pt (tarde) → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | IT B cuadros-diseno-quadri (tarde) → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | FR B cours-maths-prets-edt-labs-fr (tarde) → 1 candidatos a bandeja
+## [2026-12-01] caza-auto | RO B perforar apagon-stiinta-bunicilor-ro (tarde) → 0 candidatos a bandeja
