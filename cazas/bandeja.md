@@ -459,6 +459,14 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-01 (C operadores): nada que pase la vara con tarjeta nueva; se barrieron 11 operadores por page_id (Giulia Ferraresi, Silvia Moretti, Impulso Digital, Mente Accademica, Metodo Universitario, MrGeppetto, Maestro Kaito, Acordes en Claro, Lingua Chiara, L'angolo del Docente, Crescere Giocando).
+
+**Señales del día IT**
+- Maestro Kaito (p. 1323428457528453, calistenia, clon de Ryu Nakamura): 11/50 piso (168 est.), primera vez ≥10 con 7+ d, pero ad más viejo 7,3 d, títulos solo «⭐ 4,9/5», página-persona y oferta sin identificar; verificar marca personal y producto en la PC antes de tarjeta; re-medir ~12-05.
+- Giulia Ferraresi (Kit Contabile 2027): 16/50 piso (bajó de 36 el 11-27; est. 170), un solo SKU; ya con tarjeta.
+- Silvia Moretti 25/50 piso (Pacchetto Completo 12,90), Impulso Digital 22/42, Mente Accademica 43/50, Metodo Universitario 38/50, MrGeppetto 34/34: siguen vivos, todos con tarjeta previa.
+- Apagados o chicos: L'angolo del Docente 0 ACTIVE, Crescere Giocando 0/4 (de hoy), Acordes en Claro 0/50 (≤ 6,3 d), Lingua Chiara 0/50 (≤ 1,3 d, «520 mappe in PDF € 12,90»).
+
 ### 🎯 «+465 Esercizi di Calcio in Video · 5 €» — biblioteca de ejercicios de fútbol en video — Julien Mercier IT · `video-esercizi-calcio-it` (nodo hijo de allenamenti-calcio-sedute-it) · 2026-11-30 (tarde) · sesión IT
 - **Qué es:** biblioteca de 465+ ejercicios de fútbol en video para entrenadores y padres, «non è un PDF», ticket 5 € (por el título de los ads); USD; plataforma de entrega y precio final no visibles por API. Resto de los ads con título de prueba social «⭐⭐⭐⭐⭐ (4,9/5)».
 - **Por qué es ganador:** cohorte 7+ **40 / 50 activos** en IT (piso; est. 165) · un solo page_id (p. 1166635379877274) · creaciones desde 11-02 con ≥ 10 tandas (11-04, 11-08, 11-12, 11-15, 11-17, 11-20, 11-22, 11-24, 11-26, 11-27) y 3 ads de hoy → operador vivo, ≥ 3 semanas · FR y PT sin competidor (0), RO solo escuelas.
