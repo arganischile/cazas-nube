@@ -465,6 +465,8 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-01 (tarde): nada que pase la vara; se barrió quadri da stampare, schemi quadri elettrici, manuale elettricista, schema unifilare, poster arte digitale, impianti elettrici corso, idraulico guida (Studio Quadri resultó ser software de cuadros eléctricos, 4/50 con 7+ d).
+
 IT 2026-12-01 (C operadores): nada que pase la vara con tarjeta nueva; se barrieron 11 operadores por page_id (Giulia Ferraresi, Silvia Moretti, Impulso Digital, Mente Accademica, Metodo Universitario, MrGeppetto, Maestro Kaito, Acordes en Claro, Lingua Chiara, L'angolo del Docente, Crescere Giocando).
 
 **Señales del día IT**
