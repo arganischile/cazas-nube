@@ -1508,6 +1508,13 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-12-01 (tarde): nada que pase la vara; se barrió plomería, soldadura, refrigeración, carpintería, albañilería, electricidad, mecánica de motos (8 keywords) + 9 conteos por page_id.
+
+**Señales del día MX 2026-12-01 (tarde)**
+- TodoAprende - Guías y Manuales prácticos (1393907173802691): ≥30/50 piso en MX (54 est., MXN), fábrica multi-SKU «<tema>: manual visual» (medicina, motos, subestaciones, concreto); ningún SKU pasa de 5 ads → no es una oferta con cohorte 10. Familia Aprendia; re-medir ~12-08.
+- Jorge Ramírez (1383218014880893): 18/18 con 7+ d, «Aprende plomería y electricidad, escríbeme por WhatsApp» (BRL); el copy no dice qué vende ni precio y es página-persona → no pasa el test del copy; verificar en la PC.
+- Manuales Visuales Técnicos (1469952222868206), La Biblia del Maestro Carpintero (1291857660667090, PEN, planos), Averix (soldadura): lanzamientos de hoy 0/2-0/7; re-medir ~12-08.
+
 MX 2026-12-01 (mañana): nada que pase la vara; se re-midieron los 7 operadores MX en seguimiento (300 Mapas Mentales, Planner Hoy Solo 3, Tus Clases Online, Axo y Yo, Editorial MD, Psicologia & Recursos, Vida Práctica): todos los ≥10 ya tienen tarjeta previa.
 
 **Señales del día MX 2026-12-01 (mañana)**
