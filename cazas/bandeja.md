@@ -26,6 +26,20 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Atividades para bebês de 1 e 2 anos («Atividades prontas para ajudar seu filho») — Prof. Tine BR · `atividades-imprimir-professoras-br` · 2026-12-01 · sesión BR
+- **Qué es:** pack de actividades imprimibles para bebés/niños de 1-2 años dirigido a madres (títulos «Seu bebê tem 1 ou 2 anos?», «Férias com menos telas e mais aprendizagem!», «Atividades prontas para ajudar seu filho!»); formato probable PDF, ads en BRL; precio y entrega no verificados (CTA «Saiba mais!», un ad dice «Últimas vagas – promoção!»: ¿hay un back-end tipo programa/curso?).
+- **Por qué es ganador:** cohorte 7+ **40 / 44** activos en BR (ALL no corrido) · un solo page_id · ≥ 8 fechas de creación entre 2026-06 y 2026-11 (los ads más viejos activos son de ≈ 47-170 d; tandas 10-08, 10-30, 11-10, 11-21/22 y 11-28) y ads creados hace 2-3 d (operador vivo) · lleva ≥ 6 meses en el aire. PT = 0 (ALL). **Ojo:** la página se llama «Prof. Tine» (persona/apodo); no se pudo ver si hay cara en los creativos.
+- **Qué hacer:** modelar tal cual «pack de 100+ actividades para bebés de 1-2 años, PDF imprimible» · destino sugerido: Portugal (0 en PT con ALL) / Italia / Francia · ángulo: «menos pantallas, más aprendizaje», estimulación temprana para madres; antes de decidir, verificar en la PC la cara y el embudo (¿hay curso detrás?).
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=100222888933312)
+- **Landing:** no verificada (la API no trae URL de landing): verificar en la PC precio, formato y si es checkout o WhatsApp.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR (2026-12-01, mañana, B perforar atividades-imprimir-professoras-br):**
+- Pedagogia toda hora (p. 1125985067265074) «Material Completo (14,90)» **6 / 19** con 7+ d (tandas 11-17 a 11-20; 7 ads más de la tanda del 11-24 cruzan 7 d ~12-02 → ≈ 13): re-medir ~12-02/03; sin cara visible en el nombre.
+- Educação Física além da bola (p. 110729704860273) 0 / 26 (tandas ≤ 2,7 d: «Cadernos de Atividades de Educação Física» y «Simulado Comentado de BNCC»); re-medir ~12-05. Educa Kids (p. 1465145820014780) 0/7 («Por apenas 15 reais», ≤ 1,5 d); Marina Martins «Kit Completo R$10» 0/≥7 (≤ 1,3 d); Especialistavilhena «Alfabetização Fácil: 100 atividades» 0/≥7 (≤ 1,6 d); Universo Pedagógico 0/1 («Caderno Pedagógico 2027, 339 páginas R$ 14,90»).
+- Método Ninho Seguro (p. 720454961156565) «Kit Estimula Bebê» 3/9 (tandas 11-22 y 11-27), rival directo de Prof. Tine; brincandocrescendo.ofc «30 dias de brincadeiras 0-2 anos» 1/1.
+
 ### 🎯 «4 painéis por R$ 12,90» + «+200 modelos de bordados de Natal por R$ 10» — Mundo da Pedagogia BR · `moldes-bordado-riscos` · 2026-11-30 (tarde) · sesión BR
 - **Qué es:** página que rota ofertas digitales baratas en BRL: «Os 4 painéis por apenas R$ 12,90» (paneles de aula/pedagogía), «Apenas R$ 10» y «+200 Modelos» (moldes/riscos de bordado), hoy empujando «+200 Modelos Bordados de Natal»; formato probable PDF imprimible, entrega y precio real no verificados.
 - **Por qué es ganador:** cohorte 7+ **16 / 31** (31 activos = 31 en ALL) en BR · un solo page_id, ≥ 7 fechas de creación, ads creados hoy (operador vivo) · sin cara en el nombre de la página. **Ojo:** la cohorte es una sola tanda del 11-22 (13 ads «4 painéis» + 3 de R$ 10/«+200 modelos», 7,1-7,3 d; otro ad cruza 7 d en minutos); los bordados de Natal del 11-27/30 aún tienen 0 con 7+ d. PT/IT/FR/RO = 0 (ALL).
