@@ -335,3 +335,4 @@
 ## [2026-12-01] caza-auto | FR A huella — → 2 candidatos a bandeja
 ## [2026-12-01] caza-auto | MX C operadores operadores-mx → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | CO A huella — → 0 candidatos a bandeja
+## [2026-12-01] caza-auto | EU B perforar estudio-biblico-amen-core-us (tarde) → 0 candidatos a bandeja

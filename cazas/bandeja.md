@@ -2120,6 +2120,7 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-01 (tarde): nada que pase la vara; se barrió estudio bíblico US (bible study guide pdf, christian bible journal printable, scripture study workbook, devotional ebook, Sunday school printable) — Christian Knowledge ≥17 con 7+ d pero oferta sin identificar; Hannah Brooks y Defend Your Faith 0/50 (≤ 6 d).
 
 ### 🎯 210 Visual Psychopathology Study Sheets — Zentra Digital US · `guias-visuales-examen-digital-accademy-us` · 2026-12-01 · sesión EU
 - **Qué es:** pack digital de 210 fichas de estudio visuales de psicopatología (diagnóstico diferencial «look-alike», un mini caso y una pista por ficha, alineado DSM-5-TR; para móvil, iPad o imprimir). Precio no verificado (USD).
