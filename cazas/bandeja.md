@@ -1821,6 +1821,12 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-01 (mañana): nada que pase la vara; se barrió `te lo enviamos por WhatsApp pdf`, `pack plantillas Canva descarga`, `curso grabado acceso inmediato`, `manual práctico pdf descargable`, `guía rápida plantillas descarga inmediata`, `libro digital pdf $9.900`, `cuaderno de trabajo pdf imprimir` (CO) + 5 conteos por page_id.
+**Señales del día CO (mañana, A huella)**
+- Mili Tapipa Digital (p. 1353472217844448): 12/21 con 7+ d (tandas 10-27 y 11-20; ads de 11-29 «CURSO COMPLETO Y GRABADO CON ASISTENCIA POR WHATSAPP»; «QUIERO APRENDER A VENDER EBOOKS»; USD): curso de vender ebooks, precio y marca personal sin verificar; no pasa el test del copy; mirar en la PC; re-medir ~12-05.
+- Alma con Fe (p. 1252447024629943): 11/20 con 7+ d (COP, «Chatea con nosotros» / «Descárgalo ahora», nicho religioso): oferta no identificada desde el API; verificar en la PC; re-medir ~12-05.
+- El Mundo de los Cursos 4/7 («Plantillas de Velas», COP, tanda de hoy) y Mi Aula Digital 0/4 («Pack Melamina 10.000 plantillas», USD, ≈4 d): bajo la vara. Edu Digital sigue (≥16/50, ya con tarjeta).
+
 CO 2026-11-30 (tarde): nada que pase la vara; se barrió teoría del piano en colores, piano desde cero pdf, teoría musical guía visual, escalas y acordes piano colores (CO) y 3 page_ids con 0 ads activos.
 **Señales del día CO (tarde, B piano-teoria-visual-prisma)**
 - ModStudy (p. 639333009273729): 32/32 con 7+ d por creación (tandas 11-16 a 11-23; «192 acordes dibujados sobre las teclas», «Una regla para los 12 tonos»; USD) pero 0 ACTIVE hoy; no estaba en el repo; re-medir ~12-04.
