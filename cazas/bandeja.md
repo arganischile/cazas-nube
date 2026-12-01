@@ -40,6 +40,12 @@ histórico.
 - Educação Física além da bola (p. 110729704860273) 0 / 26 (tandas ≤ 2,7 d: «Cadernos de Atividades de Educação Física» y «Simulado Comentado de BNCC»); re-medir ~12-05. Educa Kids (p. 1465145820014780) 0/7 («Por apenas 15 reais», ≤ 1,5 d); Marina Martins «Kit Completo R$10» 0/≥7 (≤ 1,3 d); Especialistavilhena «Alfabetização Fácil: 100 atividades» 0/≥7 (≤ 1,6 d); Universo Pedagógico 0/1 («Caderno Pedagógico 2027, 339 páginas R$ 14,90»).
 - Método Ninho Seguro (p. 720454961156565) «Kit Estimula Bebê» 3/9 (tandas 11-22 y 11-27), rival directo de Prof. Tine; brincandocrescendo.ofc «30 dias de brincadeiras 0-2 anos» 1/1.
 
+**Señales del día BR (2026-12-01, tarde, B perforar kit-documentos-consultorio-pt):**
+- Kit de Documentos do Consultório (p. 1331767043363980, PT) re-medido: **50 / 50 piso** con 7+ d (56 est.; antes 40/50), 5 tandas, última 11-22 (sin tanda nueva en ≈ 9 d); ya tiene tarjeta (2026-11-23), no se repite.
+- Vanguarda Docs (p. 1344384498755738, BR) 0 / 6 (tandas 11-28 y 11-30): clon BR del molde («18 módulos, toda a Psicologia», «contrato de terapia on-line», kits para corretores), BRL; re-medir ~12-08.
+- ElloCursos Psicologia (p. 100707588155691, BR) 42 / 50 piso (135 est.) pero escuela de cursos («acesso vitalício», oferta no identificada, ¿cursos en vivo?): sin tarjeta hasta ver el embudo en la PC.
+- PsicoMente 8/8 y Kit Posicionamento Nutri 8/8 (tanda única, < 10); en IT los clones Ethan Carter y Risorse per Psicologi están apagados (0 ACTIVE); FR y RO sin competencia visible.
+
 ### 🎯 «4 painéis por R$ 12,90» + «+200 modelos de bordados de Natal por R$ 10» — Mundo da Pedagogia BR · `moldes-bordado-riscos` · 2026-11-30 (tarde) · sesión BR
 - **Qué es:** página que rota ofertas digitales baratas en BRL: «Os 4 painéis por apenas R$ 12,90» (paneles de aula/pedagogía), «Apenas R$ 10» y «+200 Modelos» (moldes/riscos de bordado), hoy empujando «+200 Modelos Bordados de Natal»; formato probable PDF imprimible, entrega y precio real no verificados.
 - **Por qué es ganador:** cohorte 7+ **16 / 31** (31 activos = 31 en ALL) en BR · un solo page_id, ≥ 7 fechas de creación, ads creados hoy (operador vivo) · sin cara en el nombre de la página. **Ojo:** la cohorte es una sola tanda del 11-22 (13 ads «4 painéis» + 3 de R$ 10/«+200 modelos», 7,1-7,3 d; otro ad cruza 7 d en minutos); los bordados de Natal del 11-27/30 aún tienen 0 con 7+ d. PT/IT/FR/RO = 0 (ALL).
