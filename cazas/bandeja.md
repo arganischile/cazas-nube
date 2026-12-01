@@ -2060,6 +2060,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 210 Visual Psychopathology Study Sheets — Zentra Digital US · `guias-visuales-examen-digital-accademy-us` · 2026-12-01 · sesión EU
+- **Qué es:** pack digital de 210 fichas de estudio visuales de psicopatología (diagnóstico diferencial «look-alike», un mini caso y una pista por ficha, alineado DSM-5-TR; para móvil, iPad o imprimir). Precio no verificado (USD).
+- **Por qué es ganador:** cohorte ≥13 de ≥50 activos con 7+ d (piso: la API devuelve 50 de ~75 y los más viejos quedan fuera) de un solo page_id, mismo SKU en ≥4 tandas (11-17, 11-23, 11-25/26, 11-28/29), ads nuevos de hoy; marca sin persona. Longevidad por API, snapshot no verificado desde la nube. Mismo molde que Mente Académica (MX) y Harta Tulburărilor (RO).
+- **Qué hacer:** modelar tal cual (fichas visuales de diagnóstico diferencial para estudiantes de psicología) · destino sugerido IT/FR/BR/PT/RO (conteo por país por page_id no confiable: la API devuelve solo ads US; medir con nativas) · ángulo «una página, una pista, un mini caso».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1105623172639006)
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC antes de decidir.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día EU (mañana, 2026-12-01)**
+- Digital Box (p. 775996882268562): 8/18 con 7+ d («240 Visual Nursing Study Sheets», USD, tandas 11-23 y 11-27); a 2 de la vara, re-medir 12-03.
+- Kit Online (p. 694829257056991): 9/45 con 7+ d pero repartidos en 6 SKUs (Watch Repair, Massage, Mondes Miniatures, Pilotage privé, Soins infirmiers FR); ningún SKU ≥10. Labdigital 0/50 piso (más viejo ≈5,9 d).
+- Páginas nuevas con «visual atlas pdf» (todas ads de hoy): Uezen Resources (Visual Yoga Atlas), Classroom Atlas, Atlas Plano Obra, learndigital.shop, Atlas Visual Terapéutico: re-medir.
+
 EU 2026-11-30 (tarde, B perforar): nada que pase la vara; se barrió visual study guide exam, illustrated exam prep guide pdf, NCLEX, real estate, contractor license, electrician cheat sheets + 6 conteos por page_id.
 **Señales del día EU (tarde, 2026-11-30)**
 - Zentra Digital (p. 1105623172639006): 3/50 hoy («210 Visual Psychopathology Study Sheets», USD, est. 78), pero ~13 ads cruzan 7 d el 12-01 y ~17 el 12-02/03: re-medir 12-01 tarde/12-02; mismo molde que Harta Tulburărilor (RO) y Mente Académica (MX).
