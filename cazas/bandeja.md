@@ -1478,6 +1478,13 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-12-01 (mañana): nada que pase la vara; se re-midieron los 7 operadores MX en seguimiento (300 Mapas Mentales, Planner Hoy Solo 3, Tus Clases Online, Axo y Yo, Editorial MD, Psicologia & Recursos, Vida Práctica): todos los ≥10 ya tienen tarjeta previa.
+
+**Señales del día MX 2026-12-01 (mañana)**
+- Editorial MD (328781457261320): 9/9 con 7+ d (7/10 el 11-27), sube pero sin llegar a 10; ya con tarjeta del 11-17.
+- Tus Clases Online (103959345113295): 0/50 piso (139 est.), rota todo cada 2-4 d con SKUs navideños a $50-100 MXN; cohorte no medible.
+- 300 Mapas Mentales (1276104028925482): 3/13, sigue apagado en volumen.
+
 MX 2026-11-30 (tarde): nada que pase la vara; se barrió farmacología, ECG, dosis/goteo, laboratorio, urgencias y ventilación mecánica en enfermería.
 
 **Señales del día MX 2026-11-30 (tarde)**

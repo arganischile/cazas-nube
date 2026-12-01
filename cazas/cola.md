@@ -427,7 +427,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 | Terapia das Cores (600 riscos) | 110206475291825 | BR | 0/50 piso (80 est.) el 2026-11-19, tanda masiva 11-18 (USD); re-medir ~2026-11-25 · 2026-11-28: 10/10 una sola tanda del 11-12 (USD); re-medir ~12-05 |
 | Psicologia & Recursos 2025 (kits psicólogos) | 469568772899568 | MX | 16/16 el 2026-11-19 (tarjeta en bandeja); COP, 0 en CO; página hermana Psicología & Recursos 163465520189615 0/4 el 11-20 (SKU neuropsicología nuevo); 16/16 el 2026-11-27 (principal); re-medir ~2026-12-04 |
 | Inglés en Mapas | 1349240448283092 | MX | 0 activos el 2026-11-20 (apagado); sin re-medir salvo que reaparezca |
-| Tus Clases Online (megapack/moldes) | 103959345113295 | MX | 0/50 piso el 2026-11-20 (≤ 4,5 d, 102 est.); 0/50 piso el 2026-11-27 (202 est., tandas ≤ 2,6 d); re-medir ~2026-12-01 con `search_terms` por SKU |
+| Tus Clases Online (megapack/moldes) | 103959345113295 | MX | 0/50 piso el 2026-11-20 (≤ 4,5 d, 102 est.); 0/50 piso el 2026-11-27 (202 est., tandas ≤ 2,6 d); 0/50 piso (139 est., ≤ 4 d) el 2026-12-01; re-medir ~2026-12-08 |
 
 ## Rotación vigente
 
@@ -452,7 +452,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | MX (mañana) | C operadores (mar) | operadores-mx | en curso | en curso | — |
+| 2026-12-01 | MX (mañana) | C operadores (mar) | operadores-mx | 0 por keyword; 7 conteos por page_id (MX) | 0 tarjetas; Planner Hoy Solo 3 ≥42/50 piso, Axo y Yo 21/26, Psicologia & Recursos 16/22 (todos con tarjeta previa); Editorial MD 9/9; 300 Mapas 3/13; Tus Clases Online 0/50 (rota cada 2-4 d); Vida Práctica 1/3; ver RAW | operadores-mx re-medir ~2026-12-08 |
 | 2026-12-01 | FR (mañana) | A huella (mar) | — | guide étape par étape PDF, protocole PDF, fiches récapitulatives, carnet de bord PDF, kit imprimable, méthode PDF, planner numérique, cours vidéo enregistré, fiches prêtes, séances prêtes, cartes pour vos séances, 14,90 €, 19,90 €, outil professionnel PDF + ~35 conteos por page_id (FR; 2 subagentes de solo lectura) | 2 tarjetas (Publications de l'Upbility 20/34; Boîte du Thérapeute ≥26/62 piso); señales: Celine Marchand 24/49 oferta n/i, Camille Dubois ≥38/172, ABA Tools 43/50 (FR ~8), molde terapeutas en lanzamiento (Emma Bernard 0/30, ProfessionalHub 0/50) | 4 nodos nuevos virgen |
 | 2026-12-01 | RO (mañana) | B perforar (mar; virgen RO más viejo sin tocar en 7 d) | dosar-familiei-mente-que-sana-ro | `documente după deces`, `dosar de familie`, `ghid succesiune pdf` (ALL), `organizator documente familie` (ALL), `dosar de urgență familie documente` (ALL), `testament moștenire ghid pdf` (0 ALL) + 3 conteos por page_id (Mente que sana, Ghețu) | 0 tarjetas; Mente que sana 0/9 (todo de hoy, pivotó a libro para mujeres «epuizarea femeilor»); Ghețu 0/3; eje sin operador vivo en RO | dosar-familiei pasa a superficial; barrido superficial |
 | 2026-12-01 | IT (mañana) | C operadores (mar) | operadores-it | 0 por keyword; 11 conteos por page_id (IT; 8 por subagente de solo lectura) | 0 tarjetas; ≥10 con tarjeta previa: Mente Accademica 43/50, Metodo Universitario 38/50, MrGeppetto 34/34, Moretti 25/50, Impulso 22/42, Giulia Ferraresi 16/50 (bajó de 36); Maestro Kaito 11/50 primera vez ≥10 pero página-persona y oferta n/i (señal); apagados/chicos: L'angolo del Docente 0 ACTIVE, Crescere Giocando 0/4, Acordes 0/50, Lingua Chiara 0/50; informe RAW/cazas-auto/2026-12-01-it-C-operadores-it.md | operadores re-fechados |
