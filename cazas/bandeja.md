@@ -1209,6 +1209,7 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-01 (mañana): nada que pase la vara; se barrió documente după deces, dosar de familie, succesiune, organizator documente, testament (Mente que sana 0/9, todo de hoy, pivotó a libro para mujeres; Ghețu 0/3 lead magnet; Señales: sin operador vivo de documentos de familia en RO).
 RO 2026-11-30 (tarde): nada que pase la vara; se barrió fișe vizuale drept, barou, SSM, magistratură, cod civil/penal, legislația muncii, concurs poliție (Tuformulaexactashop 0 activos; Drept-academy, Studilex, Legalistul apagados; señal: Quillmark Editions 7/7 de hoy con el creativo «⭐», producto no identificado).
 
 ### 🎯 Serie de reseñas «⭐ (4,9/5,0)» — oferta no identificada — Digital Books RO · `resenas-digitalbooks-ro` · 2026-11-30 · sesión RO
