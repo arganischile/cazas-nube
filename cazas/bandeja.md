@@ -797,6 +797,31 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 eBooks de actividades para funciones ejecutivas y atención (niños 3+ y adolescentes) — Publications de l'Upbility FR · `fonctions-executives-ebooks-upbility-fr` (nodo nuevo) · 2026-12-01 · sesión FR
+- **Qué es:** una editorial que vende eBooks PDF de actividades listas para usar para padres, terapeutas y docentes: «59 activités pour un cerveau plus vif dès 3 ans», «Vitesse de traitement : 100+ activités», «Les 5 fonctions exécutives expliquées», guía de funciones ejecutivas para adolescentes, «Des fiches prêtes pour vos séances». Un ad de catálogo muestra los precios: 17,80 a 21,06 € por eBook, y un pack de 5 a 108,55 €.
+- **Por qué es ganador:** cohorte FR **20/34** (34 es el total, no un piso), un solo page_id, ads de 7 fechas distintas entre el 10-30 y el 11-30. Longevidad ≈ 31,5 d por API y 13 ads nuevos el 11-30, así que el operador sigue vivo. Es una página de marca editorial, no marca personal. EUR.
+- **Qué hacer:** modelar un «cuaderno de actividades de funciones ejecutivas» en PDF (atención, memoria de trabajo, flexibilidad, velocidad de procesamiento) por edades, de 3 a 6, de 7 a 12 y adolescentes. Ángulo: frases del día a día («Trois consignes d'affilée ? Là, il bloque», «Chaussures, manteau, bonnet… juste les chaussures»). Precio de entrada más bajo que el de ellos (9-12 € en lugar de 18-21 €). Destino sugerido: **BR/PT/RO/IT**. Antes de decidir, revisar en la PC si Upbility ya corre en esos idiomas: es una editorial multilingüe.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1671932236393052
+- **Landing:** no verificada desde la nube (`upbility.fr` no resuelve desde acá). Snapshots para abrir en la PC: https://www.facebook.com/ads/library/?id=1677468947288243 · https://www.facebook.com/ads/library/?id=1145224337986283
+- Score 1/4 (④ hueco probable; catálogo multi-título, no una sola oferta) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+### 🎯 «Système Automatique de Numérologie» / «Générateur de la Carte de l'Année 2027» — Boîte du Thérapeute FR · `numerologie-generateur-2027-fr` (nodo nuevo) · 2026-12-01 · sesión FR
+- **Qué es:** un sistema o generador de numerología que arma la «carte de l'année 2027» personal. Por API no se ve si es un PDF, una planilla o una herramienta online, y tampoco se ve el precio.
+- **Por qué es ganador:** cohorte FR **≥26/62**. Es un piso: la API devolvió 50 de 62, y aparecieron 2 maduros más por keyword. Un solo page_id, tandas del 11-16 y del 11-19, la última de hace 0,4 d. Longevidad ≈ 14,5 d por API. Página de marca, sin persona en el nombre. Moneda BRL: lo más probable es un operador brasileño exportando a Francia.
+- **Qué hacer:** modelarlo como PDF personalizable o planilla «tu año numerológico 2027» (año personal, meses, ciclos) con el ángulo «calculá tu 2027 en 2 minutos». Es una oferta **estacional**: rinde entre diciembre y enero, así que si se hace, se hace ya. Destino sugerido: **IT/RO/PT**; BR probablemente ya lo tiene el mismo operador.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=695207747000913
+- **Landing:** no verificada desde la nube (la API no trae la URL). Snapshots para abrir en la PC: https://www.facebook.com/ads/library/?id=957915523844130 · https://www.facebook.com/ads/library/?id=1587820963342585
+- Score 1/4 (④ hueco probable; formato sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día FR (2026-12-01, mañana, A huella):**
+- Celine Marchand (1315583334972181, USD): **24/49** con 7+ d, 9 fechas, ≈ 22,4 d, un solo título «Comment le pousser à vous officialiser ?» (pareja). Apareció con `cours vidéo enregistré`, así que es probable un curso grabado. Oferta, precio y cara sin identificar y el nombre es de persona: verificar en la PC si es marca personal antes de decidir.
+- Camille Dubois (1077014278820945, ya con tarjeta 11-20): ≥ 38 con 7+ d de ≈ 172 activos (antes ≥ 28/259). Sigue escalando, con un precio de 12,90 € visible.
+- ABA Tools (108617997275390, fábrica conocida): 43/50 con 7+ d entregados en FR, pero solo ~8 con título en francés («+500 Activités d'Ergothérapie Pédiatrique»). El resto está en inglés o italiano.
+- Molde «recursos listos para terapeutas» en lanzamiento (todos con 0 de 7+ d): Emma Bernard 0/30 («250 cartes pour vos séances», 14,90/19 €, re-medir ~12-04), ProfessionalHub 0/50 (est. 236, «7 tomes + 5 bonus»), Atlas Visuel 0/12, Elise Morel 0/5, Académie Prête 0/4.
+- Le Visage (339242839262497): 18/35 con 7+ d, títulos genéricos en FR/IT/DE, oferta sin identificar.
+
 ### 🎯 Método de dibujo realista a lápiz para principiantes «Le dessin s'apprend, ça n'est pas un don» — The Pencil Method FR · `methode-dessin-realiste-pencil-method-fr` (nodo nuevo, hijo de `dessin-portrait-debutants-fr`) · 2026-11-30 · sesión FR
 - **Qué es:** un método paso a paso de dibujo realista con grafito y lápices de color para adultos que «no tienen don»: «Votre premier portrait en 30 jours», «Un visage se décrit en cinq nombres», «Apprenez à voir, le reste suit», «20 minutes par jour». En Black Friday vende «toute la bibliothèque», por capítulos y con garantía de 30 días. Precio y formato no se ven por API: «le livre ouvert, à côté de votre feuille» hace pensar en un libro, digital o impreso.
 - **Por qué es ganador:** cohorte FR **≥42/50 piso** (est. 99 activos); los únicos 8 de menos de 7 d son la tanda de cierre de BF de hoy. Ads desde el 08-31 (≈ 91 d), en 8 fechas distintas (09-29, 10-08, 11-01, 11-11, 11-15/16…). En IT+PT+BR+RO suma otros 50/50 piso con 7+ d (est. 62), con creativos en italiano y portugués europeo. Página de marca, sin cara en los títulos (fantasma probable). Un solo operador, CAD.

@@ -332,3 +332,4 @@
 ## [2026-12-01] caza-auto | BR B perforar atividades-imprimir-professoras-br → 1 candidatos a bandeja
 ## [2026-12-01] caza-auto | IT C operadores operadores-it → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | RO B perforar dosar-familiei-mente-que-sana-ro → 0 candidatos a bandeja
+## [2026-12-01] caza-auto | FR A huella — → 2 candidatos a bandeja
