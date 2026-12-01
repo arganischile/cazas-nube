@@ -805,6 +805,22 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Lecciones de historia imprimibles «manipulables» para docentes («Imprimez et faites cours : l'Histoire se construit») — Active Classroom Resources FR · `histoire-manipulable-active-classroom-fr` (nodo nuevo, hijo de `cours-maths-prets-edt-labs-fr`) · 2026-12-01 (tarde) · sesión FR
+- **Qué es:** lecciones de historia listas para imprimir y dar en clase, en las que los alumnos «fabrican» la historia con sus manos (recortar, armar, construir). Apunta a docentes de primaria y collège. Formato digital imprimible; el precio no se ve por API.
+- **Por qué es ganador:** cohorte FR **35/46** (46 es el total, no un piso), un solo page_id. 13 de los maduros tienen título en francés y 22 en italiano («Stampa e insegna: la storia si costruisce»), también servidos en FR. Ads creados en 4 fechas (11-24, 11-25, 11-29, 11-30) y 14 nuevos en la última semana: el operador sigue vivo. ⚠️ Cohorte joven: los 35 maduros son de la tanda del 11-24 (≈ 7,9 d). El 11-20 era 0/16. Página de marca, sin persona. USD. Hermana probable con el mismo lanzamiento: La Classe Créative (1409653188900973) 20/40, que no se suma a la cohorte.
+- **Qué hacer:** modelar un pack PDF de «historia que se construye»: maquetas, líneas de tiempo para recortar, personajes y fichas por período, con guía para el docente. Ángulo: «imprimí y dá clase», cero preparación. Destino sugerido: **BR/PT/RO**. IT ya lo testea el mismo operador. Re-medir ~12-04 antes de producir, para confirmar que la tanda del 11-24 sigue viva.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1364442096753472
+- **Landing:** no verificada desde la nube (la API no trae la URL). Snapshots para abrir en la PC: https://www.facebook.com/ads/library/?id=1164712739828357 · https://www.facebook.com/ads/library/?id=29002272339455184
+- Score 1/4 (④ hueco probable en BR/PT/RO; cohorte de una sola tanda madura, embudo sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día FR (2026-12-01, tarde, B `cours-maths-prets-edt-labs-fr`):**
+- EDT Labs (1377084598812432, ya con tarjeta 11-23): FR **27/36** con tanda nueva el 11-28. Corre los mismos creativos en francés en IT 16/19, PT 22/28 y RO 19/24. Clon italiano «Matematica Pronta» (1555244327661347) 0/5, ≈ 6 d: re-medir ~12-04.
+- La Classe Créative (1409653188900973): 20/40 (el 11-27 era 0/50 piso). Hermana de Active Classroom Resources.
+- Pretty Little Teacher (398932843295914, ya con tarjeta 11-20): 36/50 piso, est. 76.
+- Dicas De Matemática (1349313435183854, BR): 12/31, «+500 Resumos de matemática», 11 fechas, ≈ 88 d. Para la sesión BR.
+- Multimalin (502351513130418): 49/50 piso, pero es un coffret físico de tablas de multiplicar, así que queda fuera. Luna di Cromo 0/22 y Alana Educa BR 0/33 son lanzamientos de hoy.
+
 ### 🎯 eBooks de actividades para funciones ejecutivas y atención (niños 3+ y adolescentes) — Publications de l'Upbility FR · `fonctions-executives-ebooks-upbility-fr` (nodo nuevo) · 2026-12-01 · sesión FR
 - **Qué es:** una editorial que vende eBooks PDF de actividades listas para usar para padres, terapeutas y docentes: «59 activités pour un cerveau plus vif dès 3 ans», «Vitesse de traitement : 100+ activités», «Les 5 fonctions exécutives expliquées», guía de funciones ejecutivas para adolescentes, «Des fiches prêtes pour vos séances». Un ad de catálogo muestra los precios: 17,80 a 21,06 € por eBook, y un pack de 5 a 108,55 €.
 - **Por qué es ganador:** cohorte FR **20/34** (34 es el total, no un piso), un solo page_id, ads de 7 fechas distintas entre el 10-30 y el 11-30. Longevidad ≈ 31,5 d por API y 13 ads nuevos el 11-30, así que el operador sigue vivo. Es una página de marca editorial, no marca personal. EUR.
