@@ -490,6 +490,11 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-02 (tarde, B kit-contabile-pratico-2027-it): nada que pase la vara; se barrió kit contabilità pdf, forfettari modelli excel, prima nota foglio excel, quaderni contabili partita iva, contabilità semplificata, budget familiare, rendiconto associazione + PT/FR/RO/BR.
+
+**Señales del día IT (tarde, 2026-12-02, kit-contabile)**
+- Giulia Ferraresi (p. 1299765756564104, «Kit Contabile Pratico 2027 · 7 quaderni + 8 bonus», USD): ≥27/50 piso con 7+ d (est. 150; subió de 16/50), ya tuvo tarjeta el 11-18; clon en PT Base Digital (p. 1276224245563902) 5/9, FR/RO/BR 0. Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 IT 2026-12-02 (A huella): nada que pase la vara; se barrió workbook pdf, template notion, tracker stampabile, dispense pdf, appunti scritti a mano, tavole disegnate, libro illustrato pdf, piano alimentare pdf, pacchetto pdf bonus, mini corso registrato + 16 conteos por page_id (nadie con 10+ de 7+ d en un solo eje y oferta identificada).
 
 **Señales del día IT (2026-12-02, huella)**
