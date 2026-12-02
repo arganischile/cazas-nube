@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-02 (tarde, B perforar red-kit-reforma-tributaria-br): nada que pase la vara; se barrió `planilhas reforma tributária`, `posts prontos escritório contábil`, `planilhas prontas contador`, `modelos prontos contabilidade pdf` (BR/PT), `checklist fiscal planilha contador`. Señales: Reforma Tributária 6/15 (pivoteó a «200 Posts para Instagram de escritório contábil»; 7 ads cruzan 7 d el 12-08, re-medir ~12-09), Explica Aí 0/10 (tanda de 12-01), Contabilidade Sem Bloqueios 0 en BR (USD, sin medir PT).
+
 ### 🎯 Kit Estimula Bebê™ — Método Ninho Seguro BR · `atividades-bebes-1-2-anos-prof-tine-br` · 2026-12-02 · sesión BR
 - **Qué es:** kit digital de estimulación para bebés dirigido a madres («Kit Estimula Bebê™»; un segundo SKU menor «Biblioteca de Primeiros Cuidados do RN»); formato probable PDF/actividades imprimibles, BRL; precio y entrega no verificados.
 - **Por qué es ganador:** cohorte 7+ **22 / 27** activos en BR · un solo page_id · 20 fechas de creación distintas (ad más viejo ≈ 105 d, más nuevo ≈ 2 d: operador vivo) · casi todo un único SKU (25 ads con el mismo título) · rival directo de Prof. Tine (tarjeta 12-01): dos operadores en el mismo molde = prueba de demanda. Subió de 3/9 (12-01) a 22/27 hoy por tandas de 11-22/27 que cruzaron 7 d.
