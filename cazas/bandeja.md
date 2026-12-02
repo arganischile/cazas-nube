@@ -837,6 +837,22 @@ IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Packs de ejercicios ilustrados para entrenadores («200 Exercices de Golf Illustrés pour 8 €», judo, chant) — Alonso Ferrer FR · `fiches-exercices-coachs-alonso-ferrer-fr` · 2026-12-02 · sesión FR
+- **Qué es:** fábrica de packs digitales de ejercicios/fichas ilustradas «à portée de main» para profes y entrenadores: golf («200 Exercices de Golf Illustrés», «200 exercices, 8 catégories», «pour 8 €»), judo («300 exercices de judo»), canto («50 Cours de Chant Prêts à l'Emploi») y, desde el 11-27, poda («60 Fiches Visuelles de Taille des Arbres Fruitiers», «100 Techniques Illustrées de Taille de la Vigne»). Cuenta USD; precio visto solo en un título (8 €).
+- **Por qué es ganador:** 28 de 38 ads activos en FR con 7+ días, un solo page_id; solo el SKU golf da 12-13/13 (tandas 10-24 ×6 y 11-06 ×6, ≈ 39 d), judo 8/8 (10-03→10-24), canto 7/7 (≈ 73 d); 8 fechas de creación y una tanda nueva del 11-27 (operador vivo que abre SKU). Nombre de persona en la página pero vende cuatro rubros a la vez: persona-fachada, no marca personal (verificar caras en la PC). Mismo molde que Hugo Jean («300 jeux prêts à utiliser», tarjeta 11-16).
+- **Qué hacer:** modelar el molde «N ejercicios ilustrados por deporte/oficio, 8 €» empezando por golf (el SKU con más volumen) y sumar deportes por tandas; destinos: FR mismo, IT (esercizi golf illustrati), BR/PT (exercícios de golfe / futsal ilustrados), RO. Ángulo: «fini les exercices toujours répétés — variez vos entraînements sans préparer».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1311041168761778&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (formato PDF, precio real, escalera n/e). Snapshots: https://www.facebook.com/ads/library/?id=1468192688525051 · https://www.facebook.com/ads/library/?id=1566464165285466
+- Score n/4 (2/4 provisorio: duplicación ×12 en golf y longevidad ≈ 39-73 d; embudo y hueco sin ver) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-02-fr-B-guitare-pdf-endroit-opportunites-fr.md`
+
+**Señales del día FR (2026-12-02, mañana, B guitare-pdf):**
+- L'endroit des opportunités (1386430204553021): 21/26 (sube de 24 activos a 26, tandas nuevas 11-26 ×2 y 11-27 ×3; ya con tarjeta 11-24); 0 ads en IT/PT/BR/RO.
+- Douglas Fenwick (1478231942034995): 9/26 «Bibliothèque de Partitions pour Piano · 410 morceaux» (USD); 16 ads del 11-29/30 cruzan 7 d → re-medir ~12-07.
+- Les fous du piano (1769345730001497): 28/28 pero solo 2 fechas (03-31, 07-14), nada en 30 d: posible zombi.
+- Adds.BBM (783843138155430): 0/4 «Partitions de piano en PDF · Accès immédiat» con el título «Téléchargez maintenant 4.9/5» de L'endroit (posible red hermana); re-medir ~12-09.
+- Guitar Scaler (210533382484891): 0/4 «Découvre la méthode», todo del 12-01; re-medir ~12-08.
+
 ### 🎯 Lecciones de historia imprimibles «manipulables» para docentes («Imprimez et faites cours : l'Histoire se construit») — Active Classroom Resources FR · `histoire-manipulable-active-classroom-fr` (nodo nuevo, hijo de `cours-maths-prets-edt-labs-fr`) · 2026-12-01 (tarde) · sesión FR
 - **Qué es:** lecciones de historia listas para imprimir y dar en clase, en las que los alumnos «fabrican» la historia con sus manos (recortar, armar, construir). Apunta a docentes de primaria y collège. Formato digital imprimible; el precio no se ve por API.
 - **Por qué es ganador:** cohorte FR **35/46** (46 es el total, no un piso), un solo page_id. 13 de los maduros tienen título en francés y 22 en italiano («Stampa e insegna: la storia si costruisce»), también servidos en FR. Ads creados en 4 fechas (11-24, 11-25, 11-29, 11-30) y 14 nuevos en la última semana: el operador sigue vivo. ⚠️ Cohorte joven: los 35 maduros son de la tanda del 11-24 (≈ 7,9 d). El 11-20 era 0/16. Página de marca, sin persona. USD. Hermana probable con el mismo lanzamiento: La Classe Créative (1409653188900973) 20/40, que no se suma a la cohorte.
