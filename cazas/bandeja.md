@@ -1313,6 +1313,8 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-02 (tarde): nada que pase la vara; se barrió hărți mentale (engleză, 300, conceptuale, bacalaureat, istorie/geografie) + conteos por page_id. Señales: Impulso Digital 4/7 («300 hărți mentale asistent medical», BRL), Engleza pe Tavă 0/11+ de ≤ 1,7 d («310 hărți mentale A1–C2», USD; re-medir ~12-09), Idea Hub 0/4 y Daily Learn 0/2 (≈ 5,7 d), C&P 0/18 de ≤ 2 d.
+
 
 ### 🎯 «X în imagini» (2.º operador del molde) — libros ilustrados PDF por oficio — Rowan House Press RO · `red-prin-desene-rowan-mesa-ro` · 2026-12-02 · sesión RO
 - **Qué es:** serie de libros «<tema> în imagini / un subiect pe pagină / cu desene» (Fizioterapia, Lăcătușul, Securitatea Muncii, Calcule și Dozaje + 2 memoratoare, Dozele în cinci pași, «210 ședințe gata de folosit») con «Preț de lansare», vista previa de páginas y regalos; USD. Precio y formato exactos no visibles por API (entrega digital por el copy).
