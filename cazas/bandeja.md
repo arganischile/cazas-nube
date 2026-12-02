@@ -26,6 +26,29 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Kit Estimula Bebê™ — Método Ninho Seguro BR · `atividades-bebes-1-2-anos-prof-tine-br` · 2026-12-02 · sesión BR
+- **Qué es:** kit digital de estimulación para bebés dirigido a madres («Kit Estimula Bebê™»; un segundo SKU menor «Biblioteca de Primeiros Cuidados do RN»); formato probable PDF/actividades imprimibles, BRL; precio y entrega no verificados.
+- **Por qué es ganador:** cohorte 7+ **22 / 27** activos en BR · un solo page_id · 20 fechas de creación distintas (ad más viejo ≈ 105 d, más nuevo ≈ 2 d: operador vivo) · casi todo un único SKU (25 ads con el mismo título) · rival directo de Prof. Tine (tarjeta 12-01): dos operadores en el mismo molde = prueba de demanda. Subió de 3/9 (12-01) a 22/27 hoy por tandas de 11-22/27 que cruzaron 7 d.
+- **Qué hacer:** modelar «kit de estimulación para bebés 0-2 años, PDF» · destino sugerido: Portugal / Italia / Francia · ángulo: madres primerizas, estimulación temprana sin pantallas; verificar en la PC embudo, precio y que no haya cara/curso detrás.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=720454961156565)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+### 🎯 «Material Completo (14,90)» — Pedagogia toda hora BR · `atividades-imprimir-professoras-br` · 2026-12-02 · sesión BR
+- **Qué es:** material pedagógico imprimible para profesoras vendido a R$ 14,90 (título único «Material Completo (14,90)⭐»); formato probable PDF, BRL; contenido exacto y entrega no verificados.
+- **Por qué es ganador:** cohorte 7+ **11 / 18** activos en BR (18 = 18 en total) · un solo page_id · 6 fechas de creación (tandas 11-17 a 11-20 y 11-24; más nuevo ≈ 1,2 d, más viejo ≈ 10 d) · un solo SKU y precio-piso · sin cara en el nombre de la página. **Ojo:** ventana corta (≈ 10 d) y cohorte justo sobre la vara; las tandas de 11-24 siguen cruzando 7 d.
+- **Qué hacer:** modelar «material completo para profesoras, PDF a precio piso (~€ 3-4)» · destino sugerido: Portugal / Italia / Francia · ángulo: todo-en-uno listo para imprimir; re-medir ~12-05 para confirmar que no se apaga.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1125985067265074)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC qué contiene el «Material Completo».
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día BR (2026-12-02, mañana, C operadores):**
+- Tudo sobre unhas 27/50 piso (≥41 uniendo `guia`+`moldes`; est. 105, 10 fechas): estable, ya con tarjeta 11-28; Rafael Piano Fácil BR 43/47 (USD) y Prof. Tine 40/42: estables, ya con tarjeta; Kit de Documentos PT 25/31 (USD, ya con tarjeta); Organize com Ju 17/26 («Casa Leve 60» 15 + «Dobras que Ficam» 5), tarjeta vigente, marca personal por juzgar.
+- Arte Wisdom 11/32 (multi-SKU: «Bordados de Refúgio» 17, «Pinte sua taça» 9; ads sueltos hasta 243 d): sin tarjeta, efecto «ad viejo» y ¿taza física?; Mapas e Guias Visuais 6/42 (un SKU, tanda de 14 ads de 12-01 cruzan 7 d ~12-08); Mundo da Pedagogia 5/18 (bajó de 16/31); Guia dos Benefícios 6/6 (<10).
+- Apagados/sin cohorte: Caderno do Aprovado 0/50 piso (todo ≤ 1,7 d, «Entre no grupo da Black»: grupo gratuito = carnada), Edital Master 0/50 (apostilas por cargo R$ 57-97, ≤ 1,7 d), Fluente com Legenda 0/50 piso (est. 247, todo del mismo día), WebHoje 0/9 (7 ads a 6,95 d), Vanguarda Docs 0/6, Nannyvarie 3/6, Isabela Luz 0 activos.
+
 ### 🎯 Atividades para bebês de 1 e 2 anos («Atividades prontas para ajudar seu filho») — Prof. Tine BR · `atividades-imprimir-professoras-br` · 2026-12-01 · sesión BR
 - **Qué es:** pack de actividades imprimibles para bebés/niños de 1-2 años dirigido a madres (títulos «Seu bebê tem 1 ou 2 anos?», «Férias com menos telas e mais aprendizagem!», «Atividades prontas para ajudar seu filho!»); formato probable PDF, ads en BRL; precio y entrega no verificados (CTA «Saiba mais!», un ad dice «Últimas vagas – promoção!»: ¿hay un back-end tipo programa/curso?).
 - **Por qué es ganador:** cohorte 7+ **40 / 44** activos en BR (ALL no corrido) · un solo page_id · ≥ 8 fechas de creación entre 2026-06 y 2026-11 (los ads más viejos activos son de ≈ 47-170 d; tandas 10-08, 10-30, 11-10, 11-21/22 y 11-28) y ads creados hace 2-3 d (operador vivo) · lleva ≥ 6 meses en el aire. PT = 0 (ALL). **Ojo:** la página se llama «Prof. Tine» (persona/apodo); no se pudo ver si hay cara en los creativos.

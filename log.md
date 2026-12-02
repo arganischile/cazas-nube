@@ -343,3 +343,4 @@
 ## [2026-12-01] caza-auto | MX B perforar manuales-visuales-oficios-mx (tarde) → 0 candidatos a bandeja
 ## [2026-12-01] caza-auto | CO B cursos-oficios-casa-procemento-co (tarde) → 0 candidatos a bandeja
 ## [2026-12-02] caza-auto | EU C operadores US → 0 candidatos a bandeja
+## [2026-12-02] caza-auto | BR C operadores → 2 candidatos a bandeja
