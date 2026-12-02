@@ -1570,6 +1570,16 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-12-02 (mañana): nada que pase la vara; se barrió checklist pdf, plantillas editables, guía pago único, curso grabado WhatsApp, acceso inmediato bonos, ejercicios ilustrados, fichas visuales, PDF por WhatsApp (8 huellas) + 7 conteos por page_id.
+
+**Señales del día MX 2026-12-02 (mañana)**
+- Negocio en Regla (1382378091630921): 7/31 con 7+ d (USD, «carpeta de seguridad e higiene lista», ≥ 8 fechas, operador vivo); 4 ads cruzan 7 d el 12-03/04 → re-medir 12-04; oferta y embudo n/v desde la nube.
+- Inspección Lista (1491402277389772): 0/6 de hoy (STPS, «ya hecha en Word», MXN), mismo nicho que Negocio en Regla; re-medir ~12-09.
+- Neri Designer (303587820364240): 0/50 piso de hoy («500+ artes editables», descuento solo hoy); re-medir ~12-09.
+- Entrenador Perez (1540716935784566): 0/8 «200 ejercicios de tenis ilustrados» (USD), molde igual al de Alonso Ferrer FR; re-medir ~12-04.
+- Hijos y Adicciones (1512430675286118): 0/10 con solo 2 fechas de creación («Guía para padres + 5 Bonos», MXN); re-medir ~12-06.
+- Lanzamientos de hoy sin cohorte: Claudia Herrera (kits «500 ejercicios $150 MXN»), Tus clases creativas («+120 cómics»), Elevify (kinesiología), Campo Sistémico (baraja constelación), PVC QUE VENDE (oferta n/i).
+
 MX 2026-12-01 (tarde): nada que pase la vara; se barrió plomería, soldadura, refrigeración, carpintería, albañilería, electricidad, mecánica de motos (8 keywords) + 9 conteos por page_id.
 
 **Señales del día MX 2026-12-01 (tarde)**
