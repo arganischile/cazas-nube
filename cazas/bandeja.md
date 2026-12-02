@@ -2162,6 +2162,13 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-02 (mañana): nada que pase la vara; se re-midieron 15 operadores US (Methodyco, Digital Accademy, RMKLY, Amen Core, Fenix Library, Session Ready, Mapa do Inglês, Realifestation, Emily D, Bop Jazz, Planner Lovers, Quinn Morrissette, American MAH JONGG, The art of tarot, Digital Megy), todos ya con tarjeta, con cohorte < 10 o marca personal.
+
+**Señales del día EU**
+- American MAH JONGG baja a 9/34 con 7+ d (antes 17/28), tanda de 25 ads nuevos el 12-01.
+- Fenix Library: lanzamiento diario de SKUs (dental, ABG, ECG, seguros, RV) desde 11-29, 0 de los 50 más nuevos con 7+ d; re-medir ~12-04.
+- Methodyco: 50 ads ≤ 6 d, cruza 7 d ~12-03; SKU nuevo Work Bundle $25,97.
+
 EU 2026-12-01 (tarde): nada que pase la vara; se barrió estudio bíblico US (bible study guide pdf, christian bible journal printable, scripture study workbook, devotional ebook, Sunday school printable) — Christian Knowledge ≥17 con 7+ d pero oferta sin identificar; Hannah Brooks y Defend Your Faith 0/50 (≤ 6 d).
 
 ### 🎯 210 Visual Psychopathology Study Sheets — Zentra Digital US · `guias-visuales-examen-digital-accademy-us` · 2026-12-01 · sesión EU
