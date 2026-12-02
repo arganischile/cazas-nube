@@ -488,6 +488,15 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-02 (A huella): nada que pase la vara; se barrió workbook pdf, template notion, tracker stampabile, dispense pdf, appunti scritti a mano, tavole disegnate, libro illustrato pdf, piano alimentare pdf, pacchetto pdf bonus, mini corso registrato + 16 conteos por page_id (nadie con 10+ de 7+ d en un solo eje y oferta identificada).
+
+**Señales del día IT (2026-12-02, huella)**
+- Margot Sinclair (p. 1330674750140116, «Appunti di Infermieristica scritti a mano», USD): 8/36 con 7+ d; 7 ads de 6,4 d cruzan 7 d hoy ~20:00 CLT y 6 más mañana → ≈21/36 el 12-03; página-persona sin cara en títulos, oferta/precio n/i; re-medir 12-03 (candidata a tarjeta si sigue viva y no es marca personal).
+- Studio Visivo (p. 1453132321211846): 29/45 en italiano «Scopri il materiale 👉» con 7+ d (34/50 piso en total; BRL/USD; tandas 11-16/21/26; era 8/25 el 11-19), pero el título no dice qué vende: verificar en la PC qué producto es antes de decidir.
+- Red «guías ilustradas + 2 regalos» (USD, factoría): Linework Books 10/15 (esame di caccia 5/5, vetroresina 5/5; porto d'armi 0/5; sin eje ≥10), Pencraft Manuals 0/20 (10 ads de hoy), Pixel Academy 1/17, Smarter Guides HQ 0/50 piso (≤ 3,4 d), Leonard Briarstone 0/18; re-medir ~12-05.
+- The Oops Crew (p. 1424078144112757): 19 ads de 5,2 d («3 libri a fumetti al prezzo di 1», abilidades prácticas para niños; ¿ebook o físico? n/i); cruzan 7 d ~12-04, re-medir 12-04/05.
+- Giulia Ferri 0/23 («+100 Schede da consultare in 3 secondi», ≤ 4,2 d); Mia Parker 0/14 («138 Schede di Cosmetologia», IT/ES/DE); Pack de Plantillas 10/36 pero los de 7+ d son EN/ES (los italianos ≤ 1,6 d); Fernanda Oller 6/18 multi-SKU.
+
 IT 2026-12-01 (tarde): nada que pase la vara; se barrió quadri da stampare, schemi quadri elettrici, manuale elettricista, schema unifilare, poster arte digitale, impianti elettrici corso, idraulico guida (Studio Quadri resultó ser software de cuadros eléctricos, 4/50 con 7+ d).
 
 IT 2026-12-01 (C operadores): nada que pase la vara con tarjeta nueva; se barrieron 11 operadores por page_id (Giulia Ferraresi, Silvia Moretti, Impulso Digital, Mente Accademica, Metodo Universitario, MrGeppetto, Maestro Kaito, Acordes en Claro, Lingua Chiara, L'angolo del Docente, Crescere Giocando).
