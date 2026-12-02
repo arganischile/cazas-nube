@@ -1595,6 +1595,13 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-12-02 (tarde): nada nuevo que pase la vara; se barrió colorimetría curso grabado, colorimetría aplicada bonos, Elevify, yoga/masaje/uñas/tarot con bonos, fórmulas de colorimetría, anatomía aplicada, maquillaje pdf, barbería (9 keywords) + 3 conteos por page_id.
+
+**Señales del día MX 2026-12-02 (tarde)**
+- Elevify (1173579039169074): 48/79 con 7+ d en MX (piso 50, USD; ya tiene tarjeta del 11-25 «Colorimetría Aplicada»); la plantilla «<especialidad> Aplicada · 4 bonos de regalo» ya cubre colorimetría, kinesiología, yoga, pilates, masaje, running, uñas, tarot, gym; sigue vivo, ≥ 2 ads de hoy (kinesiología).
+- Beauty Pro Lab (1512161825305057): 3/5 con 7+ d («+30 fórmulas de colorimetría por $64 MXN»), 2 ads de ayer; re-medir ~12-09.
+- NOVA HOUSE (1420041697854671): 0/4 («Anatomía Aplicada a la Clase de Danza · 5 bonos», clon de la plantilla Elevify, ≤ 6,9 d); Vital Pro (1418749547994229) 0/5 de hoy («Guía + 5 bonos», precio de lanzamiento); re-medir ~12-09.
+
 MX 2026-12-02 (mañana): nada que pase la vara; se barrió checklist pdf, plantillas editables, guía pago único, curso grabado WhatsApp, acceso inmediato bonos, ejercicios ilustrados, fichas visuales, PDF por WhatsApp (8 huellas) + 7 conteos por page_id.
 
 **Señales del día MX 2026-12-02 (mañana)**
