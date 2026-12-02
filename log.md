@@ -358,3 +358,5 @@
 ## [2026-12-02] caza-auto | FR B kit-therapeutique-ados-therapy-toolkit-fr (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | MX B huella-mx-elevify-aplicada (tarde) → 0 candidatos a bandeja
+
+## [2026-12-02] caza-auto | CO B cuaderno-medicina-app-co (tarde) → 0 candidatos a bandeja

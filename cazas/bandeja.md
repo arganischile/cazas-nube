@@ -1962,6 +1962,13 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-02 (tarde): nada que pase la vara; se barrió Cuaderno de Medicina - APP (page_id), resúmenes medicina pdf, resúmenes enfermería, apuntes odontología, fichas farmacología.
+
+**Señales CO 2026-12-02 (tarde):**
+- Cuaderno de Medicina - APP (p. 1372929795909878): 38/≥50 con 7+ d (piso; est. 185 activos), sigue escalando con creativos de 12-01; ya tiene tarjeta del 11-23 y es app, no PDF («Imprime y anilla tu cuaderno» sugiere también cuaderno impreso).
+- PharmaSystem (p. 1564757733384842) 0/7 y Atlas Visual de Psicofarmacología Colombia (p. 1523399990846099) 0/4: ads de 11-30→12-01, USD, «Descarga ahora»; formato n/i; re-medir ~12-08.
+
+
 CO 2026-12-02 (mañana): nada que pase la vara; se barrió manualidades fáciles pdf, manualidades navideñas moldes, macramé patrones pdf, foami moldes pdf, `por solo $10.000 pesos`, manualidades rentables curso grabado (ALL) y 5 page_ids.
 **Señales del día CO (mañana, B manualidades-10000-creaciones-sencillas-co)**
 - Productos digitales (p. 861281707076822): 34/50 piso con 7+ d, COP, «+ de N alumnos inscritos» (curso/megacurso); oferta, embudo y precio no identificados desde la nube (sin URL, snapshot 403); 0 en BR/PT/IT/FR/RO; re-medir ~12-06 y verificar en la PC.
