@@ -1306,6 +1306,20 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 «X în imagini» (2.º operador del molde) — libros ilustrados PDF por oficio — Rowan House Press RO · `red-prin-desene-rowan-mesa-ro` · 2026-12-02 · sesión RO
+- **Qué es:** serie de libros «<tema> în imagini / un subiect pe pagină / cu desene» (Fizioterapia, Lăcătușul, Securitatea Muncii, Calcule și Dozaje + 2 memoratoare, Dozele în cinci pași, «210 ședințe gata de folosit») con «Preț de lansare», vista previa de páginas y regalos; USD. Precio y formato exactos no visibles por API (entrega digital por el copy).
+- **Por qué es ganador:** cohorte por page_id **18/23** activos con 7+ d (8-15 d; antes 8/23 el 11-28) · 3 tandas de creación (11-16, 11-22/23, 12-01) → operador que repone SKUs · mismo molde que Studio Facile (1232…: 22/22 con 7+ d, todo en rumano, y 1272…: ≈17/40 hoy; ya con tarjeta del 11-23) → ahora son ≥ 3 páginas distintas corriendo el molde en RO · sin cara ni nombre propio.
+- **Qué hacer:** modelar una colección «<oficio> în imagini» en PDF con vista previa de páginas; priorizar temas que repiten entre operadores (fisioterapia, contabilidad, securitatea muncii, enfermería/dozaje) · destino RO, luego PT/BR/IT/FR · ángulo «un subiect pe pagină» + regalo · **aviso:** ningún SKU suelto llega a 10 (Lăcătușul 5, Securitatea 5, Dozaje 8; Fizioterapia 5 de hoy sin 7 d): la cohorte es del catálogo; verificar en la PC antes de decidir.
+- **Ads Library:** [RO · Rowan House Press (103448682074390)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=103448682074390)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (¿tienda o checkout por tema? precio, entrega).
+- Evidencia: API; snapshot y embudo no verificados desde la nube · longevidad por API, snapshot no verificado desde la nube · Score 2/4 · Decisión: —
+
+**Señales del día RO 2026-12-02 (mañana, modo C)**
+- Studio Facile (1232011766670582): 22/22 con 7+ d, todo en rumano (más estable que el 15/26 de la tarjeta del 11-23); (1272162682644374): 40 est., ≈17/40 con 7+ d en RO + 9 ads en inglés de 11-30/12-01 y tanda nueva de hoy (9); ya con tarjeta.
+- Știința Bunicilor/Textomat (1385991297929264): 0/17 con 7+ d (la tanda de 13 ads es de las últimas ~hs; 5 de 11-25/27 aún en 6,3-6,8 d); cruzan 7 d entre hoy y 12-03 pero los 13 «curent/frigider» recién arrancaron; re-medir ~12-04.
+- Edulabs Resources (1057793390758198): 7/18 (5 rumanos «Logopedie gata de predat» + 2 en inglés); tandas nuevas Masaj Aplicat y Anatomie (≤ 4 d); re-medir ~12-05.
+- Atlas Terapeutic Vizual (1408033785736088): 0/10 (todo de hoy, «FizioHarta · 54 de teme»; bajó de 37/50 piso); re-medir ~12-07. Crearis Digital (1111358908733137): 0 activos.
 RO 2026-12-01 (tarde, modo B): nada que pase la vara; se barrió ghid supraviețuire pdf, fără curent electric, rezerve de urgență, kit supraviețuire, conservarea alimentelor, abilități pierdute, manual de supraviețuire (+ IT/FR/BR/PT = 0).
 
 **Señales del día RO 2026-12-01 (tarde, modo B)**

@@ -346,3 +346,5 @@
 ## [2026-12-02] caza-auto | BR C operadores → 2 candidatos a bandeja
 ## [2026-12-02] caza-auto | IT A huella → 0 candidatos a bandeja
 ## [2026-12-02] caza-auto | FR B guitare-pdf-endroit-opportunites-fr → 1 candidatos a bandeja
+
+## [2026-12-02] caza-auto | RO C operadores → 1 candidato a bandeja
