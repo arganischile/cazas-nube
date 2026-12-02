@@ -1930,6 +1930,11 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-02 (mañana): nada que pase la vara; se barrió manualidades fáciles pdf, manualidades navideñas moldes, macramé patrones pdf, foami moldes pdf, `por solo $10.000 pesos`, manualidades rentables curso grabado (ALL) y 5 page_ids.
+**Señales del día CO (mañana, B manualidades-10000-creaciones-sencillas-co)**
+- Productos digitales (p. 861281707076822): 34/50 piso con 7+ d, COP, «+ de N alumnos inscritos» (curso/megacurso); oferta, embudo y precio no identificados desde la nube (sin URL, snapshot 403); 0 en BR/PT/IT/FR/RO; re-medir ~12-06 y verificar en la PC.
+- Creaciones Sencillas (p. 1269114056280445): 0 ads en ALL (apagada); nodo cerrado como superficial.
+
 CO 2026-12-01 (tarde): nada que pase la vara; se barrió `microcemento curso`, pintura paredes, drywall, instalación eléctrica residencial, plomería, estuco veneciano (ALL), refrigeración, carpintería planos, reparación electrodomésticos (CO) y 7 page_ids.
 **Señales del día CO (tarde, B cursos-oficios-casa-procemento-co)**
 - Ebooks Planet (p. 717018201488574): 0/30 ACTIVE con 7+ d (el más viejo ≈ 5,2 d; ola 11-26→12-01), «📘 Paquete de <oficio> por 11.99 USD» en ≈ 11 oficios (microcemento, albañilería, steel frame, gas, plagas, A/C, incendios, generadores, soldadura…), ALL 1130 est.; embudo n/v; re-medir ~12-05.
