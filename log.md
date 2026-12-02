@@ -355,3 +355,4 @@
 ## [2026-12-02] caza-auto | BR B red-kit-reforma-tributaria-br (tarde) → 0 candidatos a bandeja
 ## [2026-12-02] caza-auto | IT B kit-contabile-pratico-2027-it (tarde) → 0 candidatos a bandeja
 ## [2026-12-02] caza-auto | RO B red-300-harti-mentale-ro (tarde) → 0 candidatos a bandeja
+## [2026-12-02] caza-auto | FR B kit-therapeutique-ados-therapy-toolkit-fr (tarde) → 1 candidatos a bandeja

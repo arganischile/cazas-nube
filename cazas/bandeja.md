@@ -843,6 +843,22 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Sesiones de terapia listas para aplicar («Arrêtez d'improviser vos séances» · «EMDR sans improvisation») — Báu do Terapeuta FR (+ Terapeuta Moderno, mismo operador) · `seances-pretes-emdr-bau-do-terapeuta-fr` (nodo nuevo) · 2026-12-02 (tarde) · sesión FR
+- **Qué es:** pack digital de sesiones/protocolos listos para terapeutas («21 séances complètes, prêtes à appliquer»; en español el mismo page_id corre «21 Protocolos Listos para Sesiones de Reprogramación Mental») + kit EMDR «sans improvisation» (las 8 fases organizadas); cuenta USD, precio no visto.
+- **Por qué es ganador:** cohorte **14 / 14** activos en FR con 7+ días (total, no piso), un solo page_id; tanda 11-17 ×13 (≈ 15 d) + 1 ad del 09-22 (≈ 71 d); en ALL 118 ads del mismo molde relanzados cada 2-5 días desde 10-07 (fábrica viva, no zombi). Página genérica sin persona. La fanpage hermana Terapeuta Moderno corre lo mismo con 12/12 (no se suma).
+- **Qué hacer:** modelar el molde «N sesiones completas listas para aplicar» para terapeutas (EMDR, TCC, reprogramación) en PDF; destinos: RO y PT/BR con creativos nativos (allí el operador solo corre sus creativos en francés) y FR mismo; IT tiene un solo ad italiano del hermano. Ángulo: «el paciente llega mañana y la sesión ya está escrita».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=881414335064174&search_type=page&media_type=all> · hermano: <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=823906397475981&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC formato, precio y escalera n/e. Snapshots: https://www.facebook.com/ads/library/?id=2039605406704796 · https://www.facebook.com/ads/library/?id=1078191048527511 · https://www.facebook.com/ads/library/?id=1161977282944052
+- Score n/4 (2/4 provisorio: duplicación ×13 y relanzamiento continuo, 118 en ALL; embudo y precio sin ver) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-02-fr-B-kit-therapeutique-ados-therapy-toolkit-fr-tarde.md`
+
+**Señales del día FR (2026-12-02, tarde, B `kit-therapeutique-ados-therapy-toolkit-fr`):**
+- Therapy Toolkit (102506312071455): 50/50 piso con 7+ d (est. 85), SKU FR vivo (tandas 09-26 y 11-20); ya tuvo tarjeta 11-25. En RO aparece la copia «Kit Terapie Adolescenți» de Aneta Grigore (1367074466497025) 0/7, ≤ 3 d: el hueco RO empieza a cerrarse.
+- Claire Morel · Fiches pour les pros des ados (1467051396491578): 8/17 («112 fiches de travail pour ados», USD, 5 fechas 11-21→12-01); 6 cruzan 7 d el 12-04 → re-medir (posible tarjeta; verificar persona en la PC).
+- Resources for Therapists (887696784418388): 6/48 (BRL; «Atlas : 120 cartes mentales pour 9 €» ×28 de 11-30/12-01); re-medir ~12-08.
+- Creative Psychology (1438579576008391) 0/36 y Psy.creativetherapy (1419550437915304) 0/20: kits imprimibles para terapeutas, todo ≥ 11-26; re-medir ~12-04.
+- Cementerios: Marcella Luz «Kit Cabinet Ludique 4,90 €» y Famille en Équilibre, 0 activos; La Mallette Anxiété 0/8 (EMDRFiches, de ayer).
+
 
 ### 🎯 Packs de ejercicios ilustrados para entrenadores («200 Exercices de Golf Illustrés pour 8 €», judo, chant) — Alonso Ferrer FR · `fiches-exercices-coachs-alonso-ferrer-fr` · 2026-12-02 · sesión FR
 - **Qué es:** fábrica de packs digitales de ejercicios/fichas ilustradas «à portée de main» para profes y entrenadores: golf («200 Exercices de Golf Illustrés», «200 exercices, 8 catégories», «pour 8 €»), judo («300 exercices de judo»), canto («50 Cours de Chant Prêts à l'Emploi») y, desde el 11-27, poda («60 Fiches Visuelles de Taille des Arbres Fruitiers», «100 Techniques Illustrées de Taille de la Vigne»). Cuenta USD; precio visto solo en un título (8 €).
