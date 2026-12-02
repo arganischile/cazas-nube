@@ -2239,6 +2239,30 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 Planos PDF de carpintería («All 6 Shop Plans for $37», 338 págs.) — Creek and Chisel Woodworking US · `planos-carpinteria-creek-and-chisel-us` · 2026-12-02 · sesión EU
+- **Qué es:** planos descargables de carpintería de taller para hacer uno mismo (router table, mueble de herramientas, soporte de sierra, cajones): «6 Plans, 338 Pages, One Download» por $37, «All 10 Holders», «A Whole Shop for About $669» (costo de construir); PDF de planos con lista de cortes, no físico (el mecanismo es el plano). Marca sin persona en el nombre; ¿cara en el video? no verificado.
+- **Por qué es ganador:** 23/39 con 7+ d de un solo page_id (activos 39, completo < 50) · ≥ 10 fechas de creación (tandas 11-02, 11-13, 11-16, 11-19, 11-23/24, 11-27 y 12-01) · ≥ 1 ad creado hace < 30 d (12-01: «Build This Router Table Instead», «Skip the $250 Router Table») · longevidad por API ≈ 30 d, copy rotando «Build it, don't buy it» / «Skip the $400 …» (ancla de precio de tienda). Subió desde 2/3 (señal 11-24).
+- **Qué hacer:** modelar paquete de planos PDF de taller/bricolaje (muebles que se guardan en poco espacio) · destino sugerido BR / IT / FR / PT / RO (hueco: en RO solo Nexa Hogar «100 de planuri, un singur pachet, 79 lei» con 1 ad; BR con Marcenaria do Mestre / WoodCarrito de proyectos PDF en BRL; IT y FR 0) · ángulo «construilo vos por una fracción del precio de la tienda».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1165194790003345)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC formato, precio (¿$37 el pack, individuales?) y si hay cara en los videos.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+### 🎯 Guías ilustradas de negocio para oficios («The Money Side of … Explained With Drawings») — By Made Simple US · `guias-negocio-oficios-by-made-simple-us` · 2026-12-02 · sesión EU
+- **Qué es:** serie de guías en dibujos que explican cómo cotizar y ganar dinero en un oficio (plomería, drywall, carpintería, albañilería, pintura, piso, techo, lavado a presión, piscinas, detailing, camión de volteo, hot shot, diseño interior); «Same Repipe. One Quote Is $4,200 Short.» = ejemplos de cotización. Formato (PDF/curso) y precio no identificados: producto digital probable, no confirmado.
+- **Por qué es ganador:** 11/41 con 7+ d de un solo page_id (activos 41, completo < 50) · 3 fechas de creación con 7+ d (11-09, 11-11, 11-20) + tandas nuevas 11-30 y 12-01 · ≥ 1 ad creado hace < 30 d · longevidad por API ≈ 23,6 d · molde repetible por oficio (un SKU/ángulo por cada uno de ≥ 13 oficios).
+- **Qué hacer:** modelar «guía visual de precios y márgenes para X oficio» como producto repetible por oficio · destino sugerido BR / IT / FR / PT / RO (hueco: 0 ads en los 5 países con ALL para ambas páginas) · ángulo «misma obra, un presupuesto te deja en pérdida».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1335135919689466)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC qué vende, precio y si es servicio/curso en vivo antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+**Señales del día EU (tarde, 2026-12-02)**
+- Van Build Made Visual (p. 1353418764530851): 13/13 con 7+ d pero tanda única del 11-23 (≈ 9,3 d; «63 build sheets + 5 bonuses», camper vans, USD): no pasa el filtro de ≥ 3 fechas; re-medir ~12-09. Sigue en la red de Labdigital «Van Build Blueprint».
+- Quinn Morrissette (soldadura): nada nuevo; welding cheat sheet pdf / HVAC cheat sheet pdf / electrician study guide pdf = 0 ACTIVE en US; el resto son escuelas (ETI, SCI) o captación (HVAC training, ads «paid training»): servicios, no entran.
+- WoodSense (p. 829807413553763, «Become a woodworking expert»): 0/50 piso (≤ 2 d, 601 est.). Woodplanshop (p. 663648036828898) 0/4 («Get Plans Instantly», -20 %). Matthew Peech (p. 103404521622928, «5 Christmas Builds $30», nombre = persona) marca personal.
+- BR: WoodCarrito (p. 553776498033433) ≈ 22/22 con 7+ d («Projeto PDF Caminhão», «Modelos no Site», BRL, tandas 11-17→11-19; anuncios sin copy, venta en sitio) y Tudo Sobre Marcenaria (p. 205189859348026, «15 detalhamentos prontos», 3 ads de 12-01 + 1 de 11-24): revisar en la sesión BR.
 EU 2026-12-02 (mañana): nada que pase la vara; se re-midieron 15 operadores US (Methodyco, Digital Accademy, RMKLY, Amen Core, Fenix Library, Session Ready, Mapa do Inglês, Realifestation, Emily D, Bop Jazz, Planner Lovers, Quinn Morrissette, American MAH JONGG, The art of tarot, Digital Megy), todos ya con tarjeta, con cohorte < 10 o marca personal.
 
 **Señales del día EU**
