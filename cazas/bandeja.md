@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-03 (mañana, A huella): nada que pase la vara; se barrió `acesso vitalício pdf`, `material digital completo`, `ebook completo`, `guia prático pdf` + 29 conteos por page_id. Señales: Leitura de Partitura 3/37 (6 fechas, ≈ 11 d; métodos de saxofón/trompeta, re-medir ~12-08), Nefro Visual Atlas de Nefrologia 4/8 (≈ 10 d), Marina Carvalho 2/24 (Mapa da Santa Missa, «comenta eu quero»), Aline Dias 1/26 (200 Projetos de PVC), Club dos Mapas 0/27 (≤ 4,2 d, re-medir ~12-07); resto, tandas de hoy.
+
 BR 2026-12-02 (tarde, B perforar red-kit-reforma-tributaria-br): nada que pase la vara; se barrió `planilhas reforma tributária`, `posts prontos escritório contábil`, `planilhas prontas contador`, `modelos prontos contabilidade pdf` (BR/PT), `checklist fiscal planilha contador`. Señales: Reforma Tributária 6/15 (pivoteó a «200 Posts para Instagram de escritório contábil»; 7 ads cruzan 7 d el 12-08, re-medir ~12-09), Explica Aí 0/10 (tanda de 12-01), Contabilidade Sem Bloqueios 0 en BR (USD, sin medir PT).
 
 ### 🎯 Kit Estimula Bebê™ — Método Ninho Seguro BR · `atividades-bebes-1-2-anos-prof-tine-br` · 2026-12-02 · sesión BR
