@@ -853,6 +853,31 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Cartes mentales de langues para francófonos (espagnol) — Cartes de Fluidité FR (+ Esprit Académique, SKU nuevo) · `idiomas-cartes-mentales-a1-c2` · 2026-12-03 · sesión FR
+- **Qué es:** pack PDF de mapas/cartas mentales para aprender español (Esprit: «+300 Cartes Mentales pour Apprendre l'Espagnol»; Cartes de Fluidité: «Parle-la. Ne fais pas que l'étudier.»), mismo molde que la tarjeta Camille Dubois del 11-20 (520 cartes A1→C2, 12,90 €); precio de estos dos no visto.
+- **Por qué es ganador:** Cartes de Fluidité **13 / 13** activos con 7+ días en FR (total, no piso), un solo page_id, 4 fechas (10-13 ×5, 10-20/21 ×4, 10-28, 11-05 ×3), más viejo ≈ 51 d; flag: sin ad nuevo desde 11-05. Esprit Académique (fábrica ya con tarjeta) abrió el SKU español con **26 / 34** creados hace 7+ días, pero en una sola tanda (11-25/26, ≈ 7-8 d): borde. Camille Dubois sigue escalando (est. 191 activos, español 13/13 de ≈ 34 d). Tres operadores vivos en el molde; uno caído (Espagnol Illustré, 0 activos).
+- **Qué hacer:** modelar «N cartes mentales de <idioma> A1→C2 en PDF + bonus (faux amis, prononciation)» en FR con el idioma que menos operadores tiene (alemán/italiano), o invertirlo para IT/PT/RO (mappe mentali di inglese/spagnolo, mapas mentais de inglês). Ángulo: «arrête d'apprendre en morceaux: une carte, une page, 15 min par jour».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1212359138623437&search_type=page&media_type=all> · Esprit: <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1229441186928180&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC idioma, formato, precio y escalera n/e. Snapshots: https://www.facebook.com/ads/library/?id=1645474110357585 · https://www.facebook.com/ads/library/?id=1787421105822641 · https://www.facebook.com/ads/library/?id=3708636645978158
+- Score n/4 (2/4 provisorio: tres operadores en el molde y 13 ads de 28-51 d; embudo y precio sin ver) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-03-fr-C-operadores-fr.md`
+
+### 🎯 Template Notion de organización personal («Simplifie ta vie avec un seul outil») — Make you Happy FR · `operadores FR` · 2026-12-03 · sesión FR
+- **Qué es:** template Notion de organización (más una herramienta de presupuesto y un template de menús con lista de compras automática) de una marca genérica, con un «carnet de Noël» gratis como lead magnet; EUR, precio no visto.
+- **Por qué es ganador:** página **23 / 23** activos con 7+ días en FR (total, no piso), un solo page_id; el SKU Notion solo tiene **10 / 10** (borde), presupuesto 6/6, lead magnet 5/5, menús 2/2; 11 fechas de creación desde 2026-03-27 (≈ 251 d) hasta 11-23, así que el operador está vivo. Lleva 4 mediciones seguidas en 22-23.
+- **Qué hacer:** modelar el template Notion «un seul outil pour toute ta vie» (tareas + presupuesto + menús) con lead magnet gratis de temporada; destinos: IT, PT/BR y RO con creativos nativos. Ángulo: «arrête de jongler entre 5 applis».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=822298371243648&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube: verificar en la PC precio, plataforma de entrega y si hay escalera (formation investissement 67 €, n/e). Snapshots: https://www.facebook.com/ads/library/?id=1817935376204828 · https://www.facebook.com/ads/library/?id=1134207119364347
+- Score n/4 (2/4 provisorio: cohorte estable 23/23 en 4 mediciones y longevidad ≈ 251 d; SKU Notion justo en 10, embudo sin ver) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-03-fr-C-operadores-fr.md`
+
+**Señales del día FR (2026-12-03, mañana, C operadores):**
+- Apagones: Amélie Boissieu (Kit Comptable 2027, ya con tarjeta) **0 activos** (ALL est. 117; estaba en 37/50 piso el 11-30) y Hugo Jean (ya con tarjeta) **0 activos** (ALL est. 275); confirmado con una segunda llamada. Re-medir ~12-07.
+- Ya con tarjeta, siguen fuertes: Camille Laurent 46/50 piso, Pretty Little Teacher 41/50 piso, Active Classroom Resources 39/49 (FR 12/16 + **IT 27/33**: ya corre en italiano), Esprit Académique troubles mentaux 16/16, FocusDaily 29/41, Alonso Ferrer 28/38 (golf 13/13), L'endroit 22/30, La fée du budget 19/22, Báu do Terapeuta 13/13, Lumen Arte 12/37, Mission parent 12/13, SkillNova 10/11.
+- Kaito Vale (1141489242390653): 32/32, títulos vacíos, sin ad nuevo desde 11-13; oferta sin identificar: abrir en la PC.
+- Cruzan 7 d esta semana: Psy.creativetherapy 0/23 (10 cruzan el 12-04), Douglas Fenwick 9/28 (10 cruzan el 12-06).
+- Bajas: Claire Morel 3/17 (era 8/17), Car Station 1/5, PsiOS 7/35 (Lacan FR 0/13). Muertos: Espagnol Illustré y Sunday Budget (0 activos). Maju volvió hoy con «365 activités contre les écrans» (0/2).
+
 ### 🎯 Sesiones de terapia listas para aplicar («Arrêtez d'improviser vos séances» · «EMDR sans improvisation») — Báu do Terapeuta FR (+ Terapeuta Moderno, mismo operador) · `seances-pretes-emdr-bau-do-terapeuta-fr` (nodo nuevo) · 2026-12-02 (tarde) · sesión FR
 - **Qué es:** pack digital de sesiones/protocolos listos para terapeutas («21 séances complètes, prêtes à appliquer»; en español el mismo page_id corre «21 Protocolos Listos para Sesiones de Reprogramación Mental») + kit EMDR «sans improvisation» (las 8 fases organizadas); cuenta USD, precio no visto.
 - **Por qué es ganador:** cohorte **14 / 14** activos en FR con 7+ días (total, no piso), un solo page_id; tanda 11-17 ×13 (≈ 15 d) + 1 ad del 09-22 (≈ 71 d); en ALL 118 ads del mismo molde relanzados cada 2-5 días desde 10-07 (fábrica viva, no zombi). Página genérica sin persona. La fanpage hermana Terapeuta Moderno corre lo mismo con 12/12 (no se suma).
