@@ -360,3 +360,5 @@
 ## [2026-12-02] caza-auto | MX B huella-mx-elevify-aplicada (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-02] caza-auto | CO B cuaderno-medicina-app-co (tarde) → 0 candidatos a bandeja
+
+## [2026-12-03] caza-auto | EU A huella (mañana) → 1 candidatos a bandeja

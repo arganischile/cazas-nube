@@ -2279,6 +2279,21 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Cuadernos de práctica de contabilidad («7 workbooks, 60 casos, 300+ ejercicios», $27) — Julie Harper Bookkeeping + The Kit Library US · `cuadernos-practica-contabilidad-julie-harper-us` · 2026-12-03 · sesión EU
+- **Qué es:** pack de 7 cuadernos de práctica de contabilidad básica («Learn bookkeeping by doing it», 60 casos reales, 300+ ejercicios resueltos, 8 bonus) para trabajar desde casa sin volver a estudiar; en The Kit Library «7 Practice Workbooks + 8 Bonuses · $27» (USD, PDF probable, no confirmado). Mismo molde «workbook + bonus» que corre Skillsheet Books en otros oficios.
+- **Por qué es ganador:** Julie Harper Bookkeeping 10/51 con 7+ d de un solo page_id (conteo completo; el tope de 50 de la API dejaba uno afuera) · ≥ 8 fechas de creación, ≥ 1 ad de < 30 d · longevidad por API ≈ 22 d · 2.º operador con la misma oferta (The Kit Library 6/34, multi-SKU) · ojo: la página figura reciclada («Julie Harper Homemade Cat Treats» en el ad más viejo) y lleva nombre de persona: juzgar marca personal en la PC.
+- **Qué hacer:** modelar «7 cuadernos de práctica + bonus» de contabilidad/gestión básica en PDF · destino sugerido IT / FR / RO / BR / PT (hueco: solo «Avenlo» en español, 5 ads, no nativo; ligar con `kit-contabile-pratico-2027-it` y `red-kit-reforma-tributaria-br`) · ángulo «aprendé haciendo, trabajá desde casa / sin volver a la escuela».
+- **Ads Library:** [Julie Harper US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1249670194904132) · [The Kit Library US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1440434845817613)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC formato, precio, cara/persona y si es PDF o plataforma.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API.
+
+**Señales del día EU (mañana, 2026-12-03)**
+- Creativo Digital (p. 1291119130753272): 143 activos, planes DIY (remolques, saunas, juguetes), tanda única de ≤ 1,6 d → 0 con 7+ d; re-medir ~12-09 (ligar con planos-carpinteria-creek-and-chisel-us).
+- Her Notion Planner (p. 1282088321645043): 17/17 con 7+ d pero 2 fechas y ninguna en 30 d (≈ 50 d) → posible zombi, no pasa.
+- Skillsheet Books (p. 1547865888403227): 75 activos est., «Bookkeeping Workbook + 2 free books» ×5 de 6,4 d (cruzan 7 d hoy tarde), resto ≤ 2,4 d; 0 con 7+ d en los 50 visibles; re-medir 12-04.
+- Aprender Facil 0/16 (workbooks car sales/insurance, ≤ 1,6 d) · Elli Milan ≥ 9 ads ≤ 1 d · Maestrías Digitales tandas ≤ 0,5 d.
+
 ### 🎯 Planos PDF de carpintería («All 6 Shop Plans for $37», 338 págs.) — Creek and Chisel Woodworking US · `planos-carpinteria-creek-and-chisel-us` · 2026-12-02 · sesión EU
 - **Qué es:** planos descargables de carpintería de taller para hacer uno mismo (router table, mueble de herramientas, soporte de sierra, cajones): «6 Plans, 338 Pages, One Download» por $37, «All 10 Holders», «A Whole Shop for About $669» (costo de construir); PDF de planos con lista de cortes, no físico (el mecanismo es el plano). Marca sin persona en el nombre; ¿cara en el video? no verificado.
 - **Por qué es ganador:** 23/39 con 7+ d de un solo page_id (activos 39, completo < 50) · ≥ 10 fechas de creación (tandas 11-02, 11-13, 11-16, 11-19, 11-23/24, 11-27 y 12-01) · ≥ 1 ad creado hace < 30 d (12-01: «Build This Router Table Instead», «Skip the $250 Router Table») · longevidad por API ≈ 30 d, copy rotando «Build it, don't buy it» / «Skip the $400 …» (ancla de precio de tienda). Subió desde 2/3 (señal 11-24).
