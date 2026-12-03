@@ -373,3 +373,5 @@
 ## [2026-12-03] caza-auto | MX B huella-mx-paquete-disenos → 1 candidatos a bandeja
 ## [2026-12-03] caza-auto | CO C operadores operadores-co → 0 candidatos a bandeja
 ## [2026-12-03] caza-auto | EU B examenes-ilustrados-digital-megy-us (tarde) → 0 candidatos a bandeja
+
+## [2026-12-03] caza-auto | BR B kits-natal-igreja-alfabeteca-br (tarde) → 1 candidatos a bandeja
