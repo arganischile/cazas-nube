@@ -378,3 +378,5 @@
 ## [2026-12-03] caza-auto | IT B sicurezza-lavoro-slide-digital-solutions (tarde) → 0 candidatos a bandeja
 ## [2026-12-03] caza-auto | FR B guides-illustres-examens-metiers-fr (tarde) → 1 candidatos a bandeja
 ## [2026-12-03] caza-auto | RO B plantillas-postari-agende-ioana-dumitrescu-ro (tarde) → 0 candidatos a bandeja
+
+## [2026-12-03] caza-auto | MX B perforar megapack-mapas-visuales-pro-mx (tarde) → 1 candidato a bandeja

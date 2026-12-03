@@ -1671,6 +1671,20 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 PLC & Ladder Visual 2026™ — «+200 Mapas Visuales» (automatización industrial) — Mapaclpladder MX · `megapack-mapas-visuales-pro-mx` · 2026-12-03 · sesión MX
+- **Qué es:** pack de +200 mapas visuales de PLC y lógica ladder (más un SKU «Guía Visual de Redes Industriales y Protocolos de Comunicación — +100 Mapas Visuales»); creativos en ES e inglés, USD; precio no visible por API.
+- **Por qué es ganador:** 40/50 activos con 7+ d en MX (piso: 53 activos; ad más viejo ≈ 45 d, ≥ 24 fechas de creación 10-19→12-03, ad nuevo de hoy); un solo page_id, sin cara en los títulos; mismo molde que Mapas Visuales PRO (Megapack Automatización Industrial, 22/26) y los «300 recursos» de Alessandra Rios (IT, 3 ads) y Recursos Online («PLC și automatizări industriale 500», RO, 10 ads de hoy): el tema PLC/automatización se replica en 4 mercados; embudo no verificado.
+- **Qué hacer:** modelar tal cual (megapack de mapas visuales PLC/ladder + sub-SKU de redes industriales) · destino sugerido BR (medir hueco: PLC en BR dio 0 con la keyword nativa mínima; probar `CLP ladder` / `automação industrial` con más keywords) y RO/IT donde ya hay molde de 3-10 ads de ≤ 3 d · ángulo: «aprendé ladder sin libros, en mapas».
+- **Ads Library (MX):** [Mapaclpladder](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1253942927808210)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC precio y formato.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-03-mx-B-megapack-mapas-visuales-pro-mx-tarde.md`.
+
+**Señales del día MX 2026-12-03 (tarde)**
+- Mapas Visuales PRO (1291088710759821): 22/26 con 7+ d (Megapack Automatización Industrial, 9 ads de ≤ 2 d nuevos + 13 de 49-77 d); ya tiene tarjeta (11-26), estable; página hermana 1272075805994078 (mismo nombre, PEN) 0 activos.
+- Electro-Campus Digital (774358945751806): 1 ad (PEN), sin cohorte; Juan García Eng.Tec 1 ad (BRL, de hoy); Fernanda Gabriela 1 ad (BRL, «SOLO $150 MXN», de hoy).
+- Cruces del molde PLC: Alessandra Rios (IT) 3 ads de 17-19 d; Recursos Online (RO, 440162265843018) 10 ads de hoy; BR/FR/PT 0.
+
 ### 🎯 Megapack «+500.000 diseños» (DTF / sublimación / estampado) — Pixelpack, Mundo Digital, PlantillasPremium MX · `huella-mx-paquete-disenos` · 2026-12-03 · sesión MX
 - **Qué es:** biblioteca de archivos de diseño listos para estampar/cortar (DTF, sublimación, láser) en un solo acceso; precio piso US$ 9,99 pago único (título de ad de Pixelpack), USD, con bonos y «actualizaciones gratis».
 - **Por qué es ganador:** Pixelpack 39/40 con 7+ d (≥ 12 fechas de creación, ad más viejo ≈ 105 d, ad nuevo hoy); Mundo Digital 18/18 (21-28 d); PlantillasPremium 12/16 en el SKU «+500.000 diseños para imprimir»; 3 operadores con el mismo número de promesa; embudo no verificado.
