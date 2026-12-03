@@ -2339,6 +2339,12 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-03 (tarde): nada que pase la vara; se barrió exámenes/guías ilustradas por oficio (Doitvisual 0/50 piso, Study Pages Co. 0/50 piso, Daniel Brooks 1/5, Real Estate Made Simple 3/8, Visual CDL 2/4, Claire Sullivan 0/15, Jack Hollis 0/13) + cruce IT/FR.
+
+**Señales del día EU (tarde, 2026-12-03)**
+- Study Pages Co. (p. 1385043808036718) y Doitvisual (p. 1412297858634656): fábricas multi-examen «$27/$37 + 2 libros», 0 con 7+ d (más viejo 6,4 d / 2,5 d); ~20 ads de Study Pages cruzan 7 d entre 12-04 y 12-08; re-medir 12-08.
+- Pagine Chiare IT (p. 1362170890322476, «La Potatura dell'Ulivo Illustrata» y otras guías «Illustrato»): 6/23 hoy, 10 ads cruzan 7 d ~12-05; re-medir 12-05.
+
 ### 🎯 Cuadernos de práctica de contabilidad («7 workbooks, 60 casos, 300+ ejercicios», $27) — Julie Harper Bookkeeping + The Kit Library US · `cuadernos-practica-contabilidad-julie-harper-us` · 2026-12-03 · sesión EU
 - **Qué es:** pack de 7 cuadernos de práctica de contabilidad básica («Learn bookkeeping by doing it», 60 casos reales, 300+ ejercicios resueltos, 8 bonus) para trabajar desde casa sin volver a estudiar; en The Kit Library «7 Practice Workbooks + 8 Bonuses · $27» (USD, PDF probable, no confirmado). Mismo molde «workbook + bonus» que corre Skillsheet Books en otros oficios.
 - **Por qué es ganador:** Julie Harper Bookkeeping 10/51 con 7+ d de un solo page_id (conteo completo; el tope de 50 de la API dejaba uno afuera) · ≥ 8 fechas de creación, ≥ 1 ad de < 30 d · longevidad por API ≈ 22 d · 2.º operador con la misma oferta (The Kit Library 6/34, multi-SKU) · ojo: la página figura reciclada («Julie Harper Homemade Cat Treats» en el ad más viejo) y lleva nombre de persona: juzgar marca personal en la PC.
