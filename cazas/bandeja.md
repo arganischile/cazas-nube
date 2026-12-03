@@ -2013,6 +2013,15 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-03 (mañana): nada que pase la vara; se barrió 10 operadores CO por page_id (Mini Genios, Mundo de La Costura, Fichas Foto Pro, Productos digitales, Claridad y Acción, Arte en Tus Manos, Atividades Anos Iniciales, Ebooks Planet, Alma con Fe, Edu Digital, Mili Tapipa).
+**Señales del día CO (mañana, C operadores):**
+- Productos digitales (p. 861281707076822): 32/47 con 7+ d (COP, completo; «+ de N alumnos inscritos/activos», 10 ads nuevos 12-01 con «+ de 16-24.000 alumnos activos»); oferta/embudo/precio n/i (la API no trae copy ni URL): sigue sin pasar el gate; verificar en la PC; re-medir ~12-10.
+- Mini Genios (p. 739087692611672): 27/39 con 7+ d (23 «+1000 ebooks vendidos» + 4 kinusaiga «Guía + 125 diseños + 5 bonos» US$12); 10 ads nuevos 12-01/12-03 de SKUs infantiles («36 carteles de ortografía + 5 regalos», «Sumas y restas con un dado»); oferta del bloque de 23 sin identificar; verificar en la PC.
+- Alma con Fe (p. 1252447024629943): 10/18 con 7+ d (COP, «Chatea con nosotros»/«Descárgalo ahora», 8 ads nuevos 12-02/03); oferta no identificada desde la API, sin test del copy posible: no pasa el gate.
+- Claridad y Acción (p. 771123896085843): ≥21/50 piso (est. 92; 29 ads nuevos 12-02/03 con 3 workspaces: arquitectos, abogados, inmobiliaria; «Comenta PROYECTO/ABOGADOS/INMOBILIARIA»), ya con tarjeta 11-18.
+- Arte en Tus Manos (p. 1350045274849539): 21/50 piso (est. 61; BRL; ola de 28 ads 12-01/02: novia, bebé, perros, baño, quinceañera), ya con tarjeta; Mundo de La Costura (p. 1349247861598328) 27/27 (BRL, 5 SKU, estable, ya con tarjeta); Edu Digital 10/50 piso (est. 152; «La Mente del Samurái/Psicólogo/Científico/El Arte de Amar · 6 libros en PDF», SKUs nuevos; ya con tarjeta).
+- Mili Tapipa Digital 12/17 (curso de vender ebooks, no pasa el test del copy); Ebooks Planet 0 activos (ALL 1124, ola 12-01 pausada; re-medir ~12-08); Fichas Foto Pro y Atividades Anos Iniciales: 0 activos (apagadas).
+
 CO 2026-12-02 (tarde): nada que pase la vara; se barrió Cuaderno de Medicina - APP (page_id), resúmenes medicina pdf, resúmenes enfermería, apuntes odontología, fichas farmacología.
 
 **Señales CO 2026-12-02 (tarde):**
