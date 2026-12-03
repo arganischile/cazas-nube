@@ -477,6 +477,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | RO (mañana) | A huella (jue) | — | en curso | en curso | en curso |
 | 2026-12-03 | FR (mañana) | C operadores (jue) | operadores FR | en curso | en curso | en curso |
 | 2026-12-03 | IT (mañana) | B perforar (jue; virgen IT tocados <7 d → superficial más viejo sin tocar) | punto-croce-natale | `schemi punto croce pdf`, `schemi ricamo download` (0), `punto croce schemi bambini`, `punto croce alfabeto monogrammi` (0), `ricamo schemi da stampare` (ALL), `punto croce animali fiori schemi`, `punto croce corso video principianti` + FR `point de croix grilles pdf` (0) + 9 conteos por page_id | 0 tarjetas; Natale a punto ≥50/50 piso (ya tarjeta); Paper Bloom 38 ads 0 activos; Eleva Digital 0/3; Premium Digital 1/16; Digital Premium 0/22 (≤1,4 d); RAW/cazas-auto/2026-12-03-it-B-punto-croce-natale.md | superficial (barrido superficial; re-medir Eleva Digital ~12-08) |
 | 2026-12-03 | BR (mañana) | A huella (jue) | — | `acesso vitalício pdf`, `material digital completo`, `ebook completo`, `guia prático pdf` + 29 conteos por page_id | 0 tarjetas; Leitura de Partitura 3/37, Nefro Visual Atlas 4/8, Marina Carvalho 2/24, Aline Dias 1/26, Club dos Mapas 0/27 (≤ 4,2 d); resto tandas de hoy; ver RAW/cazas-auto/2026-12-03-br-A-huella.md | sin nodos nuevos; re-medir Club dos Mapas ~12-07, Leitura de Partitura ~12-08 |
