@@ -369,3 +369,5 @@
 
 ## [2026-12-03] caza-auto | FR C operadores operadores-fr → 2 candidatos a bandeja
 ## [2026-12-03] caza-auto | RO A huella → 0 candidatos a bandeja
+
+## [2026-12-03] caza-auto | MX B huella-mx-paquete-disenos → 1 candidatos a bandeja

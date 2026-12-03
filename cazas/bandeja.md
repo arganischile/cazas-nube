@@ -1631,6 +1631,21 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Megapack «+500.000 diseños» (DTF / sublimación / estampado) — Pixelpack, Mundo Digital, PlantillasPremium MX · `huella-mx-paquete-disenos` · 2026-12-03 · sesión MX
+- **Qué es:** biblioteca de archivos de diseño listos para estampar/cortar (DTF, sublimación, láser) en un solo acceso; precio piso US$ 9,99 pago único (título de ad de Pixelpack), USD, con bonos y «actualizaciones gratis».
+- **Por qué es ganador:** Pixelpack 39/40 con 7+ d (≥ 12 fechas de creación, ad más viejo ≈ 105 d, ad nuevo hoy); Mundo Digital 18/18 (21-28 d); PlantillasPremium 12/16 en el SKU «+500.000 diseños para imprimir»; 3 operadores con el mismo número de promesa; embudo no verificado.
+- **Qué hacer:** modelar tal cual (pack de archivos por nicho de estampa: anime, cristiano, navidad, semitonos) · destino sugerido BR (ya hay molde: Trendy & Prints, PixelPack-DFT en BRL; medir hueco por nicho) y medir PT/IT/FR/RO con nativas · ángulo: «tené siempre el diseño que tu cliente te pide».
+- **Ads Library (MX):** [Pixelpack](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=116045223625247) · [Mundo Digital](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1204252822767501) · [PlantillasPremium](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=706886615847222)
+- **Landing:** no verificada (la API no trae URL); precio US$ 9,99 pago único por título de ad; verificar en la PC.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-03-mx-B-huella-mx-paquete-disenos.md`.
+
+**Señales del día MX 2026-12-03 (mañana)**
+- Paquete De Diseños (107416171593294): 6/6 activos en MX (15-16 d, «1452 Descargas realizadas solo hoy»), bajó de 12/24 del 11-25; ya tiene tarjeta; los «+2.100 moldes MDF» están apagados.
+- PackDrop / MG Biblioteca Online (1363965963465684 / 360592450706412): «180+ moldes, 4 bonos y licencia comercial» (DXF, USD) de ~30 d pero 0 activos hoy en MX; cementerio.
+- Vórtice Digital (724903734035791): 0/10, tanda de hoy «Lee esto si tienes una Cricut» (MXN); re-medir ~12-10.
+- Creaciones.shop (1004327749439288) 0/9 («120 etiquetas para velas en Canva», ≤ 6,7 d) y Juanita (1466599376540231) 0/5 (velas personalizadas, hoy): re-medir ~12-10.
+
 MX 2026-12-02 (tarde): nada nuevo que pase la vara; se barrió colorimetría curso grabado, colorimetría aplicada bonos, Elevify, yoga/masaje/uñas/tarot con bonos, fórmulas de colorimetría, anatomía aplicada, maquillaje pdf, barbería (9 keywords) + 3 conteos por page_id.
 
 **Señales del día MX 2026-12-02 (tarde)**
