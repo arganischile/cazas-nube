@@ -2067,6 +2067,11 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-03 (tarde): nada que pase la vara; se barrió LaOfi (0/12, relanzo hoy), `kit editable servicios`, `kit contratos plantillas editables`, `plantillas editables freelancers`, `kit de marca editable Canva`, `cotizaciones propuestas plantilla`, `kit para emprendedores descarga`, `identidad visual plantillas pdf` (ALL) y BR `kit editável prestadores de serviço`.
+**Señales del día CO (tarde, B kit-editable-servicios-laofi-co):**
+- LaOfi (p. 101087078492489): 0/12 con 7+ d; los 12 ads activos son de hoy («Método LAOFI + Brand Universe incluido», tono de método/marca personal); el «kit original» (11-04→11-26) quedó apagado; ya tuvo tarjeta 11-24.
+- Recursos Digitales (p. 1233128043210260): 31/48 con 7+ d en CO (USD, «⭐⭐⭐⭐⭐ +100/+150/+200 profesionales ya lo usan», «Propuesta lista para Contadoras»; 6 tandas 11-09→12-02); oferta/formato/precio n/i (la API no trae copy ni URL): no pasa el gate; verificar en la PC; re-medir ~12-07.
+
 CO 2026-12-03 (mañana): nada que pase la vara; se barrió 10 operadores CO por page_id (Mini Genios, Mundo de La Costura, Fichas Foto Pro, Productos digitales, Claridad y Acción, Arte en Tus Manos, Atividades Anos Iniciales, Ebooks Planet, Alma con Fe, Edu Digital, Mili Tapipa).
 **Señales del día CO (mañana, C operadores):**
 - Productos digitales (p. 861281707076822): 32/47 con 7+ d (COP, completo; «+ de N alumnos inscritos/activos», 10 ads nuevos 12-01 con «+ de 16-24.000 alumnos activos»); oferta/embudo/precio n/i (la API no trae copy ni URL): sigue sin pasar el gate; verificar en la PC; re-medir ~12-10.
