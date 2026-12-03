@@ -364,3 +364,5 @@
 ## [2026-12-03] caza-auto | EU A huella (mañana) → 1 candidatos a bandeja
 
 ## [2026-12-03] caza-auto | BR A huella (mañana) → 0 candidatos a bandeja
+
+## [2026-12-03] caza-auto | IT B punto-croce-natale → 0 candidatos a bandeja

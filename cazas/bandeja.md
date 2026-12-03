@@ -492,6 +492,14 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-03 (mañana, B punto-croce-natale): nada que pase la vara; se barrió schemi punto croce pdf, ricamo schemi da stampare (ALL), punto croce schemi bambini/alfabeto/animali, corso video principianti + FR point de croix + 9 conteos por page_id.
+
+**Señales del día IT (mañana, 2026-12-03, punto-croce-natale)**
+- Natale a punto (p. 1288220937718528): ≥50/50 piso (est. 70 activos, 7-31 d, «300 schemi da stampare», USD); ya tiene tarjeta del 11-16.
+- Paper Bloom (p. 1447058545152050, ricamo su carta 500+ schemi): 38 ads de una tanda de ~15 d, 0 activos: apagada.
+- Eleva Digital (p. 1278725868649457): 0/3 activos (100 Schemi di Natale 16,90 €, ≤ 3,4 d); 14 ads de sublimazione apagados; re-medir ~12-08.
+- Premium Digital (p. 879829245224581): 1/16 (Atlante Anatomico de danza, tanda ≤ 2,3 d); Digital Premium (p. 1194310883757862): 0/22 de ≤ 1,4 d multi-idioma.
+
 IT 2026-12-02 (tarde, B kit-contabile-pratico-2027-it): nada que pase la vara; se barrió kit contabilità pdf, forfettari modelli excel, prima nota foglio excel, quaderni contabili partita iva, contabilità semplificata, budget familiare, rendiconto associazione + PT/FR/RO/BR.
 
 **Señales del día IT (tarde, 2026-12-02, kit-contabile)**
