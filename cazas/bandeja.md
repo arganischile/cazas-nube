@@ -507,6 +507,14 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-03 (tarde, B sicurezza-lavoro-slide-digital-solutions): nada que pase la vara; se barrió antincendio slide, primo soccorso aziendale, sicurezza cantiere POS, formazione lavoratori slide, slide PowerPoint corsi pronti, manuale BLSD pdf, kit formatore sicurezza (ALL), manuale HACCP (ALL), documento valutazione rischi (ALL) + 5 conteos por page_id.
+
+**Señales del día IT (tarde, 2026-12-03, sicurezza-lavoro)**
+- Digital solutions (p. 1406571882531997): 5/16 con 7+ d (bajó de 13/46 el 11-20; tanda nueva ≤ 1,2 d); ya tiene tarjeta del 11-20.
+- Risorse Pronte (p. 1352387904628705, «HACCP su Misura / 59 documenti HACCP da adattare», MXN): 0/4 (≤ 0,5 d); nodo nuevo haccp-documenti; re-medir ~12-08.
+- Studio Facile (p. 1232011766670582, libros «spiegati con i disegni» multi-tema, USD): ≈ 510 activos, los 50 más nuevos ≤ 1,9 d; cohorte 7+ d no medible; re-medir ~12-06 (ya en la cola).
+- Digital Library (p. 1356440454216963): 3/6 con 7+ d («Fatto per soccorritori del 118»), mapping nuevo ≤ 3,7 d.
+
 IT 2026-12-03 (mañana, B punto-croce-natale): nada que pase la vara; se barrió schemi punto croce pdf, ricamo schemi da stampare (ALL), punto croce schemi bambini/alfabeto/animali, corso video principianti + FR point de croix + 9 conteos por page_id.
 
 **Señales del día IT (mañana, 2026-12-03, punto-croce-natale)**
