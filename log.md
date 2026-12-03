@@ -368,3 +368,4 @@
 ## [2026-12-03] caza-auto | IT B punto-croce-natale → 0 candidatos a bandeja
 
 ## [2026-12-03] caza-auto | FR C operadores operadores-fr → 2 candidatos a bandeja
+## [2026-12-03] caza-auto | RO A huella → 0 candidatos a bandeja

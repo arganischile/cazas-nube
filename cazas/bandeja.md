@@ -1364,6 +1364,7 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-03: nada que pase la vara; se barrió acces imediat pdf, ghid complet lei, planșe ilustrate pdf, bonusuri pachet complet, șabloane excel, ebook/mini-curs/caiet (0) + conteos por page_id. Señales: Atril Estudio 26/31 en RO con 7+ d (6 tandas, ≈ 21 d, USD, creativo «⭐ 4,9/5 stele») pero producto no identificable por API → verificar en la PC; Pixel Academy 0/19 (todo de hoy, molde «cu ilustrații» profesiones), Psihologie pe Hărți 0/5 (hoy, «220 fișe DSM-5-TR»), Daniela Mureșan 0/6 (hoy, porteros, marca personal a juzgar), Ready Printables 0/3 (hoy, 325 șabloane Excel, CLP).
 RO 2026-12-02 (tarde): nada que pase la vara; se barrió hărți mentale (engleză, 300, conceptuale, bacalaureat, istorie/geografie) + conteos por page_id. Señales: Impulso Digital 4/7 («300 hărți mentale asistent medical», BRL), Engleza pe Tavă 0/11+ de ≤ 1,7 d («310 hărți mentale A1–C2», USD; re-medir ~12-09), Idea Hub 0/4 y Daily Learn 0/2 (≈ 5,7 d), C&P 0/18 de ≤ 2 d.
 
 
