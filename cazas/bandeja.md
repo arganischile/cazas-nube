@@ -893,6 +893,21 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 PDF «100 chefs-d'œuvre à colorier» (Van Gogh, Monet, Vermeer…) — Claire Dubois FR · `coloriages-chefs-doeuvre-claire-dubois-fr` · 2026-12-04 · sesión FR
+- **Qué es:** PDF imprimible de 100 obras maestras de 60 artistas para colorear («Van Gogh au bout des crayons», «à imprimer à volonté»), para padres y docentes («La tablette se repose. Place aux crayons !», «Monet en classe, en trois étapes», «Pas besoin d'être prof d'arts plastiques»). Precio no visible por API.
+- **Por qué es ganador:** **35 / 50 piso** activos con 7+ días en FR (est. 97), un solo page_id, escalonado en tandas del 10-16 (49 d, ≥ 10 ads vivos), 11-01, 11-06, 11-19 y 11-27; ad nuevo esta semana (operador vivo). Mismo título repetido ≥ 10 veces en la cohorte. 0 ads de esta oferta en IT/PT/BR/RO.
+- **Qué hacer:** modelar tal cual en IT primero («100 capolavori da colorare: Van Gogh a matita»), luego PT/BR y RO; ángulo «menos pantalla, más arte»: obra + ficha corta del artista, para casa y para el aula. Ojo: la página ya abre una 2.ª oferta (manual del electricista) y la lleva a RO, o sea que es una fábrica que exporta.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1401542033032493&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC formato, precio y checkout, y que la página no use la cara de una persona. Snapshots: https://www.facebook.com/ads/library/?id=1829082788373783 · https://www.facebook.com/ads/library/?id=2170521833558543 · https://www.facebook.com/ads/library/?id=1141010094946656
+- Score 3/4 provisorio (longevidad 49 d ✓, duplicación ✓, hueco IT/PT/BR/RO ✓; volumen < 50 en cohorte) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-04-fr-A-huella.md`
+
+**Señales del día FR (2026-12-04, mañana, A huella):**
+- Skills Illustrated FR 15/25 (tanda única 11-25; oliveraie, apiculture, agnelage, loi 1901 «illustré + 2 cadeaux»): 3.er operador del molde de la tarjeta Fenix/Étudefacile de ayer; ningún SKU ≥ 10; re-medir ~12-08.
+- Maple Nook FR 16/30 (11-23 y 11-30): todos los títulos «⭐⭐⭐⭐⭐», oferta no identificable por API; verificar en la PC.
+- Ola «manuel électricien» FR (Claire Dubois, Julien Moreau 0/19, Magistium 0/16, Le Coin de l'Électricien 0/18): todo < 7 d; re-medir ~12-08.
+- KinéFiches FR 4/4 (solo CogniFiches, posible nicho excluido): la oferta de voz se apagó; sale del seguimiento.
+
 ### 🎯 Guías ilustradas «en dessins» por examen u oficio (~55 páginas) — Fenix Library FR (+ Étudefacile, mismo molde) · `guides-illustres-examens-metiers-fr` · 2026-12-03 · sesión FR
 - **Qué es:** guías digitales ilustradas de 50-59 páginas, una por examen u oficio («Radioamateur ANFR : guide + 2 bonus», «CRR de l'ANFR : 56 pages», CATS, QualiPAC, titre FPA, technicien son, diagnostiqueur immobilier, plaies/escarres), con preview «feuilletez quelques pages»; Étudefacile corre lo mismo en multi-tema («L'ECG + 2 livres offerts», électricité, froid/clim, chariot élévateur, carrelage). USD; precio no visto.
 - **Por qué es ganador:** Fenix **≥ 25 / ~110** activos con 7+ días en FR (piso: la API solo trae los 50 más nuevos y los viejos se sacaron filtrando por término), un solo page_id, 4 fechas con 7+ d (11-22, 11-23, 11-24, 11-26) y tandas nuevas todos los días hasta hoy; más viejo ≈ 11 d. Hoy abre IT/PT/BR (est. 226 ads nuevos). Étudefacile **30 / 30** (total) con 11 fechas 10-18→11-25 y el más viejo ≈ 47 d; flag: sin ad nuevo desde 11-25. Detrás corre una red con el mismo molde (FemBooks 0/43, Study Pages 1/9, Magistium 0/16).
