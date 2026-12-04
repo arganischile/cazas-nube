@@ -384,3 +384,5 @@
 ## [2026-12-03] caza-auto | CO B kit-editable-servicios-laofi-co (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-04] caza-auto | EU B planners-digitales-goodnotes-planner-lovers-us → 1 candidato a bandeja
+
+## [2026-12-04] caza-auto | BR B perforar resumos-enfermagem-odonto-fisio-br → 0 candidatos a bandeja

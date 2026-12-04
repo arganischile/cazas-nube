@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-04: nada que pase la vara; se barrió resumos enfermagem/odonto/fisio (Giu Campos 45/50 WA sin oferta visible, Portal Odonto Cursos ≥21 sin oferta, Bookbay Digital PT 11/35 = ucraniano, resto < 10).
+
 ### 🎯 Kits imprimibles de Natal/Ano Novo para igreja y turma — Alfabeteca ABC BR · `kits-natal-igreja-alfabeteca-br` · 2026-12-03 · sesión BR
 - **Qué es:** kits imprimibles (PDF) para iglesia/escuela dominical y turma: «Árvore de Natal Gigante», «Bingo das Bênçãos», «Cestinha da Retrospectiva da Turma», kits de presentación de Natal; BRL, precio y entrega no verificados.
 - **Por qué es ganador:** cohorte 7+ **15 / 29** activos en BR (29 = total, no piso) · un solo page_id · ≥ 10 fechas de creación, ad más viejo ≈ 45 d, ads nuevos de hoy (operador vivo) · subió de 11/30 (11-23) a 15/29 · sin cara en el nombre de la página. **Ojo:** estacional (Natal → Ano Novo); la red vecina (Natalina Soares, Vemdocéu, Lembrancinhas com Fé) está toda < 4 d.
