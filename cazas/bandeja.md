@@ -1705,6 +1705,22 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Carpeta de Seguridad e Higiene (STPS) lista — Negocio en Regla MX · `cumplimiento-stps-carpetas-word-mx` · 2026-12-04 · sesión MX
+- **Qué es:** carpeta de cumplimiento de seguridad e higiene para presentar ante inspección de la STPS (documentos editables listos para llenar, según el título «Tu carpeta de seguridad e higiene, lista»); USD en el ad; formato y precio no visibles por API.
+- **Por qué es ganador:** 10/41 con 7+ d en MX (un solo page_id y un solo SKU; 12 fechas de creación 11-23→12-03; ≥ 17 ads de 12-02/03, operador vivo); subió de 7/31 el 12-02; sin cara en los títulos; molde copiado ya por Inspección Lista (0/9, ≤ 3 d) y vecinos (RH en Regla, Aprende con Guías Profesionales); embudo no verificado.
+- **Qué hacer:** modelar tal cual (carpeta ZIP/Word «lista para la inspección», con ancla legal local) · destino sugerido BR (kit SST: PGR/PCMSO/NRs; hay 2 jugadores nacientes — Concept Segurança do Trabalho «+80 documentos SST por R$ 37», 2 ads ≤ 6 d, y Documentos Express SST) y medir IT (DVR; Digital solutions se apaga), FR (DUERP), RO/PT · ángulo: «si mañana llega el inspector, tu carpeta ya está lista».
+- **Ads Library (MX):** [Negocio en Regla](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1382378091630921)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC formato (¿Word/ZIP?) y precio.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-04-mx-C-operadores-mx.md`.
+
+**Señales del día MX 2026-12-04 (mañana)**
+- Inspección Lista (1491402277389772): 0/9 (todo ≤ 3 d, «Todo lo de la STPS, en una carpeta», NOM-035, MXN); re-medir ~12-09 (1.º ad cruza 7 d el 12-09).
+- Axo y Yo (1358953320636772): 23/26 con 7+ d (ya tiene tarjeta 11-17; estable, $99-149 MXN); Mente Académica (1239880759219492): ≥ 50/50 piso (358 est., BRL; ya tiene tarjeta; sin ad nuevo desde ≈ 11-15).
+- Planner Hoy Solo 3 (1280820831792286): 0/8 — rotó todo el 12-02/03 (antes ≥43/50 piso); ya tiene tarjeta; re-medir ~12-10.
+- 300 Mapas Mentales (1276104028925482): 6/11 (inglés, USD); Entrenador Perez (1540716935784566): 0/19 (tenis ilustrado, cruza 7 d ~12-08); Editorial MD 3/3, Vida Práctica 1/3, Psicologia & Recursos 2025 16/22 (6 SKUs nuevos 12-0x, COP): todos < 10 o ya con tarjeta.
+- Cruce BR del molde STPS/SST: Concept Segurança do Trabalho 0/2 («+80 documentos SST por R$ 37»), Documentos Express SST 1 ad, Segurança dos Trabalhos 1 ad (Drive SST ≈ 70 d).
+
 ### 🎯 PLC & Ladder Visual 2026™ — «+200 Mapas Visuales» (automatización industrial) — Mapaclpladder MX · `megapack-mapas-visuales-pro-mx` · 2026-12-03 · sesión MX
 - **Qué es:** pack de +200 mapas visuales de PLC y lógica ladder (más un SKU «Guía Visual de Redes Industriales y Protocolos de Comunicación — +100 Mapas Visuales»); creativos en ES e inglés, USD; precio no visible por API.
 - **Por qué es ganador:** 40/50 activos con 7+ d en MX (piso: 53 activos; ad más viejo ≈ 45 d, ≥ 24 fechas de creación 10-19→12-03, ad nuevo de hoy); un solo page_id, sin cara en los títulos; mismo molde que Mapas Visuales PRO (Megapack Automatización Industrial, 22/26) y los «300 recursos» de Alessandra Rios (IT, 3 ads) y Recursos Online («PLC și automatizări industriale 500», RO, 10 ads de hoy): el tema PLC/automatización se replica en 4 mercados; embudo no verificado.

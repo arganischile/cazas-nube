@@ -392,3 +392,5 @@
 ## [2026-12-04] caza-auto | FR A huella — → 1 candidatos a bandeja
 
 ## [2026-12-04] caza-auto | RO B perforar matematica-lectii-capitole-ghetu-ro → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | MX C operadores operadores-mx → 1 candidatos a bandeja
