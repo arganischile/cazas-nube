@@ -404,3 +404,5 @@
 ## [2026-12-04] caza-auto | FR B fiches-anatomie-musculation-fr (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-04] caza-auto | RO B caiet-limbajul-filmului-ro (tarde) → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | MX B kit-adviento-navidad-catolico-infancia-catolica-mx (tarde) → 1 candidatos a bandeja

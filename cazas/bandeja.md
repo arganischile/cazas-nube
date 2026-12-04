@@ -1732,6 +1732,20 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Biblia infantil en actividades y libros — Mi Pequeña Biblia MX · `kit-adviento-navidad-catolico-infancia-catolica-mx` · 2026-12-04 · sesión MX
+- **Qué es:** pack digital de historias, dibujos y actividades bíblicas para niños («Más de 200 historias, dibujos y actividades bíblicas» y «6 libros bíblicos para crecer con fe»); USD en el ad; formato y precio no visibles por API.
+- **Por qué es ganador:** 17/28 con 7+ d en MX (un solo page_id; ≥ 6 fechas de creación 11-20→12-01; ad nuevo hace 3,9 d; el más viejo ~13 d); subió de 0/4 en la medición anterior; sin cara ni nombre de persona; molde corriendo también en otras páginas (Aprendo con Dios 15/15 de hoy, Tiny Faith Lessons ≤ 1 d); embudo no verificado.
+- **Qué hacer:** modelar tal cual (pack PDF imprimible de historias bíblicas + actividades, con bonos) · destino: BR está saturado (≥ 10 operadores bíblico-infantil), medir PT, IT (católico), FR y RO con nativas antes de elegir · ángulo: «menos pantallas, más fe en familia / ya viene listo para imprimir».
+- **Ads Library (MX):** [Mi Pequeña Biblia](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1483436864850715)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC formato y precio.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-04-mx-B-kit-adviento-navidad-catolico-infancia-catolica-mx-tarde.md`.
+
+**Señales del día MX 2026-12-04 (tarde)**
+- Infancia Católica (1461732530351193): 50/51 con 7+ d (todo creado 11-08; ya tiene tarjeta 11-27); sigue vivo en pleno Adviento, re-medir ~12-26 (¿se apaga tras Navidad?).
+- Aprendo con Dios (1572962515894392): 0/15 (todo de hoy, «30 casos de la Biblia para imprimir», USD); NR Digital Lab (663641343498223) 0/9 de hoy («100 mapas ilustrados» del catecismo, USD); re-medir ~12-11.
+- María Fernanda (1094311813768987): «Guía el Rosario» 4/27 con 7+ d (persona; 13 ads de tandas ≤ 3 d); Sabiduría Digital Pro 0/11 (≤ 4,6 d, kit Navidad 7 USD); Adviento en Casa 0/5.
+
 ### 🎯 Carpeta de Seguridad e Higiene (STPS) lista — Negocio en Regla MX · `cumplimiento-stps-carpetas-word-mx` · 2026-12-04 · sesión MX
 - **Qué es:** carpeta de cumplimiento de seguridad e higiene para presentar ante inspección de la STPS (documentos editables listos para llenar, según el título «Tu carpeta de seguridad e higiene, lista»); USD en el ad; formato y precio no visibles por API.
 - **Por qué es ganador:** 10/41 con 7+ d en MX (un solo page_id y un solo SKU; 12 fechas de creación 11-23→12-03; ≥ 17 ads de 12-02/03, operador vivo); subió de 7/31 el 12-02; sin cara en los títulos; molde copiado ya por Inspección Lista (0/9, ≤ 3 d) y vecinos (RH en Regla, Aprende con Guías Profesionales); embudo no verificado.
