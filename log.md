@@ -382,3 +382,5 @@
 ## [2026-12-03] caza-auto | MX B perforar megapack-mapas-visuales-pro-mx (tarde) → 1 candidato a bandeja
 
 ## [2026-12-03] caza-auto | CO B kit-editable-servicios-laofi-co (tarde) → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | EU B planners-digitales-goodnotes-planner-lovers-us → 1 candidato a bandeja

@@ -2398,6 +2398,23 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Agenda/planner digital «che non scade mai» para tablet — Genurana Italia · `agenda-digitale-non-scade-mai-genurana-it` · 2026-12-04 · sesión EU
+- **Qué es:** agenda/planner digital para tablet, «la compri una volta e ti accompagna per sempre», ángulo regalo de Navidad «completo a meno di 20 €» (piso por copy), también versión «planner per insegnanti» y «Facile, anche se non sei tecnologica».
+- **Por qué es ganador:** cohorte 11/47 activos con 7+ d en IT (ALL 12/41) · ad más viejo ≈ 16,6 d · 6 fechas de creación y ads creados hace ≤ 3 d (operador vivo) · página de marca sin persona · clon Ferunara aparece hoy en IT (0/15) y el molde «planner que no vence, pago único» corre en US (EaseUp 114 est., This & That Planners) · FR/RO/BR/PT = 0 en ALL.
+- **Qué hacer:** modelar tal cual (planner PDF hipervinculado, pago único, pack «regalo») · ya corre en IT; destino sugerido PT, FR, RO y BR (hueco: 0 ads) · ángulo «una vez y para siempre», «mai più agende di carta», regalo de Navidad.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1305720985960665>
+- **Landing:** no disponible (sin URL en el copy; embudo no verificado desde la nube: verificar en la PC formato, precio y checkout antes de decidir).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EU (mañana, 2026-12-04)**
+- Methodyco (p. 1513329658523239, tarjeta 11-24): ≥ 34/50 piso con 7+ d (est. 84; tanda del 11-26 cruzó 7 d); re-medir ~12-08.
+- This & That Planners (p. 1007996855726476): 6/25 con 7+ d (6 ads «TNT10» de ≈ 62 d) y 19 ads del 11-27 que cruzan 7 d entre hoy tarde y 12-05; «planner 2026-2028 un pago», mismo gancho que EaseUp; re-medir 12-05.
+- The EaseUp Planners (p. 1194131877121706): 0/50 piso (est. 114, todo creado hoy ≈ 10 h); re-medir 12-08.
+- Planner Lovers (tarjeta 11-28): 17/27 con 7+ d; sin cambios.
+- Ferunara (p. 620735841114883, IT): 0/15 (todo de ≈ 0,5 d), clon de Genurana; re-medir 12-08.
+- Sin cohorte (todo ≤ 3 d): Velmorine 0/15, Bewely 0/8, Marketing Espresso IT 0/17 (agenda para marketing), Money Reset 2027 (BRL) 0/4, Nonovo 0/2, Clickbyajm 0/1.
+
 EU 2026-12-03 (tarde): nada que pase la vara; se barrió exámenes/guías ilustradas por oficio (Doitvisual 0/50 piso, Study Pages Co. 0/50 piso, Daniel Brooks 1/5, Real Estate Made Simple 3/8, Visual CDL 2/4, Claire Sullivan 0/15, Jack Hollis 0/13) + cruce IT/FR.
 
 **Señales del día EU (tarde, 2026-12-03)**
