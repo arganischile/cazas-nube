@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-04 (tarde): nada que pase la vara; se barrió oficios eléctricos/hidráulica/pintura (Método Eletricista Pro 15/15 ya con tarjeta, Tudo para Eletricista 9/21 a 1 de la vara, resto 0 con 7+ d). Señales del día BR: Tudo para Eletricista (777047315485573) 9/21 «ACESSO VITALÍCIO», oferta n/i, re-medir ~12-06 · Manual do Eletricista Portugal (PT) 0/7, 19,90 €, todo de hoy · Método Eletricista Pro sin ad nuevo desde hace ≈ 9 d.
+
 BR 2026-12-04: nada que pase la vara; se barrió resumos enfermagem/odonto/fisio (Giu Campos 45/50 WA sin oferta visible, Portal Odonto Cursos ≥21 sin oferta, Bookbay Digital PT 11/35 = ucraniano, resto < 10).
 
 ### 🎯 Kits imprimibles de Natal/Ano Novo para igreja y turma — Alfabeteca ABC BR · `kits-natal-igreja-alfabeteca-br` · 2026-12-03 · sesión BR

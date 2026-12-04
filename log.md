@@ -397,3 +397,4 @@
 
 ## [2026-12-04] caza-auto | CO A huella — → 0 candidatos a bandeja
 ## [2026-12-04] caza-auto | EU B rituales-realifestation-us (tarde) → 0 candidatos a bandeja
+## [2026-12-04] caza-auto | BR B huella-br-metodo-eletricista-pro (tarde) → 0 candidatos a bandeja
