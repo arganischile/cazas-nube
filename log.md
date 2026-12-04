@@ -402,3 +402,5 @@
 ## [2026-12-04] caza-auto | IT B mappe-visive-mente-accademica-it (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-04] caza-auto | FR B fiches-anatomie-musculation-fr (tarde) → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | RO B caiet-limbajul-filmului-ro (tarde) → 0 candidatos a bandeja

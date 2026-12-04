@@ -1459,6 +1459,8 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-04 (tarde): nada que pase la vara; se barrió limbajul filmului (ALL), caiet PDF practic (0), scenariu film ghid, fotografie caiet (0), caiet exerciții pdf, desen caiet începători (0). Señales: Miss chavarria cubillo (Limbajul Filmului) 0 activos (35 ALL, última tanda 11-23, apagó); Fenix Library 17/22 con 7+ d en RO (guías ilustradas de ~57 p. en rumano, USD; ya tiene tarjeta FR del 12-03); Open Guides 0/7 y Pocket Manuals 0/7 (todo de 12-02→12-04, «⭐⭐⭐⭐⭐»; re-medir ~12-11).
+
 RO 2026-12-04: nada que pase la vara; se barrió matemática clasa V-VIII/bac/EN (lecții, culegere pdf, simulări, fișe, tabla înmulțirii 0, lecții video 0) + conteos por page_id. Señales: Genius Mentor ≥30/138 con 7+ d (piso; «Învață de 5x…» + cărți, oferta n/i, probable libro físico → verificar en la PC); Centrul Educational Unirea 5/42 (culegere BAC/EN «PDF pe email» 69 lei; ~14 ads cruzan 7 d ~12-08); Ghețu 1/4 ACTIVE (ALL 868, churn, persona).
 
 RO 2026-12-03 (tarde): nada que pase la vara; se barrió postări/agendas/calendar de conținut/idei de postări; Ioana Dumitrescu 5/5 (tanda única 11-13, ALL 35).
