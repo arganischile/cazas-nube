@@ -511,6 +511,21 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «La fisioterapia in mappe visive» (pack de mapas visuales de fisioterapia) — PhysioApp IT · `mappe-visive-mente-accademica-it` · 2026-12-04 (tarde) · sesión IT
+- **Qué es:** pack de mapas visuales de fisioterapia para estudiantes (título único «La fisioterapia in mappe visive»; el cluster hermano anuncia «+297 Mappe Visive di Fisioterapia a soli 27 €»). Formato y precio de PhysioApp no verificados; el nombre sugiere app, ojo.
+- **Por qué es ganador:** cohorte 23/50 con 7+ d (piso, 61 est.; un solo page_id 1470844872768271) · tanda 11-25 + tanda 12-03/04 de 26 ads (operador vivo) · 1 solo título sostenido en 50 ads · red de clones del mismo molde en IT (FisioMappe, Giulia Ferri «297 mappe cliniche», Sofia Moretti, Fisioterapia Intelligente; ninguno ≥ 10 hoy) · mismo molde que el winner BR «Mapas Visuais & ilustrados» (≥43/133, fisioterapia).
+- **Qué hacer:** modelar tal cual (digital: mapas visuales por lesión/área) · destino IT (ya vende el molde), PT/FR/RO con 0 competencia (PhysioApp 0/0/0 allí) · ángulo: «la fisioterapia en mapas, desde 27 €» + bonus.
+- **Ads Library:** [IT · PhysioApp (1470844872768271)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1470844872768271)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC qué vende, precio y si es app o PDF.
+- Score 3/4 (cohorte ✓, molde probado en BR ✓, sin marca personal ✓; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (posible zombi descartado por tanda nueva 12-03; creación en solo 2 fechas).
+
+**Señales del día IT (tarde)**
+- Visiva · Psicologia e Medicina (p. 1442146142313710): 8-9/12 con 7+ d, borde («DSM-5-TR 200 schede», 347 flashcard Anki, 14,90 € + 5 bonus); re-medir ~12-05.
+- Rowan House Press IT: ≥50 ads todos ≤ 3,9 d (multi-idioma IT/FR/ZH, guías ilustradas «+ 2 libri in regalo»): cohorte 0; ya tiene tarjeta en RO.
+- Giulia Ferri (297 mappe cliniche) 0/13 (≤ 4,8 d); FisioMappe, Anatomia Visiva y Sofia Moretti 0 activos; Fisioterapia Intelligente 3 ads ≤ 2 d.
+- Mente Accademica sigue ≥ 50 (ya con tarjeta).
+
 ### 🎯 «Libro illustrato + 2 regalos» multi-SKU (caza, pilota privato, falconeria, porto d'armi, vetroresina) — Linework Books IT · `red-illustrato-2-regali-it` · 2026-12-04 · sesión IT
 - **Qué es:** guías ilustradas de examen/oficio con «+ 2 libri in regalo» (Teoria del pilota privato, Guardia venatoria, L'esame di caccia, La falconeria illustrata, Il porto d'armi illustrato, Riparare la vetroresina; «66 pagine illustrate»). Precio y formato (PDF o físico) no verificados; anuncios en USD.
 - **Por qué es ganador:** cohorte 15/30 con 7+ d (un solo page_id 1381943905010114; era 10/15 el 12-02) · 6 fechas de creación, tandas 11-24/25/26 y 12-03 (≤ 1,2 d) · operador vivo, multi-SKU que rota temas · red hermana (Pencraft Manuals, Pixel Academy) con el mismo molde.
