@@ -2463,6 +2463,13 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Score 3/4 · Decisión: —
 - Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
 
+EU 2026-12-04 (tarde): nada que pase la vara; se barrió esoterismo/rituales (`hoodoo candle magic ebook` 0, `chakra healing workbook pdf`, `human design guide pdf`, `pendulum chart psychic abilities guide` 0, `feng shui home guide ebook`, `moon ritual workbook pdf`) + nativas IT/FR/BR/PT/RO (`200 rituali`, `rituels guide PDF pleine lune`, `rituais simpatias pdf`, `rituais dinheiro amor proteção ebook`, `ritualuri…`) + conteos por page_id.
+
+**Señales del día EU (tarde, 2026-12-04)**
+- Realifestation (p. 1345136965345763, tarjeta 11-27): 39/50 piso con 7+ d (est. 51; ≈ 72,7 d, nueva tanda «The Right Way to Make Moon Water» hoy); IT 0 (ALL); re-medir ~12-11.
+- Emily D (p. 992566507281610): 37/44 con 7+ d (persona, relato en 1.ª persona «I spent $5,142…»; hooks de brujería histórica); marca personal, no pasa.
+- RO: Limbajul Secret al Ritualurilor (p. 1044787365378626, EUR, «Peste 70 de ritualuri, pas cu pas») 0/8 (todo ≤ 5 d); Mystic Arcana Studio (réplica «200 ritualuri») 0 activos; FR: Rituels de pleine lune 0 activos, Luna Noire 0 en FR (2 ads «agenda 2027 + 6 bonus» hoy); BR/PT sin molde.
+
 **Señales del día EU (mañana, 2026-12-04)**
 - Methodyco (p. 1513329658523239, tarjeta 11-24): ≥ 34/50 piso con 7+ d (est. 84; tanda del 11-26 cruzó 7 d); re-medir ~12-08.
 - This & That Planners (p. 1007996855726476): 6/25 con 7+ d (6 ads «TNT10» de ≈ 62 d) y 19 ads del 11-27 que cruzan 7 d entre hoy tarde y 12-05; «planner 2026-2028 un pago», mismo gancho que EaseUp; re-medir 12-05.
