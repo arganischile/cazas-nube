@@ -2117,6 +2117,12 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-04 (mañana): nada que pase la vara; se barrió `hotmart`, `guía pdf $19.900`, `plantillas excel`, `ebook mini curso grabado` (0), `fichas imprimibles`, `planner imprimible`, `kit imprimible pdf`, `guía paso a paso descarga` y 21 conteos por page_id.
+**Señales del día CO (mañana, A huella):**
+- SST con IA (p. 1442182148976657): 7/8 con 7+ d (COP, «100 prompts para el SG-SST», «Actas del COPASST en minutos»); no llega a 10 y la oferta es de prompts/IA, n/i.
+- Mis Finanzas Pro (p. 930127610190546): 5/17 (BRL, packs de plantillas Excel, ads desde abril); no llega a 10.
+- Bienestar Emocional (p. 1068310459696756) 0/48 y EstDuc (p. 1021149897746770, «Kit Contador de Barrio 2027») 0/30: lanzamientos de 1-4 d; re-medir ~12-08.
+
 CO 2026-12-03 (tarde): nada que pase la vara; se barrió LaOfi (0/12, relanzo hoy), `kit editable servicios`, `kit contratos plantillas editables`, `plantillas editables freelancers`, `kit de marca editable Canva`, `cotizaciones propuestas plantilla`, `kit para emprendedores descarga`, `identidad visual plantillas pdf` (ALL) y BR `kit editável prestadores de serviço`.
 **Señales del día CO (tarde, B kit-editable-servicios-laofi-co):**
 - LaOfi (p. 101087078492489): 0/12 con 7+ d; los 12 ads activos son de hoy («Método LAOFI + Brand Universe incluido», tono de método/marca personal); el «kit original» (11-04→11-26) quedó apagado; ya tuvo tarjeta 11-24.
