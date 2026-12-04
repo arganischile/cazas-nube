@@ -2158,6 +2158,20 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Navidad y Sangre (juego de misterio imprimible) — 2 Detectives CO · `juegos-misterio-imprimibles-navidad-co` · 2026-12-04 · sesión CO (tarde)
+- **Qué es:** «Navidad y Sangre · Descarga inmediata» (USD); parece un juego/caso de misterio navideño descargable; formato y precio n/i.
+- **Por qué es ganador:** cohorte 12/14 activos con 7+ d (≈ 9,7 y 12,7 d) · 3 tandas en fechas distintas, la última hace ≈ 6 d (operador vivo) · un solo page_id · 0 en BR/PT/IT/FR/RO.
+- **Qué hacer:** si en la PC se confirma que es un PDF de caso imprimible, modelarlo con tema navideño local (BR/PT/IT/FR/RO), es estacional; mismo molde que JuegoCriminal y Navidad para Dos (1-2 ads, sin cohorte).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1417021638164733
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día CO (tarde, B perforar):**
+- Wellness Library (p. 1054409421089905): 1 activo de 11 (ALL), ola de ≈ 21 d casi apagada; el nodo no da cohorte.
+- Bajo Lupa (p. 1178301708709680, «13 libros de misterio −46 %», USD): 12+ ads de ≈ 1,6 d, 0 cohorte; re-medir ~12-08.
+- JuegoCriminal («Regala 3 casos de misterio») y Navidad para Dos: 1-2 ads de ≤ 4 d; mismo molde que 2 Detectives.
+
 CO 2026-12-04 (mañana): nada que pase la vara; se barrió `hotmart`, `guía pdf $19.900`, `plantillas excel`, `ebook mini curso grabado` (0), `fichas imprimibles`, `planner imprimible`, `kit imprimible pdf`, `guía paso a paso descarga` y 21 conteos por page_id.
 **Señales del día CO (mañana, A huella):**
 - SST con IA (p. 1442182148976657): 7/8 con 7+ d (COP, «100 prompts para el SG-SST», «Actas del COPASST en minutos»); no llega a 10 y la oferta es de prompts/IA, n/i.
