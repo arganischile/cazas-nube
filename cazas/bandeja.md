@@ -910,6 +910,14 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+FR 2026-12-04 (tarde): nada que pase la vara; se barrió fiches anatomie musculation, programme fessiers femme, anatomie yoga, exercices pilates PDF, programme prise de masse, programme musculation maison, programme calisthénie, mobilité exercices guide (+ 7 más y cruces IT/BR/RO).
+
+**Señales del día FR (2026-12-04, tarde, B fiches-anatomie-musculation-fr):**
+- Camille Laurent (1407481519105013) 50/50 piso en FR (anatomie 24/24, histoires 16/16, Jésus 10/10), sin ad nuevo desde 11-16; 0 en IT/PT/BR/RO y `anatomia muscolazione schede`/`fichas anatomia musculação`/`fișe anatomie fitness` = 0 también en ALL: el hueco de la tarjeta del 11-26 sigue abierto.
+- Musculation à la maison By Jo (100346778133575) 35/35 («Ton corps change après 45 ans ? Ce guide est pour toi», EUR), pero último ad del 10-14: posible zombi y probable marca personal; verificar en la PC.
+- Elevify (1173579039169074) ya corre en francés: «Kinésiologie appliquée à l'entraînement · 4 bonus» 7/7 y «Anatomie Appliquée au Yoga · 4 livres bonus» 0/7 (de hoy); re-medir ~12-11.
+- Red persona «N exercices»: Lorenz Varen 8/8 («60 Exercices pour Cyclistes») y Leon Varnier 5/5 («100 Exercices avec votre Cheval»), USD, sin ads nuevos en 30 d; Fernanda Ruiz 0/3 (BRL, posible clon de las fiches).
+
 ### 🎯 PDF «100 chefs-d'œuvre à colorier» (Van Gogh, Monet, Vermeer…) — Claire Dubois FR · `coloriages-chefs-doeuvre-claire-dubois-fr` · 2026-12-04 · sesión FR
 - **Qué es:** PDF imprimible de 100 obras maestras de 60 artistas para colorear («Van Gogh au bout des crayons», «à imprimer à volonté»), para padres y docentes («La tablette se repose. Place aux crayons !», «Monet en classe, en trois étapes», «Pas besoin d'être prof d'arts plastiques»). Precio no visible por API.
 - **Por qué es ganador:** **35 / 50 piso** activos con 7+ días en FR (est. 97), un solo page_id, escalonado en tandas del 10-16 (49 d, ≥ 10 ads vivos), 11-01, 11-06, 11-19 y 11-27; ad nuevo esta semana (operador vivo). Mismo título repetido ≥ 10 veces en la cohorte. 0 ads de esta oferta en IT/PT/BR/RO.
