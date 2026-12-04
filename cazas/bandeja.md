@@ -509,6 +509,21 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Libro illustrato + 2 regalos» multi-SKU (caza, pilota privato, falconeria, porto d'armi, vetroresina) — Linework Books IT · `red-illustrato-2-regali-it` · 2026-12-04 · sesión IT
+- **Qué es:** guías ilustradas de examen/oficio con «+ 2 libri in regalo» (Teoria del pilota privato, Guardia venatoria, L'esame di caccia, La falconeria illustrata, Il porto d'armi illustrato, Riparare la vetroresina; «66 pagine illustrate»). Precio y formato (PDF o físico) no verificados; anuncios en USD.
+- **Por qué es ganador:** cohorte 15/30 con 7+ d (un solo page_id 1381943905010114; era 10/15 el 12-02) · 6 fechas de creación, tandas 11-24/25/26 y 12-03 (≤ 1,2 d) · operador vivo, multi-SKU que rota temas · red hermana (Pencraft Manuals, Pixel Academy) con el mismo molde.
+- **Qué hacer:** si es PDF, modelar el molde «guía ilustrada del examen + 2 bonus» en temas de examen (permiso, licencias) para IT/FR/PT/BR/RO; si es libro físico, pasarlo a digital o descartar. Primero verificar el formato en la PC.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1381943905010114
+- **Landing:** no verificada desde la nube (el ad no trae URL).
+- Score —/4 (sin embudo) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (snapshot no verificado). Riesgo: producto físico posible.
+
+**Señales del día IT (mañana, 2026-12-04, operadores)**
+- Maestro Kaito (p. 1323428457528453): 11/50 piso (est. 169); ~20 ads del 11-27 cruzan 7 d hoy/mañana; clon de Ryu Nakamura, marca personal probable; re-medir ~12-06.
+- Studio Visivo (p. 1453132321211846): ≥23/50 piso con 7+ d («Scopri il materiale 👉», BRL; est. 138); oferta sin identificar, verificar en la PC; tandas nuevas en inglés (wound charts, foot reflexology).
+- Margot Sinclair (p. 1330674750140116): 0 activos, apagó todo.
+- The Oops Crew (p. 1424078144112757): 0/32, todo ≤ 0,8 d (tanda de ayer); re-medir ~12-08.
+
 IT 2026-12-03 (tarde, B sicurezza-lavoro-slide-digital-solutions): nada que pase la vara; se barrió antincendio slide, primo soccorso aziendale, sicurezza cantiere POS, formazione lavoratori slide, slide PowerPoint corsi pronti, manuale BLSD pdf, kit formatore sicurezza (ALL), manuale HACCP (ALL), documento valutazione rischi (ALL) + 5 conteos por page_id.
 
 **Señales del día IT (tarde, 2026-12-03, sicurezza-lavoro)**

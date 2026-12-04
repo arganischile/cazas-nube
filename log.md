@@ -386,3 +386,5 @@
 ## [2026-12-04] caza-auto | EU B planners-digitales-goodnotes-planner-lovers-us → 1 candidato a bandeja
 
 ## [2026-12-04] caza-auto | BR B perforar resumos-enfermagem-odonto-fisio-br → 0 candidatos a bandeja
+
+## [2026-12-04] caza-auto | IT C operadores → 1 candidato a bandeja
