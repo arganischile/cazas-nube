@@ -26,6 +26,17 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Acceso vitalicio para electricistas — Tudo para Eletricista BR · `huella-br-metodo-eletricista-pro` · 2026-12-05 · sesión BR
+- **Qué es:** oferta de «ACESSO VITALÍCIO» para electricistas (contenido de oficio; formato —apostila/cursos grabados/biblioteca— y precio **no identificados**: la API solo trae el título); BRL.
+- **Por qué es ganador:** cohorte 7+ **11 / 18** activos en BR (18 = total, no piso) · un solo page_id · ≈ 10 fechas de creación (29-oct → 03-dic), ads de hace 2 d (operador vivo) · subió de 9/21 (12-04) · sin cara en el nombre de la página · 2.º operador del mismo nicho junto a Método Eletricista Pro (15/15, ya con tarjeta).
+- **Qué hacer:** identificar en la PC qué es el «acesso vitalício» y el precio; si es biblioteca/apostilas PDF de electricidad, modelar «acceso de por vida a manuales de oficio» · destino sugerido: Portugal / Italia (PT = 0 para este eje; Manual do Eletricista Portugal 0/7) · ángulo: acceso único vs. apostila suelta de R$ 10 del vecino.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=777047315485573)
+- **Landing:** no verificada (la API no trae URL ni copy); verificar en la PC.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado.
+
+Señales del día BR (2026-12-05, C agenda/operadores): Rafael Piano Fácil 43/50 piso en BR (ya con tarjeta, 8 fechas, hasta 12-04) · Enfermagem Resumida 35/50 piso (ya con tarjeta, tanda 11-18→11-30) · Mapas e Guias Visuais 21/42 (un SKU USD «Teste antes de trocar a peça», 10 fechas hasta 12-05; sin tarjeta previa por baja, re-medir ~12-12) · Mundo da Pedagogia 10/34 (ya con tarjeta, foco Natal R$ 10/12,90) · Mapas Visuais & ilustrados 8/50 piso (ya con tarjeta, 5 fechas) · Método Eletricista Pro 15/15 (sin ad nuevo desde 11-26) · Organize com Ju 7/17 · Camila Maia 6/18 · Arte Wisdom 8/34 · 123Concursado 6/18 · Guia dos Benefícios 6/6 · Fran Sabina 10/10 tanda única 11-03 (1 fecha, no pasa) · Edital Master 0/50 piso (est. 146, todo 12-04/05, relanzó) · Caderno do Aprovado 0/50 piso (est. 88, ≥ 11-30) · Tudo sobre unhas 0/50 piso (est. 115, desde 12-01) · Ryu Nakamura 0/50 piso (est. 901, todo 12-03, marca personal) · Terapia das Cores 0/3 · WebHoje 0/7 · Nannyvarie 5/6 (Natal) · Calistenia: sin clon BR con cohorte, agenda 12-08 re-fechable a ~12-19.
+
 BR 2026-12-04 (tarde): nada que pase la vara; se barrió oficios eléctricos/hidráulica/pintura (Método Eletricista Pro 15/15 ya con tarjeta, Tudo para Eletricista 9/21 a 1 de la vara, resto 0 con 7+ d). Señales del día BR: Tudo para Eletricista (777047315485573) 9/21 «ACESSO VITALÍCIO», oferta n/i, re-medir ~12-06 · Manual do Eletricista Portugal (PT) 0/7, 19,90 €, todo de hoy · Método Eletricista Pro sin ad nuevo desde hace ≈ 9 d.
 
 BR 2026-12-04: nada que pase la vara; se barrió resumos enfermagem/odonto/fisio (Giu Campos 45/50 WA sin oferta visible, Portal Odonto Cursos ≥21 sin oferta, Bookbay Digital PT 11/35 = ucraniano, resto < 10).

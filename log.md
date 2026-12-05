@@ -410,3 +410,5 @@
 ## [2026-12-04] caza-auto | CO B pasatiempos-wellness-library-co (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | EU C operadores-us → 0 candidatos a bandeja
+
+## [2026-12-05] caza-auto | BR C agenda → 1 candidatos a bandeja
