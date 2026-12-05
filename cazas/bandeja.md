@@ -26,6 +26,9 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-05 (tarde): nada que pase la vara; se barrió mapas mentais legislação/pedagogia/guarda municipal/LDB-ECA (123Concursado 6/19, Mapas Mentais Hub 0/12, Seu Polícia 0/12, Mapeia Estudos 1/10; ola GCM 2027 toda < 5 d).
+- Señales del día BR: Mapeia Estudos (p. 1438804845971404) 1/10, varios ads cruzan 7 d ~12-06/07 · «mapas mentais» GCM 2027 (Mapas da Guarda, Seu Polícia, Mapas Mentais Hub) = ola nueva, re-medir ~12-10.
+
 ### 🎯 Acceso vitalicio para electricistas — Tudo para Eletricista BR · `huella-br-metodo-eletricista-pro` · 2026-12-05 · sesión BR
 - **Qué es:** oferta de «ACESSO VITALÍCIO» para electricistas (contenido de oficio; formato —apostila/cursos grabados/biblioteca— y precio **no identificados**: la API solo trae el título); BRL.
 - **Por qué es ganador:** cohorte 7+ **11 / 18** activos en BR (18 = total, no piso) · un solo page_id · ≈ 10 fechas de creación (29-oct → 03-dic), ads de hace 2 d (operador vivo) · subió de 9/21 (12-04) · sin cara en el nombre de la página · 2.º operador del mismo nicho junto a Método Eletricista Pro (15/15, ya con tarjeta).
