@@ -949,6 +949,14 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+FR 2026-12-05 (tarde): nada que pase la vara; se barrió tableau Excel budget, fichier Excel dépenses, budget étudiant, suivi épargne tableur, budget mariage Excel, modèle Google Sheets, planner budget imprimable, trésorerie/planning/facturation Excel (+ 10 más y cruces IT/PT/BR/RO).
+
+**Señales del día FR (2026-12-05, tarde, B suivi-budget-sheets-focusdaily-fr):**
+- FocusDaily (568832922984924) 50/50 piso en FR (54 est.; ya con tarjeta del 11-25): sigue fuerte. Ad más nuevo visible del 11-11. Sigue con 0 ads en IT/PT/BR/RO.
+- En IT el molde ya tiene operador nativo: Simple Budget Excel (233823119815880) 14/15, aunque con ads viejos y sueltos (≈ 4 nuevos desde 11-14), y Educa Nova (807093765827954) 0/6 en test. Para el destino de FocusDaily, IT ya no es hueco virgen; PT/BR/RO sí.
+- Dragon Fire Method (163589696835008) 35/50 en FR, pero la cohorte es de creativos en inglés (packs B2B de plantillas). En francés tiene solo 2 ads, ≤ 5 d («300 modèles financiers Word et Excel»). Re-medir ~12-10.
+- Ola de lanzamientos de plantillas de presupuesto (≤ 3 d): Torna (1415059461698061) 0/11, USD; Budget Clair (1497071863487465) 0/4, 14,90 €, BRL. Ressources Prêtes (1321209951083263, kit de contabilidad para estudiantes + PMS) 0/17, MXN. Re-medir ~12-11.
+
 ### 🎯 Programa para dormir mejor «Commencez à mieux dormir» (¿TCC-I en app o PDF?) — No Insomnia Lab FR · `programme-sommeil-no-insomnia-lab-fr` (nodo nuevo) · 2026-12-05 · sesión FR
 - **Qué es:** programa para el insomnio dirigido al paciente («Commencez à mieux dormir», en inglés «Start Sleeping Better»). Hay indicios de que es TCC-I y de que podría ser app o suscripción con quiz: 26 ads matchean «TCC» y 4 «application». No se sabe el formato ni el precio. Cuenta en USD.
 - **Por qué es ganador:** al menos **25 ads en francés con 7+ días** (41 si se suman los creativos en inglés) de 119 activos en FR, un solo page_id. Es un piso: quedaron 43 ads FR sin ver, más viejos, por el tope de 50. Tiene 8 tandas (10-26 → 12-04); el ad más viejo visto tiene ≈ 40 d y suma ads cada 2-3 días. Página genérica, sin persona.
