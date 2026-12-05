@@ -522,6 +522,22 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Leggere la musica al volo» (método de lectura musical, «Otto note o un accordo?») — Mabel Dunstan IT · `lettura-musicale-mabel-dunstan-it` · 2026-12-05 · sesión IT
+- **Qué es:** método/guía de lectura musical a primera vista para quien toca de oído (títulos: «Otto note o un accordo?», «Leggere al volo non è un dono», «Il metodo per chi già suona»). Formato (PDF/curso) y precio no verificados.
+- **Por qué es ganador:** cohorte 20/48 con 7+ d (48 = total, no piso; un solo page_id 1503501132839005) · 6+ fechas de creación (11-23 → 12-04), tandas de 10 ads cada pocos días, operador vivo · un solo eje sostenido en 48 ads · hoy 12-05 abrió PT/FR/BR con los mismos títulos traducidos (10 ads ≤ 1 d).
+- **Qué hacer:** verificar en la PC qué vende, formato y precio; si es PDF/mini-curso grabado, modelar tal cual · destino IT (ya corre), PT/FR/BR recién empezando (Mabel mismo), RO 0 · ángulo: «leé música al vuelo, no es un don».
+- **Ads Library:** [IT · Mabel Dunstan (1503501132839005)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1503501132839005)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC embudo, precio y si hay cara en el creativo (marca personal).
+- Score 3/4 (cohorte ✓, un eje ✓, sin marca personal evidente ✓; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día IT (mañana)**
+- Laura · Consigli per la famiglia (p. 1319498561255203): 17/41 con 7+ d pero multi-SKU (sillabe ~6, dettato ~7); ningún eje ≥ 10; oferta n/v; re-medir ~12-09.
+- Luvella (p. 1485519927976242): 8/27, multi-SKU (batteria, violino, ciclocross, formaggio); re-medir ~12-09.
+- Giulia Romano (p. 313455652111774): 0/50 piso (≤ 3,4 d), recetas de jabones/velas; re-medir ~12-09.
+- Vivian Hartwell (canzoniere, p. 1485022438021817) 5/14; Todo Moldes 0/7; Maestrías Digitales 0/10 (≤ 1,2 d).
+
+
 ### 🎯 «La fisioterapia in mappe visive» (pack de mapas visuales de fisioterapia) — PhysioApp IT · `mappe-visive-mente-accademica-it` · 2026-12-04 (tarde) · sesión IT
 - **Qué es:** pack de mapas visuales de fisioterapia para estudiantes (título único «La fisioterapia in mappe visive»; el cluster hermano anuncia «+297 Mappe Visive di Fisioterapia a soli 27 €»). Formato y precio de PhysioApp no verificados; el nombre sugiere app, ojo.
 - **Por qué es ganador:** cohorte 23/50 con 7+ d (piso, 61 est.; un solo page_id 1470844872768271) · tanda 11-25 + tanda 12-03/04 de 26 ads (operador vivo) · 1 solo título sostenido en 50 ads · red de clones del mismo molde en IT (FisioMappe, Giulia Ferri «297 mappe cliniche», Sofia Moretti, Fisioterapia Intelligente; ninguno ≥ 10 hoy) · mismo molde que el winner BR «Mapas Visuais & ilustrados» (≥43/133, fisioterapia).
