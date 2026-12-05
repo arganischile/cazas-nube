@@ -414,3 +414,5 @@
 ## [2026-12-05] caza-auto | BR C agenda → 1 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | IT A huella → 1 candidatos a bandeja
+
+## [2026-12-05] caza-auto | RO C agenda → 0 candidatos a bandeja
