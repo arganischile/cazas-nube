@@ -2218,6 +2218,13 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-05 (mañana, B perforar): nada que pase la vara; se barrió libros PDF (estoicismo, psicología, filosofía, finanzas, negocios, historia, mentalidad, colección, biblioteca digital) y 12 conteos por page_id.
+
+**Señales del día CO (mañana, B perforar):**
+- Material Educativo Digital (p. 540434346030533, WA «Recibes primero — luego pagas», COP): 26/29 con 7+ d, cohortes a ≈ 8·20·22·49·68·72 d; oferta no identificada (API sin copy; mismo cierre que Mente Creativa/Mundo Creativo, que se leyó como contra entrega): verificar el copy en la PC, sería candidata si entrega PDF.
+- Learning Online (p. 1007333979127805, «recibe todo primero, aporta después», COP): 14/20 (5 tandas); Publicidad RYD (p. 841063372430278): 0/50 piso de hoy pero con «8 libros + 7 bonos en PDF» (confirma que ese cierre vende PDF).
+- Edu Digital (ya con tarjeta): ≥17/50 piso en CO; SKUs nuevos «La Pausa Japonesa · Libro ilustrado en PDF», «La Mente del Samurái». Clon en PE: Templanza 10/18 (2 fechas, no pasa zombis).
+
 ### 🎯 Navidad y Sangre (juego de misterio imprimible) — 2 Detectives CO · `juegos-misterio-imprimibles-navidad-co` · 2026-12-04 · sesión CO (tarde)
 - **Qué es:** «Navidad y Sangre · Descarga inmediata» (USD); parece un juego/caso de misterio navideño descargable; formato y precio n/i.
 - **Por qué es ganador:** cohorte 12/14 activos con 7+ d (≈ 9,7 y 12,7 d) · 3 tandas en fechas distintas, la última hace ≈ 6 d (operador vivo) · un solo page_id · 0 en BR/PT/IT/FR/RO.
