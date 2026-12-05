@@ -2263,6 +2263,13 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-05 (tarde, B perforar): nada que pase la vara; se barrió Excel de finanzas personales (control de gastos, presupuesto familiar, kit de finanzas, ahorro/deudas) y 4 conteos por page_id.
+
+**Señales del día CO (tarde, B perforar):**
+- Edwindigital (p. 630965730107298): 26/26 pero solo 2 fechas de creación (10-07/08, ≈ 58 d) y ningún ad < 30 d: posible zombi; re-medir ~12-12.
+- Mateo Rivas (p. 1501139956405353, BRL, Excel/Sheets de finanzas de negocio): 6/7, ad nuevo de hoy; re-medir ~12-09.
+- Gestión Profesional con Excel: 2/8 (ola de 6 ads de ≤ 4 d); Mis Finanzas Pro 1/1.
+
 CO 2026-12-05 (mañana, B perforar): nada que pase la vara; se barrió libros PDF (estoicismo, psicología, filosofía, finanzas, negocios, historia, mentalidad, colección, biblioteca digital) y 12 conteos por page_id.
 
 **Señales del día CO (mañana, B perforar):**
