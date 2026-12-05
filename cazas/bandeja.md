@@ -1523,6 +1523,8 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-05 (tarde): nada que pase la vara; se barrió planificări profesori, gata de predat, fișe de lucru învățători, logopedie, materiale didactice (0), lecții gata făcute pdf, consiliere (ALL, 0) + cruce IT/FR (0-1). Señales: Edulabs 12/20 (ya con tarjeta); red clon del molde «<tema> gata pregătit · 7 volume + 5 bonusuri» — ProfessionalHub (p. 1326720760533367, ≥53 est., yoga/cercuri/circ, USD, todo < 2 d), Nuvora Edu (p. 1425141400682113, 10+ «Ore de matematică», < 1,5 d), Learnwell Press (p. 1538532502673211, 6 ads de 12-04) → re-medir ~12-10/12-12.
+
 RO 2026-12-05: nada que pase la vara; modo C, se midieron Recursos Online, Edulabs, Rowan House, Atlas Terapeutic Vizual, Mente que sana. Señales: Edulabs 12/20 (ya con tarjeta; mezcla de SKUs), Rowan House 5/23 (tandas nuevas <7 d; re-medir ~12-10), Recursos Online 0/6 (12-01; techo <10), Atlas 0/11 (FizioHarta 12-01), Mente que sana 0/1 (1 ad, italiano).
 
 RO 2026-12-04 (tarde): nada que pase la vara; se barrió limbajul filmului (ALL), caiet PDF practic (0), scenariu film ghid, fotografie caiet (0), caiet exerciții pdf, desen caiet începători (0). Señales: Miss chavarria cubillo (Limbajul Filmului) 0 activos (35 ALL, última tanda 11-23, apagó); Fenix Library 17/22 con 7+ d en RO (guías ilustradas de ~57 p. en rumano, USD; ya tiene tarjeta FR del 12-03); Open Guides 0/7 y Pocket Manuals 0/7 (todo de 12-02→12-04, «⭐⭐⭐⭐⭐»; re-medir ~12-11).
