@@ -422,3 +422,4 @@
 ## [2026-12-05] caza-auto | MX A huella → 1 candidatos a bandeja
 
 ## [2026-12-05] caza-auto | CO B libros-pdf-estoicismo-edu-digital-co → 0 candidatos a bandeja
+## [2026-12-05] caza-auto | EU B tarot-metodo-mapa-art-of-tarot-us (tarde) → 1 candidato a bandeja

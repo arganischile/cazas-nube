@@ -2576,6 +2576,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Bundles esotéricos imprimibles «90% OFF» (tarot + witchy + planner 2027) — Soul Made Press US · `tarot-metodo-mapa-art-of-tarot-us` · 2026-12-05 · sesión EU
+- **Qué es:** packs digitales esotéricos con descuento «90% OFF»: «Ultimate Tarot Bundle», «30+ Witchy Resources», «Witchy Planner 2027» (printable spiritual planner) y gancho «Stop Googling Tarot Meanings»; precio no visible (USD).
+- **Por qué es ganador:** cohorte 28/40 activos con 7+ d (conteo exacto, < 50) · ad más viejo ≈ 59,7 d, 18 con 14+ d · 12 fechas de creación y ads de hace ≈ 2,5 d (operador vivo) · página de marca sin persona · 4 creativos/ofertas rotando · también corre en BR (9 activos) e IT (5) con los mismos creativos en inglés.
+- **Qué hacer:** modelar tal cual (bundle de PDFs esotéricos a precio bajo + planner imprimible anual) · destino sugerido BR, PT, IT (ads aún en inglés = hueco nativo), FR y RO sin medir · ángulo «deja de googlear los significados», descuento 90 %, planner 2027.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=290857440783698>
+- **Landing:** no disponible (sin URL en el copy; embudo no verificado desde la nube: verificar en la PC formato, precio y checkout antes de decidir).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EU (tarde, 2026-12-05)**
+- The Tarot Compass (p. 1722064314320744): 1/15 con 7+ d (tanda 12-02 de 14 ads, hook «Stop googling your tarot cards», USD); re-medir ~12-10.
+- Rachel Moore (p. 994209727119487): persona, embudo «comment I WANT» en BRL; no pasa gate.
+- Ler Pelos Símbolos (BR, p. 1512725945258809): 0 con 7+ d (de ≤ 1 d), molde «leer tarot por símbolos»; re-medir ~12-12.
+
 ### 🎯 Agenda/planner digital «che non scade mai» para tablet — Genurana Italia · `agenda-digitale-non-scade-mai-genurana-it` · 2026-12-04 · sesión EU
 - **Qué es:** agenda/planner digital para tablet, «la compri una volta e ti accompagna per sempre», ángulo regalo de Navidad «completo a meno di 20 €» (piso por copy), también versión «planner per insegnanti» y «Facile, anche se non sei tecnologica».
 - **Por qué es ganador:** cohorte 11/47 activos con 7+ d en IT (ALL 12/41) · ad más viejo ≈ 16,6 d · 6 fechas de creación y ads creados hace ≤ 3 d (operador vivo) · página de marca sin persona · clon Ferunara aparece hoy en IT (0/15) y el molde «planner que no vence, pago único» corre en US (EaseUp 114 est., This & That Planners) · FR/RO/BR/PT = 0 en ALL.
