@@ -1778,6 +1778,20 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Presupuestos y catálogos de obra en Excel — Buscador de Arquitectura (arq.com.mx) MX · `presupuesto-obra-plantillas-excel-mx` · 2026-12-05 · sesión MX
+- **Qué es:** plantillas/catálogos digitales para constructores y arquitectos: «Presupuesto Residencial Automatizado» (cotizar casa completa en horas), «Catálogo de Mano de Obra Albañilería 2027 · −70 %», precios por estado «desde $199» (MXN) y un «Curso de Precios Unitarios»; formato y precio final no visibles por API.
+- **Por qué es ganador:** 50/50 con 7+ d en MX (piso, est. 115 ads; un solo page_id); ≥ 8 fechas de creación 07-31→11-28 (ads de julio todavía activos); ads nuevos hace 7,7 d; nombre de marca/sitio, sin cara de persona; mismo molde corriendo en vecinos (Contratista en Números ≤ 4,5 d, Cuenta Cuadra, Precio Justo PRO).
+- **Qué hacer:** modelar tal cual (planilla de presupuesto de obra + catálogo de precios con descuento «paquete −70 %») · destino sugerido: medir BR (planilha de orçamento de obra, hay jogadores?) e IT (computo metrico/prezzario) antes de elegir; PT/FR/RO sin medir · ángulo: «cotizá una casa completa en minutos sin empezar de cero».
+- **Ads Library (MX):** [Buscador de Arquitectura](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=254987347920264)
+- **Landing:** no verificada (arq.com.mx no resuelve desde la nube; la API no trae URL); verificar en la PC formato y precio. Ojo: el «Curso de Precios Unitarios» puede ser curso en vivo/grabado, revisar.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-05-mx-A-huella.md`.
+
+**Señales del día MX 2026-12-05**
+- Contratista en Números (1409110152285258): 0/~30 con 7+ d (tandas de 11-30→12-04, USD, presupuesto de casa en 15 min); mismo molde que Buscador de Arquitectura; re-medir ~12-09.
+- Fer Rendon (1977647735819349) 0/5 y Raúl Trueba Burgos (1462529123600886) 1/2: Excel para constructoras, personas, < vara. Estudios en Casa (110681504798512): 4/4 (KPIs Excel + ebook), < 10.
+- Consultorio Nutri Listo (1431610173366748) 0/9 y EducaPro (147113485148030) 0/6, todo de hoy; Regalos Lupita (1309875542219956) 0/20 de hoy; re-medir ~12-12.
+
 ### 🎯 Biblia infantil en actividades y libros — Mi Pequeña Biblia MX · `kit-adviento-navidad-catolico-infancia-catolica-mx` · 2026-12-04 · sesión MX
 - **Qué es:** pack digital de historias, dibujos y actividades bíblicas para niños («Más de 200 historias, dibujos y actividades bíblicas» y «6 libros bíblicos para crecer con fe»); USD en el ad; formato y precio no visibles por API.
 - **Por qué es ganador:** 17/28 con 7+ d en MX (un solo page_id; ≥ 6 fechas de creación 11-20→12-01; ad nuevo hace 3,9 d; el más viejo ~13 d); subió de 0/4 en la medición anterior; sin cara ni nombre de persona; molde corriendo también en otras páginas (Aprendo con Dios 15/15 de hoy, Tiny Faith Lessons ≤ 1 d); embudo no verificado.
