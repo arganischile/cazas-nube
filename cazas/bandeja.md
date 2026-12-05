@@ -937,6 +937,23 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Programa para dormir mejor «Commencez à mieux dormir» (¿TCC-I en app o PDF?) — No Insomnia Lab FR · `programme-sommeil-no-insomnia-lab-fr` (nodo nuevo) · 2026-12-05 · sesión FR
+- **Qué es:** programa para el insomnio dirigido al paciente («Commencez à mieux dormir», en inglés «Start Sleeping Better»). Hay indicios de que es TCC-I y de que podría ser app o suscripción con quiz: 26 ads matchean «TCC» y 4 «application». No se sabe el formato ni el precio. Cuenta en USD.
+- **Por qué es ganador:** al menos **25 ads en francés con 7+ días** (41 si se suman los creativos en inglés) de 119 activos en FR, un solo page_id. Es un piso: quedaron 43 ads FR sin ver, más viejos, por el tope de 50. Tiene 8 tandas (10-26 → 12-04); el ad más viejo visto tiene ≈ 40 d y suma ads cada 2-3 días. Página genérica, sin persona.
+- **Qué hacer:** si es APP, pasarlo a PDF o programa de 6 semanas de TCC-I («diario de sueño + restricción + higiene + reestructuración de pensamientos nocturnos») a bajo ticket. Si ya es PDF, modelarlo tal cual. Ojo: no hay hueco de idioma, porque el operador ya corre en IT (134 est.) y en BR/PT/RO (86 est., «Comece a dormir melhor»). Se compite por ángulo (sin app, de una vez, sin suscripción). Destino sugerido: IT o PT.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=227982697069034&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL): verificar en la PC si es app o PDF, el precio, si es suscripción y si aparece una cara. Snapshots: https://www.facebook.com/ads/library/?id=2196754434213075 · https://www.facebook.com/ads/library/?id=1785491629408199 · https://www.facebook.com/ads/library/?id=2096811641039207
+- Score 1/4 provisorio (duplicación ×93 y escalonamiento ✓; formato, precio y embudo sin ver; sin hueco de destino) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-05-fr-B-fiches-tcc-neurokit-clinico-fr.md`
+
+**Señales del día FR (2026-12-05, mañana, B fiches-tcc-neurokit-clinico-fr):**
+- NeuroKit Clínico (883009701566343) FR 29/45 (ya con tarjeta del 11-25): SKU nuevo «72 fiches pour la conduite de la cure» (psicoanálisis) 11/11 del 11-26, más tandas de hoy (deuil ×10, «quelle technique utiliser ?» ×6). En IT/PT/RO/BR corre solo creativos en francés: el hueco nativo sigue abierto.
+- Therapy Toolkit (102506312071455) 50/50 piso (86 est.; FR + IT + EN), ya con tarjeta del 11-25: sigue fuerte.
+- Sector Digital (1122535934265327) 13/25, pero la cohorte es de creativos en inglés (Perinatal/Addiction Psychology Kit). Los 6 en francés son del 12-02 al 12-05; re-medir ~12-10.
+- ACT Fiches (1373564459182929) 3/3 «120 exercices d'ACT prêts à conduire» (tanda única 11-26): lanzamiento; re-medir ~12-10.
+- Clones de NeuroKit apagados: Digital Home («90 fiches de travail TCC», 0 activos) y Cahiers Premium (0 activos).
+- ProfessionalHub 0 en cohorte de 110 vistos (284 est.; sophrologie 84 séances, catálogo «Clés en Main») y Boîte du Thérapeute 0/50 piso (108 est.): volumen sin cohorte; re-medir ~12-09.
+
 FR 2026-12-04 (tarde): nada que pase la vara; se barrió fiches anatomie musculation, programme fessiers femme, anatomie yoga, exercices pilates PDF, programme prise de masse, programme musculation maison, programme calisthénie, mobilité exercices guide (+ 7 más y cruces IT/BR/RO).
 
 **Señales del día FR (2026-12-04, tarde, B fiches-anatomie-musculation-fr):**
