@@ -525,6 +525,15 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-05 (tarde, B catechismo-kit-emilia-zabala-it): nada que pase la vara; se barrió catechismo schede, attività cattoliche bambini, prima comunione pdf, Bibbia bambini schede, catechesi bambini, 73 libri della Bibbia, preghiere bambini libro, lectio divina + FR/PT/BR/RO + 2 conteos por page_id.
+
+**Señales del día IT (tarde, 2026-12-05, catechismo)**
+- Emilia Zabala (p. 825650823960909): 0 ACTIVE (apagó todo el kit de catequesis; ALL ≈ 60); ya tuvo tarjeta del 11-23.
+- Semillasdefe.es (p. 1285080051363499) + Elena Martin (p. 1442943268906596), «I 73 libri della Bibbia, spiegati uno per uno»: ≥ 12 ads c/u, todos ≤ 1,5 d (tanda 12-04); re-medir ~12-12.
+- Germoglio di Fede (p. 1259544280565738, «Se sei cattolico, leggi qui», BRL): ≥ 30 ads de 12-01 (≈ 3,9 d), cruzan 7 d ~12-08; oferta n/i; re-medir ~12-09.
+- La mia Domenica con Gesù (p. 1495680543609075): 6 ads ≤ 1,9 d; La Messa Spiegata «Corso di Liturgia da 9,90 €» 3 ads ≤ 1,5 d.
+- Granello di Senape: 0 ACTIVE. FR: solo Alice Martin (1 ad «101 cartes visuelles pour comprendre la Messe»); RO 0; PT/BR poblado (Turminha Católica, Santinhoz).
+
 ### 🎯 «Leggere la musica al volo» (método de lectura musical, «Otto note o un accordo?») — Mabel Dunstan IT · `lettura-musicale-mabel-dunstan-it` · 2026-12-05 · sesión IT
 - **Qué es:** método/guía de lectura musical a primera vista para quien toca de oído (títulos: «Otto note o un accordo?», «Leggere al volo non è un dono», «Il metodo per chi già suona»). Formato (PDF/curso) y precio no verificados.
 - **Por qué es ganador:** cohorte 20/48 con 7+ d (48 = total, no piso; un solo page_id 1503501132839005) · 6+ fechas de creación (11-23 → 12-04), tandas de 10 ads cada pocos días, operador vivo · un solo eje sostenido en 48 ads · hoy 12-05 abrió PT/FR/BR con los mismos títulos traducidos (10 ads ≤ 1 d).
