@@ -427,3 +427,4 @@
 ## [2026-12-05] caza-auto | IT B catechismo-kit-emilia-zabala-it (tarde) → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | FR B suivi-budget-sheets-focusdaily-fr (tarde) → 0 candidatos a bandeja
 ## [2026-12-05] caza-auto | RO B plantillas-profesori-gata-de-predat-ro (tarde) → 0 candidatos a bandeja
+## [2026-12-05] caza-auto | MX B material-docentes-planeaciones-mx (tarde) → 2 candidatos a bandeja

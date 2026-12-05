@@ -1800,6 +1800,29 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Planeaciones/material de Tecnología de secundaria — EduMática MX · `material-docentes-planeaciones-mx` · 2026-12-05 · sesión MX (tarde)
+- **Qué es:** material docente digital por trimestre para talleres de Tecnología de 1.º de secundaria (SEP): «Tu 2.º trimestre de Contabilidad/Alimentos/Confección/Circuitos 1°, listo», «Adiós al dictado», «Diciembre sin planear» (MXN); formato (planeación/cuaderno PDF) y precio no visibles por API.
+- **Por qué es ganador:** ≥ 24 / ≥ 55 con 7+ d en MX (piso; con la palabra «planeación», est. total 260 ads; un solo page_id; ≥ 10 fechas de creación 11-20→12-04; más viejo ~15,5 d; ad nuevo de hoy); sin cara en el nombre de página; molde multi-taller con el mismo mensaje; embudo no verificado.
+- **Qué hacer:** modelar «planeaciones listas por trimestre/materia, para no dictar ni planear» · destino sugerido: Brasil (plano de aula pronto; mercado poblado: Resumos Pedagógicos, Kieduca, Ensina Educação), IT/FR/PT/RO sin ofertas equivalentes en la búsqueda nativa de hoy (0) · ángulo: «tu trimestre listo, sin planear los domingos»; ojo con el anclaje SEP (currículo local, habría que re-adaptar).
+- **Ads Library (MX):** [EduMática](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1241197575751571)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC producto, formato y precio.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-05-mx-B-material-docentes-planeaciones-mx-tarde.md`.
+
+### 🎯 Packs imprimibles por materia (secundaria y prepa) — Taller CreActivo MX · `material-docentes-planeaciones-mx` · 2026-12-05 · sesión MX (tarde)
+- **Qué es:** packs/«libros» listos para imprimir por materia (Matemáticas de 1.º a 6.º «en un libro», Sociales, Cívica y Ética, Biología/Física/Química «en un pack», Lectura crítica con solucionario, «Todas tus materias en un solo pack»); USD en el ad; formato y precio no visibles por API.
+- **Por qué es ganador:** 11 / 22 con 7+ d en MX (total exacto; un solo page_id; 12 fechas de creación; más viejo ~18 d; ad creado hace 3,9 d); sin cara de persona; SKU por materia con ads propios.
+- **Qué hacer:** modelar tal cual (packs PDF por materia, «todo en uno» como anchor) · destino sugerido: Brasil / Portugal (material escolar imprimível por disciplina) o Italia; medir con nativas antes de elegir · ángulo: «toda la materia en un solo libro, lista para imprimir».
+- **Ads Library (MX):** [Taller CreActivo](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1337871332749565)
+- **Landing:** no verificada (la API no trae URL); verificar en la PC si es PDF a precio bajo o suscripción.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API. Informe: `RAW/cazas-auto/2026-12-05-mx-B-material-docentes-planeaciones-mx-tarde.md`.
+
+**Señales del día MX 2026-12-05 (tarde)**
+- El Rincon de las Maestras (1343745918829381): 2/19 con 7+ d; ≥ 17 ads de ≤ 3,3 d (USD, «OBTENLO AHORA» + WhatsApp); re-medir ~12-10.
+- Material Educativo/Planeaciones y Recursos (101959879477543): 3/7 (planeaciones 2026-2027 «entrega inmediata», MXN); < vara. SuperEdu cayó a 1 ad (antes 19/27).
+- BR: Resumos Pedagógicos (R$ 17,00) 18 ads ≥ 7 d en `plano de aula…` (ya conocido en BR); IT/FR/PT = 0 en nativas.
+
 ### 🎯 Presupuestos y catálogos de obra en Excel — Buscador de Arquitectura (arq.com.mx) MX · `presupuesto-obra-plantillas-excel-mx` · 2026-12-05 · sesión MX
 - **Qué es:** plantillas/catálogos digitales para constructores y arquitectos: «Presupuesto Residencial Automatizado» (cotizar casa completa en horas), «Catálogo de Mano de Obra Albañilería 2027 · −70 %», precios por estado «desde $199» (MXN) y un «Curso de Precios Unitarios»; formato y precio final no visibles por API.
 - **Por qué es ganador:** 50/50 con 7+ d en MX (piso, est. 115 ads; un solo page_id); ≥ 8 fechas de creación 07-31→11-28 (ads de julio todavía activos); ads nuevos hace 7,7 d; nombre de marca/sitio, sin cara de persona; mismo molde corriendo en vecinos (Contratista en Números ≤ 4,5 d, Cuenta Cuadra, Precio Justo PRO).
