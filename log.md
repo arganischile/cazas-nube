@@ -442,3 +442,5 @@
 ## [2026-12-06] caza-auto | RO lint de la cola (domingo) → 0 candidatos a bandeja
 
 ## [2026-12-06] caza-auto | MX lint de la cola (domingo) → 0 candidatos a bandeja
+
+## [2026-12-06] caza-auto | CO lint de la cola (domingo) → 0 candidatos a bandeja
