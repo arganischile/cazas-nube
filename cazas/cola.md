@@ -509,6 +509,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | BR (tarde) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; repetido, sin nodos BR > 30 d (el más viejo 11-17, 19 d) ni 🟡 vencidos; ver informe de la mañana | sin cambios; próxima: lun A huella BR |
 | 2026-12-06 | EU (tarde) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; repetido, sin nodos EU > 30 d (el más viejo 11-23) ni 🟡 vencidos; Skillsheet Books ~12-07/08 y Fenix Library ~12-08 cruzan 7 d | sin cambios; próxima: lun A huella (Skillsheet y Fenix primero) |
 | 2026-12-06 | CO (mañana) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; ningún nodo CO > 30 d (el más viejo 11-16, 20 d); sin 🟡 vencidos; re-mediciones cumplidas: Ebooks Planet (~12-05) y productos-digitales-alumnos-inscritos-co (~12-06), para lun C; esta semana vencen Recursos Digitales 12-07, 2 Detectives/Mateo Rivas 12-08/09, resto ~12-10 | sin cambios |
 | 2026-12-06 | MX (mañana) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; 21 nodos MX, ninguno sin tocar > 30 d (el más viejo mapas-enfermeria-mx, 11-19, 17 d); sin 🟡 vencidos; re-mediciones MX con fecha cumplida: ninguna; próximas: Tus Clases Online 12-08, Pixelpack/Mundo Digital/PlantillasPremium/Mapaclpladder 12-10, 300 Mapas/Planner Hoy Solo 3/Axo y Yo/Mente Académica/Psicologia & Recursos 12-11 | sin cambios; próxima: lun B perforar MX |
