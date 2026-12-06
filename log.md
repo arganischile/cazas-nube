@@ -432,3 +432,5 @@
 ## [2026-12-05] caza-auto | CO B perforar plantillas-excel-finanzas-edwindigital-co (tarde) → 0 candidatos a bandeja
 
 ## [2026-12-06] caza-auto | EU lint de la cola (domingo) → 0 candidatos a bandeja
+
+## [2026-12-06] caza-auto | BR lint de la cola (domingo) → 0 candidatos a bandeja
