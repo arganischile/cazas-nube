@@ -986,6 +986,22 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Les 6 étapes du sommeil serein» (método de sueño del bebé) — Dodo Les Petits · FR · `sommeil-bebe-6-etapes-dodo-les-petits-fr` · 2026-12-07 · sesión FR
+- **Qué es:** un método en 6 pasos para que el bebé y el niño chico duerman («6 étapes vers un sommeil serein»). Un ad dice «Toc toc : regarde ce qu'il y a dedans», que sugiere una guía o mini-curso para mostrar por dentro. Formato y precio no vistos. Cuenta en EUR.
+- **Por qué es ganador:** **12 de 23 ads activos en FR tienen 7+ días**, todos de un solo page_id y del mismo SKU. Hay 8 fechas (10-07 → 12-04); el ad más viejo lleva ≈ 61 d. El 12-03/04 sumó una tanda de 11 ads, que cruza los 7 d ~12-10/11. Página genérica, sin nombre de persona.
+- **Qué hacer:** si en la PC se confirma que es PDF o mini-curso grabado, modelarlo como «método en 6 pasos» nativo, con plan día por día y planillas de seguimiento imprimibles. Destino: IT, donde solo hay consultoras con cara y Genitore Informato «Sonno Felice a €39» con 2 ads; después BR/PT, sin medir. Ángulo: «sin dejarlo llorar solo», que también usa nuitsdouces_ (Plan 14 Nuits 19 €, lanzado hoy).
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=101484365913666&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL y `dodolespetits.fr` no es accesible desde la sesión). Verificar en la PC si es PDF/curso o consultoría, el precio y si hay una cara. Snapshots: https://www.facebook.com/ads/library/?id=1322932566461335 · https://www.facebook.com/ads/library/?id=966645945965147 · https://www.facebook.com/ads/library/?id=2369788397748115
+- Score 2/4 provisorio (duplicación ×23 y escalonamiento ✓; precio y embudo sin ver) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-07-fr-B-routines-autonomie-enfant-mission-parent-fr-tarde.md`
+
+**Señales del día FR (2026-12-07, tarde, B routines-autonomie-enfant-mission-parent-fr):**
+- Mission parent (994644443736564) **8/18** en FR (antes 20/28): apagó la tanda vieja y relanzó 10 ads el 12-04, que cruzan 7 d ~12-11. Re-medir ese día.
+- Sofía Ramírez (221534091045377) 0/50 piso (57 est.), USD: «Enseigner aux enfants des compétences utiles pour la vraie vie». ~34 ads del 12-01 cruzan 7 d el 12-08. El nombre es de persona: juzgar marca personal en la PC. Re-medir 12-08.
+- Amayette (675269495664667) 6/6, «programme émotions» 3-8 ans; Belle Plume (1521932121003975) 6/6, secuencias de imágenes CP-CM2. Ninguna llega a 10.
+- Lanzamientos sin cohorte: Météo du Cœur 0/6 (pack 124 p. 39 €), nuitsdouces_ 0/4 (Plan 14 Nuits 19 €), Routine Enchantée 0/4, Estante dos Pequenos 0/3 (BRL, kit de routines à imprimer).
+- `routines imprimables enfants` y `planning familial imprimable` dan 0. En «tableau de routines» solo hay apps (Elyvel) y productos físicos.
+
 ### 🎯 «300 cartes de japonais N5→N2 + 5 bonus» (classeur PDF) — Japanese No Detours · operador FR · 2026-12-07 · sesión FR
 - **Qué es:** un classeur en PDF para imprimir con 300 fichas de japonés ordenadas por nivel JLPT (N5 → N2), un tema por página: は/が, forma en て, condicionales たら/ば/と/なら, katakana que parecen franceses y no lo son (faux amis), japonés para el viaje. Está escrito para francófonos («une erreur de francophone sur chaque carte») y trae 5 bonus. Precio no visto. Cuenta en USD.
 - **Por qué es ganador:** **28 de 48 ads activos en FR tienen 7+ días**, todos de un solo page_id y del mismo SKU. Hay 4 tandas (11-30, 12-01, 12-03 y hoy) y suma ads nuevos cada 2-3 días. Antes había corrido una tanda del 11-18 (18/18) que apagó y relanzó. Borde: la tanda que hace la cohorte tiene recién 7,4 d. Página genérica, sin cara.
