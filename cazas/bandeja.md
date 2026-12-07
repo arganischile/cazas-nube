@@ -26,6 +26,17 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Cartilhas visuais de saúde (XABCDE do Trauma · Espirometria +40 mapas) — Cartilhas visuais (p. 1139907819209061) BR · `planilhas-fisioterapia-mapas-visuais-br` · 2026-12-07 · sesión BR
+- **Qué es:** cartillas/mapas visuales en PDF para profesionales y estudiantes de salud («Cartilha visual do XABCDE DO TRAUMA», «Espirometria em +40 Mapas Visuais»); precio no verificado (hermano Mapas Visuais & ilustrados vende en ~R$ 10-20).
+- **Por qué es ganador:** cohorte 10/17 con 7+ d (ads desde ≈ 2026-10-29, 8 fechas de creación distintas, el último creado el 12-05; ≈ 38 d de longevidad); SKU nuevo (Espirometria) lanzado esta semana = operador vivo; PT ALL = 0.
+- **Qué hacer:** modelar tal cual en cartillas visuales por tema clínico (urgencias, respiratoria, etc.); destino BR; medir el hueco en PT/IT/FR/RO antes.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1139907819209061
+- **Landing:** no disponible en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API). Hermana del molde «Mapas Visuais» (ya con tarjeta, otra página).
+
+- Señales del día BR (tarde): Luciana Silva (590657560805710) 14/48 (kits infantiles multi-SKU: Fonoaudiologia Infantil, Leitura/Escrita, Matemática; ya señal previa, ¿marca personal?; ningún SKU solo llega a 10) · Bruna Barbosa (106310341910895) 14/14 «Kit Comunicação Pós-AVC» pero solo 2 fechas de creación (11-12 y 11-17): no pasa filtro de zombis, re-medir ~12-10 · Camila Rodrigues (1396249730236446) 8/8 y Priscila Andrade (1398857039977727) 0/6 (≤ 5 d), clones de «+100 Planilhas de Fisioterapia Neurológica» · Juliana Mendes (861783367007527) 0/1 neuropediátrica (≤ 1 d) · Mapas Visuais & ilustrados sigue ≥50 piso/158 (ya con tarjeta).
+
 BR 2026-12-07 (mañana, A huella): nada que pase la vara; se barrió `caderno de exercícios pdf`, `atividades pdf imprimir`, `pack de moldes pdf`, `mapas mentais`, `planilha pronta`, `material digital` + 15 conteos por page_id.
 - Señales del día BR: Caligrafia Produtiva (1250843671441309) 30/30 «Por Apenas R$17,00» pero una sola tanda del 11-28 (1 fecha, no pasa el filtro de zombis), oferta n/i, re-medir ~12-10 · Silvane Prof (1005303809337904) 16/46, 15 fechas, hasta 27 d, título único «⭐ 4,9 avaliações», oferta n/i y nombre de persona: verificar en la PC · Lucimara Almeida 0/19 («coleção inteira R$ 10», moldes; cruzan 7 d ~12-08), re-medir ~12-09 · Educação Física além da bola 0/15 (≤ 1,3 d) · Mundo Do Saber Kids 0/16, Mylena Nogueira Benitez 1/39, Mariana Ferreira 0/35 (USD), Mentes Estratégicas 0/22: tandas de ≤ 6 d.
 
