@@ -509,6 +509,7 @@ la completa al terminar.
 
 | Fecha | Sesión | Modo | Nodo | Keywords corridas | Resultado | Nodo queda en |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | EU (mañana) | A huella (lun) | — | en curso | en curso | — |
 | 2026-12-06 | FR (tarde) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; repetido, sin nodos FR > 30 d (el más viejo kit-comptable-cahiers-2027, 11-16, 20 d) ni 🟡 vencidos; re-mediciones FR cumplidas sin medir: ninguna (PsiOS medido 12-03, pasa a ~12-07); vencen 12-07: Amélie Boissieu, Hugo Jean, Espagnol Illustré, PsiOS, Esprit Académique, Bibliothèque Créative, Kaito Vale, Lumen Arte, The Pencil Method, Japanese No Detours; agenda hub: Calistenia/Kaito Nakamura FR 12-08 | sin cambios; próxima: lun C operadores FR |
 | 2026-12-06 | BR (tarde) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; repetido, sin nodos BR > 30 d (el más viejo 11-17, 19 d) ni 🟡 vencidos; ver informe de la mañana | sin cambios; próxima: lun A huella BR |
 | 2026-12-06 | EU (tarde) | lint de la cola (domingo) | — | ninguna (sin búsquedas) | 0 tarjetas; repetido, sin nodos EU > 30 d (el más viejo 11-23) ni 🟡 vencidos; Skillsheet Books ~12-07/08 y Fenix Library ~12-08 cruzan 7 d | sin cambios; próxima: lun A huella (Skillsheet y Fenix primero) |
