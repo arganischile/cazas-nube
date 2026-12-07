@@ -1593,6 +1593,19 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Manualul abilităților pierdute · 246 de abilități + 2 cărți cadou» — Michael Thompson RO · `libros-pdf-mintea-edu-digital-ro` (barrido lateral: manuales de abilități/supervivencia) · 2026-12-07 tarde · sesión RO
+- **Qué es:** manual digital de «abilități pierdute» (246 abilități de los abuelos: săpun de casă din cenușă, cuțit ascuțit pe piatră, frigider fără curent, metoda plicurilor…) + 2 libros de regalo; creativo «3 cărți la prețul uneia»; USD. Precio y formato (PDF) no verificados.
+- **Por qué es ganador:** 14/19 ads con 7+ d (≈ 9 d; creados ≈ 11-28; 3 tandas de creación en 29 ALL: ≈ 11-23, 11-28 y 12-01; ad nuevo en últimos 30 d → operador vivo); un solo page_id (1495014633691767); molde multi-operador y multi-mercado: IT Luiggi Totti / Lorenzo Santoro («Il Manuale + 2 regali €18,90», «3 libri al prezzo di 1»), FR Antoine Lefebvre Petit / Fred Digne («200 compétences d'autrefois»), BR Self-Sufficient Handbook y Manual das Habilidades Perdidas (R$), el mismo operador en FR (1 ad).
+- **Qué hacer:** modelar tal cual (manual PDF de habilidades tradicionales + 2 bonus, precio 3 por 1) · destino sugerido: Rumania ya lo corre; llevar a Portugal (BR ya tiene 2 operadores, PT sin medir con «habilidades perdidas») · ángulo «sabiduría de los abuelos» (ligar con el nodo apagon-stiinta-bunicilor-ro).
+- **Ads Library:** [RO · Michael Thompson](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=RO&view_all_page_id=1495014633691767)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (sin URL en la API); nombre de página = persona genérica (¿marca personal o fábrica? verificar).
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (inicio de entrega ≈ 9 d).
+
+Señales del día RO (tarde):
+- Edu Digital (p. 100629922105479): ≥ 45/50 con 7+ d (piso, 57 est.), «Mintea samuraiului» + «Mintea strategului» + «Mintea celor 6 mari genii», sigue vivo; ya con tarjeta del 11-23. El molde «6 cărți în PDF / 6 livres en PDF» corre también en FR (Lucia Galardo «Les 6 livres du stratège» 20+ ads ≤ 4,4 d; L'Esprit Stoïque) y BR (Transformação «6 livros por R$ 19,90»).
+- Jana Nováková 8/8 («6 în 1 · DOAR AZI», tanda 11-28, cruza 7 d hoy), Minti curioase 6/12 («Pachetul 5 în 1 · 99 lei»), Daniel Brooks (volei «6 cărți la 99 lei») 5 ads ≤ 2,6 d: bajo la vara; re-medir ~12-10.
+
 RO 2026-12-07: nada que pase la vara; se barrió acces imediat pdf, ghid pas cu pas, descarcă imediat ghid (13), pagini PDF bonusuri, kit complet lei (ruido físico) + conteos por page_id. Señales: Liveno by Iva Milan ≈25/50 piso con 7+ d (multi-SKU, ya con tarjeta); LumenAkasha 6/10 («2 volume + 5 bonusuri în PDF», ≈10,5 d; re-medir ~12-10: puede llegar a la vara si repone); Robert Barjsk ≥16 ads «Manual de mixaj și mastering PDF + 3 bonusuri» todos ≤ 0,5 d (persona; re-medir ~12-09); Psihologie pe Hărți 2/4; Central de recursos «100 ghiduri asistență socială» 0/5 (≤ 0,3 d).
 
 RO 2026-12-05 (tarde): nada que pase la vara; se barrió planificări profesori, gata de predat, fișe de lucru învățători, logopedie, materiale didactice (0), lecții gata făcute pdf, consiliere (ALL, 0) + cruce IT/FR (0-1). Señales: Edulabs 12/20 (ya con tarjeta); red clon del molde «<tema> gata pregătit · 7 volume + 5 bonusuri» — ProfessionalHub (p. 1326720760533367, ≥53 est., yoga/cercuri/circ, USD, todo < 2 d), Nuvora Edu (p. 1425141400682113, 10+ «Ore de matematică», < 1,5 d), Learnwell Press (p. 1538532502673211, 6 ads de 12-04) → re-medir ~12-10/12-12.
