@@ -1885,6 +1885,20 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Plantillas editables por profesión (psicólogos y otras) — Cer Solutions MX · `kits-psicologos-plantillas-mx` · 2026-12-07 · sesión MX (tarde)
+- **Qué es:** packs de «plantillas editables para <profesión>» (psicólogos, farmacias, ferreterías «+250 plantillas 50 % OFF», agentes de seguros), USD; precio y formato exacto no verificados (¿posts de redes en Canva o formatos de consultorio?).
+- **Por qué es ganador:** 21 / 21 con 7+ d en MX (un solo page_id, 12 fechas de creación 09-02 → 11-25, operador vivo: tanda de farmacias del 11-25); los 9 ads de psicólogos corren desde 10-06 (~62 d) y siguen activos; nombre de empresa, sin cara; 0 en BR/PT/IT/FR/RO.
+- **Qué hacer:** modelar el molde «plantillas editables por profesión» (una oferta por oficio) · destino sugerido: Brasil o Italia (sin ofertas equivalentes de esta página) · ángulo: «tu consultorio/farmacia/ferretería, listo en redes» + descuento tachado.
+- **Ads Library (MX):** [Cer Solutions](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=106139672439939)
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir (la API no trae URL ni copy).
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 · Decisión: —
+
+**Señales del día MX 2026-12-07 (tarde)**
+- Sector Digital (1122535934265327): kits psicología perinatal/adicciones (USD, ES+EN), est. 101, 0/50 piso con 7+ d (tandas 12-05→12-07); re-medir ~12-11.
+- Consulta Clara (1480969478433137): «Kit TCC Listo para la Sesión» (BRL), est. 126, 0/50 piso, el más viejo 5,4 d; cruza 7 d ~12-09, re-medir ~12-10.
+- Red Sesión Lista / Mente Digital Academy / Educa Mentes (WhatsApp, USD): 0 con 7+ d (≤ 5,1 d); María García «TCC ilustrado» 6-7 ads de ~10 d.
+- Media Center México (102603028861491): ≥ 30/50 con 7+ d pero megapack $99 multi-SKU con cursos/programas/libros de terceros (ningún SKU ≥ 10); no se trae.
+
 MX 2026-12-07 (mañana): nada que pase la vara; se barrió plan de cuidados/NANDA, signos vitales, pediátrica, urgencias, laboratorio clínico, dosis, apuntes, primeros auxilios, nutrición clínica (+ `enfermería PDF` ALL y 12 conteos por page_id). Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 **Señales del día MX 2026-12-07**

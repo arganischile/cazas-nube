@@ -476,3 +476,5 @@
 ## [2026-12-07] caza-auto | FR B routines-autonomie-enfant-mission-parent-fr (tarde) → 1 candidatos a bandeja
 
 ## [2026-12-07] caza-auto | RO B libros-pdf-mintea-edu-digital-ro (tarde) → 1 candidato a bandeja
+
+## [2026-12-07] caza-auto | MX B kits-psicologos-plantillas-mx (tarde) → 1 candidato a bandeja
