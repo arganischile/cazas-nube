@@ -961,6 +961,23 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «300 cartes de japonais N5→N2 + 5 bonus» (classeur PDF) — Japanese No Detours · operador FR · 2026-12-07 · sesión FR
+- **Qué es:** un classeur en PDF para imprimir con 300 fichas de japonés ordenadas por nivel JLPT (N5 → N2), un tema por página: は/が, forma en て, condicionales たら/ば/と/なら, katakana que parecen franceses y no lo son (faux amis), japonés para el viaje. Está escrito para francófonos («une erreur de francophone sur chaque carte») y trae 5 bonus. Precio no visto. Cuenta en USD.
+- **Por qué es ganador:** **28 de 48 ads activos en FR tienen 7+ días**, todos de un solo page_id y del mismo SKU. Hay 4 tandas (11-30, 12-01, 12-03 y hoy) y suma ads nuevos cada 2-3 días. Antes había corrido una tanda del 11-18 (18/18) que apagó y relanzó. Borde: la tanda que hace la cohorte tiene recién 7,4 d. Página genérica, sin cara.
+- **Qué hacer:** hacer el mismo classeur nativo para italófonos o lusófonos, con «el error típico del italiano/brasileño» en cada ficha, niveles JLPT, faux amis en katakana y un módulo de viaje. En IT, BR, PT y RO no tiene ads (0 activos). Con `giapponese PDF` y `japonês PDF` no apareció ningún classeur por nivel, solo libros de cultura japonesa y cursos con persona. Destino: IT, luego BR/PT.
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1467884609739233&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Verificar en la PC el precio, el checkout y si es solo PDF. Snapshots: https://www.facebook.com/ads/library/?id=1665254982015567 · https://www.facebook.com/ads/library/?id=1690942482431247 · https://www.facebook.com/ads/library/?id=1659707405642016
+- Score 2/4 provisorio (duplicación ×48 y escalonamiento ✓; precio y embudo sin ver) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-07-fr-C-operadores.md`
+
+**Señales del día FR (2026-12-07, mañana, C operadores):**
+- Lumen Arte (1070053346183652) **32/32** en FR (antes 12/37). La tanda de 24 hooks del 11-27 ya cruzó los 7 d. Ya tiene tarjeta del 11-24 y sigue fuerte.
+- Esprit Académique (1229441186928180) 50/50 piso (136 est.). Espagnol «+300 Cartes Mentales» 36/36 y troubles mentaux 14/14. Ya con tarjetas; sigue fuerte.
+- PsiOS (111707335304926) 13/21. El SKU francés «Séminaires de Lacan en 85 cartes» va 6/8 y ahora también está en español (0/4, 12-01).
+- The Pencil Method (1176022415596444) 0/50 piso (246 est.): rotó todo entre el 12-05 y el 12-07 (lead magnet «La Cerise qui brille» + regalo de Navidad). Re-medir ~12-12.
+- Kaito Vale (1141489242390653) 32/32, oferta todavía no identificada. Último ad del 11-13 (24 d): si no publica nada antes del ~12-13, queda como zombi.
+- Siguen apagados: Amélie Boissieu (0), Hugo Jean (0) y Coach Kaito Nakamura FR (agenda de Calistenia, 0). Bibliothèque Créative tiene 1 ad.
+
 FR 2026-12-05 (tarde): nada que pase la vara; se barrió tableau Excel budget, fichier Excel dépenses, budget étudiant, suivi épargne tableur, budget mariage Excel, modèle Google Sheets, planner budget imprimable, trésorerie/planning/facturation Excel (+ 10 más y cruces IT/PT/BR/RO).
 
 **Señales del día FR (2026-12-05, tarde, B suivi-budget-sheets-focusdaily-fr):**
