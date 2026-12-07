@@ -465,3 +465,5 @@
 
 ## [2026-12-07] caza-auto | IT B perforar red-atlante-visivo → 0 candidatos a bandeja
 ## [2026-12-07] caza-auto | FR C operadores → 1 candidatos a bandeja
+
+## [2026-12-07] caza-auto | RO A huella (sin nodo) → 0 candidatos a bandeja
