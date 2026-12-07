@@ -1831,6 +1831,14 @@ RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
 
+MX 2026-12-07 (mañana): nada que pase la vara; se barrió plan de cuidados/NANDA, signos vitales, pediátrica, urgencias, laboratorio clínico, dosis, apuntes, primeros auxilios, nutrición clínica (+ `enfermería PDF` ALL y 12 conteos por page_id). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día MX 2026-12-07**
+- Aprendia: Guías Oficiales (1453826204471738): 30/30 con 7+ d, multi-tema «54 fichas para X»; ya tiene tarjeta (red Aprendia).
+- Estude.Fy (1070329379507129): 8/17 con 7+ d (BRL, «60 Mapas Mentales NOM-STPS» / Excel y Power BI); a 2 de la vara, re-medir ~12-11.
+- MundoDigi (1209505222250449): fábrica clínica nueva 0/50 piso (USD, «8 módulos» oncología/renal/gasometría/endodoncia/ecografía), tandas 12-04 y 12-06; re-medir ~12-11.
+- Doctor PDF (114914206902993): 1/9, tanda nueva 12-07 «Manual de Bolsillo de Enfermería»; Laura Rivera (1071680269370029) 0/15 y Digital Future (1089099027623219) 0/6, todo ≤ 2,5 d.
+
 ### 🎯 Planeaciones/material de Tecnología de secundaria — EduMática MX · `material-docentes-planeaciones-mx` · 2026-12-05 · sesión MX (tarde)
 - **Qué es:** material docente digital por trimestre para talleres de Tecnología de 1.º de secundaria (SEP): «Tu 2.º trimestre de Contabilidad/Alimentos/Confección/Circuitos 1°, listo», «Adiós al dictado», «Diciembre sin planear» (MXN); formato (planeación/cuaderno PDF) y precio no visibles por API.
 - **Por qué es ganador:** ≥ 24 / ≥ 55 con 7+ d en MX (piso; con la palabra «planeación», est. total 260 ads; un solo page_id; ≥ 10 fechas de creación 11-20→12-04; más viejo ~15,5 d; ad nuevo de hoy); sin cara en el nombre de página; molde multi-taller con el mismo mensaje; embudo no verificado.
