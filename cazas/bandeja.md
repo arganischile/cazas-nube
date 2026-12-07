@@ -26,6 +26,9 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-07 (mañana, A huella): nada que pase la vara; se barrió `caderno de exercícios pdf`, `atividades pdf imprimir`, `pack de moldes pdf`, `mapas mentais`, `planilha pronta`, `material digital` + 15 conteos por page_id.
+- Señales del día BR: Caligrafia Produtiva (1250843671441309) 30/30 «Por Apenas R$17,00» pero una sola tanda del 11-28 (1 fecha, no pasa el filtro de zombis), oferta n/i, re-medir ~12-10 · Silvane Prof (1005303809337904) 16/46, 15 fechas, hasta 27 d, título único «⭐ 4,9 avaliações», oferta n/i y nombre de persona: verificar en la PC · Lucimara Almeida 0/19 («coleção inteira R$ 10», moldes; cruzan 7 d ~12-08), re-medir ~12-09 · Educação Física além da bola 0/15 (≤ 1,3 d) · Mundo Do Saber Kids 0/16, Mylena Nogueira Benitez 1/39, Mariana Ferreira 0/35 (USD), Mentes Estratégicas 0/22: tandas de ≤ 6 d.
+
 BR 2026-12-05 (tarde): nada que pase la vara; se barrió mapas mentais legislação/pedagogia/guarda municipal/LDB-ECA (123Concursado 6/19, Mapas Mentais Hub 0/12, Seu Polícia 0/12, Mapeia Estudos 1/10; ola GCM 2027 toda < 5 d).
 - Señales del día BR: Mapeia Estudos (p. 1438804845971404) 1/10, varios ads cruzan 7 d ~12-06/07 · «mapas mentais» GCM 2027 (Mapas da Guarda, Seu Polícia, Mapas Mentais Hub) = ola nueva, re-medir ~12-10.
 

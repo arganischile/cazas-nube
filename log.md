@@ -460,3 +460,5 @@
 ## [2026-12-06] caza-auto | CO lint de la cola (domingo, tarde) → 0 candidatos a bandeja
 
 ## [2026-12-07] caza-auto | EU A huella → 0 candidatos a bandeja
+
+## [2026-12-07] caza-auto | BR A huella → 0 candidatos a bandeja
