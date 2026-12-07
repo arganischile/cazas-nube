@@ -528,6 +528,15 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-07 (mañana, B red-atlante-visivo): nada que pase la vara; se barrió atlante illustrato pdf, atlante visivo, tavole illustrate scarica, enciclopedia visiva, schemi visivi spiegati, guide visive, volumi visivi + 9 conteos por page_id.
+
+**Señales del día IT (mañana, 2026-12-07, red-atlante-visivo)**
+- Master Vault (p. 1374129882460552): 9/16 con 7+ d («6 volumi visivi», multi-tema técnico: sottostazioni, DMX, formaggi; USD; tandas 11-27 y 12-06); a un ad de la vara; re-medir ~12-13.
+- Leonard Briarstone (p. 1370129506193216): 0/19 (8 ads de 6,5 d cruzan 7 d ~12-08; «strade/cantiere disegnati»); re-medir ~12-09.
+- Inkora Digital (p. 1342967245572080): 0/32 (tandas 12-04…12-07, «spiegato con le immagini», multi-tema); re-medir ~12-11.
+- Luca Ferrari (p. 1275716428958044): ≥50/≥50 piso (173 est.), «A SOLI €9,99», BRL; oferta n/i y nombre de persona, sigue sin pasar el gate; verificar en la PC.
+- Elettro Tech Pro (p. 1390963007436013) 0/27 (tanda 12-06, CTA «Commenta QUADRO»); Skillora Digital 0/4; Lorenzo Martin 0/4; Creative Factory 3/6 («130 guide visive Cricut»).
+
 IT 2026-12-05 (tarde, B catechismo-kit-emilia-zabala-it): nada que pase la vara; se barrió catechismo schede, attività cattoliche bambini, prima comunione pdf, Bibbia bambini schede, catechesi bambini, 73 libri della Bibbia, preghiere bambini libro, lectio divina + FR/PT/BR/RO + 2 conteos por page_id.
 
 **Señales del día IT (tarde, 2026-12-05, catechismo)**
