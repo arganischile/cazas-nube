@@ -2628,6 +2628,14 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-07: nada que pase la vara; se barrió `ebook completo`, `instant download pdf bundle`, `lifetime access digital guide`, `cheat sheet pdf illustrated pages`, `mind maps pdf bundle`, `workbook pdf download 2027 planner`, `study guide exam prep pdf pages drawn` + 9 conteos por page_id.
+
+**Señales del día EU (mañana, 2026-12-07)**
+- Skillsheet Books (p. 1547865888403227): 0/50 con 7+ d (65 est., el más viejo ≈ 5,5 d); cruza 7 d ~12-08/09; re-medir 12-09.
+- Fenix Library (p. 1455853117614278): 0/50 piso por page_id (634 est.); con `search_terms` salen 8 ads con 7+ d (9-14 d) de 15 activos, sin llegar a 10 verificado; re-medir con otras frases ~12-09.
+- Italian Made Visual (p. 1345879781951055): 6/9 con 7+ d (kit italiano «A1 to C2», ≈ 13,5 d); piso insuficiente, re-medir ~12-12.
+- Plainsketch (p. 1484400344757373): 0/50 piso (60 est., ≤ 4 d); mismo molde «Illustrated + 2 bonus books» de perros de caza/agility/WFR; re-medir ~12-10.
+
 ### 🎯 Bundles esotéricos imprimibles «90% OFF» (tarot + witchy + planner 2027) — Soul Made Press US · `tarot-metodo-mapa-art-of-tarot-us` · 2026-12-05 · sesión EU
 - **Qué es:** packs digitales esotéricos con descuento «90% OFF»: «Ultimate Tarot Bundle», «30+ Witchy Resources», «Witchy Planner 2027» (printable spiritual planner) y gancho «Stop Googling Tarot Meanings»; precio no visible (USD).
 - **Por qué es ganador:** cohorte 28/40 activos con 7+ d (conteo exacto, < 50) · ad más viejo ≈ 59,7 d, 18 con 14+ d · 12 fechas de creación y ads de hace ≈ 2,5 d (operador vivo) · página de marca sin persona · 4 creativos/ofertas rotando · también corre en BR (9 activos) e IT (5) con los mismos creativos en inglés.
