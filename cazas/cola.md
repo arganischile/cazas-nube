@@ -484,6 +484,7 @@ enumeran con `page_ids` + `countries`, siempre con el país. Cadencia: quincenal
 
 | Día | BR | IT | FR | RO | MX | CO |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | RO (tarde) | B perforar (lun tarde; virgen RO más viejo sin toque RO desde 11-23) | libros-pdf-mintea-edu-digital-ro | en curso | en curso | en curso |
 | Lun | A huella | B perforar | C operadores | A huella | B perforar | C operadores |
 | Mar | B perforar | C operadores | A huella | B perforar | C operadores | A huella |
 | Mié | C operadores | A huella | B perforar | C operadores | A huella | B perforar |
