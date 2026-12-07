@@ -2369,6 +2369,8 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+CO 2026-12-07 (tarde): nada que pase la vara; se barrió guitarra clásica, saxofón, trompeta, teoría musical, acordeón, armónica, violonchelo (Tus Clases De Guitarra 14/26 es membresía ya descartada; Acordes en Claro ≥50 piso pero 0 con 7+ d).
+
 
 CO 2026-12-07 (mañana, C operadores): nada que pase la vara; se midieron 13 operadores CO por page_id (Recursos Digitales, 2 Detectives, Rafael Piano Fácil, Acordes en Claro, ProCemento, Magia, Con Dios camino, Entre hilos, Novika, Mundo Creativo, ObraClara, Prisma Piano).
 
