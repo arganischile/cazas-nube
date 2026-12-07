@@ -472,3 +472,4 @@
 ## [2026-12-07] caza-auto | CO C operadores → 0 candidatos a bandeja
 ## [2026-12-07] caza-auto | EU B fabricas-atlas-visual-labdigital-us (tarde) → 1 candidatos a bandeja
 ## [2026-12-07] caza-auto | BR B planilhas-fisioterapia (tarde) → 1 candidatos a bandeja
+## [2026-12-07] caza-auto | IT B red-la-mappa-concorsi-it (tarde) → 1 candidatos a bandeja

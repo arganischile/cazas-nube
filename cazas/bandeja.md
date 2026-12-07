@@ -539,6 +539,20 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «La Mappa del Magistrato Tributario 2027» (mapas de repaso para concursos públicos, por concurso) — Mappe per Concorsi IT · `red-la-mappa-concorsi-it` · 2026-12-07 (tarde) · sesión IT
+- **Qué es:** mapas visuales de repaso por concurso («La Mappa del Magistrato Tributario 2027», «Agente Immobiliare 2027»; hermanas: ASL, SNA, OCF, «il programma in 142 mappe»). Formato (PDF/ebook) y precio no verificados.
+- **Por qué es ganador:** cohorte 11/25 con 7+ d (25 = total; un solo page_id 1305895875950801) · tanda 11-11 de 10 ads sigue viva a ≈ 26 d (hace 12 d estaba 0/50 con todo ≤ 3,4 d) · 4 fechas de creación (11-11, 11-29, 12-02, 12-06), operador vivo · red clon que escala: página hermana con 35 ads de hoy.
+- **Qué hacer:** verificar en la PC qué vende, formato y precio; si es PDF de mapas, modelar por concurso · destino IT (ya corre), BR/PT 0 ads de esta página (molde BR de mapas), FR/RO sin medir · ángulo: «el programa del concurso en N mapas».
+- **Ads Library:** [IT · Mappe per Concorsi (1305895875950801)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1305895875950801)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC embudo, precio y que no sea un servicio.
+- Score 3/4 (cohorte ✓, un eje ✓, sin marca personal ✓; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día IT (tarde, 2026-12-07, red-la-mappa-concorsi-it)**
+- Mappe per Concorsi hermana (p. 729140170291003): 35 ads, todos ≤ 1,6 d («il programma in 137-150 mappe», BRL); re-medir ~12-09.
+- Concorsi in Mappe (p. 133896043148377): 12 ads de 12-02 cruzan 7 d ~12-09 + 5 nuevos de hoy («200 Mappe di Ripasso di Diritto Amministrativo», BRL); re-medir ~12-10. Homónima p. 1350053468191248: 7 ads ≤ 6 d.
+- Io Passo il Test (20 ads) = workshop Zoom gratis (curso en vivo, excluido); Nicoletta Todesco = marca personal.
+
 IT 2026-12-07 (mañana, B red-atlante-visivo): nada que pase la vara; se barrió atlante illustrato pdf, atlante visivo, tavole illustrate scarica, enciclopedia visiva, schemi visivi spiegati, guide visive, volumi visivi + 9 conteos por page_id.
 
 **Señales del día IT (mañana, 2026-12-07, red-atlante-visivo)**
