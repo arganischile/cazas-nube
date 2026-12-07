@@ -2302,6 +2302,15 @@ MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX venc
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
 
+CO 2026-12-07 (mañana, C operadores): nada que pase la vara; se midieron 13 operadores CO por page_id (Recursos Digitales, 2 Detectives, Rafael Piano Fácil, Acordes en Claro, ProCemento, Magia, Con Dios camino, Entre hilos, Novika, Mundo Creativo, ObraClara, Prisma Piano).
+
+**Señales del día CO (mañana, C operadores):**
+- Recursos Digitales (p. 1233128043210260): ≥22/50 piso con 7+ d (est. 64, USD, «+150/+200 profesionales ya lo usan», 8 fechas de creación, último 12-04); oferta sigue sin identificar (API sin copy ni URL): verificar en la PC; re-medir ~12-14.
+- 2 Detectives (ya con tarjeta): 14/14 con 7+ d, 3 fechas, ad más nuevo 11-28 (sin tanda nueva en 9 d); re-medir ~12-11.
+- Magia Cursos y Plantillas (ya con tarjeta, Canva editable, magiatienda.com/celestial): 14/14, 4 fechas, último ad 11-25; sin tanda en 12 d; re-medir ~12-14.
+- Rafael Piano Fácil: 0 activos (ALL 550): apagó todo; Acordes en Claro: 0/50 piso (102 est., relanzó 12-03, ≤ 4,5 d; cruza 7 d ~12-10); ProCemento: 0/15 (todo del 12-07, mezcla de SKUs: PVC, madera, resina, CODEX DOMUS).
+- Novika 2/11 (guías visuales + saneamiento, 3 fechas), Con Dios camino 5/15 (WA), Mundo Creativo 0/32 (≤ 5 d, «primero recibes luego pagas»): bajo la vara. Entre hilos, ObraClara y Prisma Piano: 0 activos.
+
 CO 2026-12-05 (tarde, B perforar): nada que pase la vara; se barrió Excel de finanzas personales (control de gastos, presupuesto familiar, kit de finanzas, ahorro/deudas) y 4 conteos por page_id.
 
 **Señales del día CO (tarde, B perforar):**

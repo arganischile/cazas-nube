@@ -469,3 +469,4 @@
 ## [2026-12-07] caza-auto | RO A huella (sin nodo) → 0 candidatos a bandeja
 
 ## [2026-12-07] caza-auto | MX B mapas-enfermeria-mx → 0 candidatos a bandeja
+## [2026-12-07] caza-auto | CO C operadores → 0 candidatos a bandeja
