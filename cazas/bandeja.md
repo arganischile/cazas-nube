@@ -2676,6 +2676,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 240 Visual Nursing Study Sheets (fichas visuales de enfermería, PDF) — Digital Box US · `fabricas-atlas-visual-labdigital-us` · 2026-12-07 · sesión EU
+- **Qué es:** pack digital de «240 fichas visuales de enfermería» (una condición por página; sepsis, cetoacidosis, triaje), en inglés, USD; precio no visible en el copy.
+- **Por qué es ganador:** cohorte 13/22 activos con 7+ d (conteo exacto, < 50) de un solo page_id y una sola oferta · ad más viejo ≈ 14,8 d · 4 fechas de creación (11-23, 11-26, 12-04, 12-07) y 3 ads creados hoy (operador vivo) · página de marca sin persona · la misma oferta ya corrió en español («Atlas de Enfermería: 240 fichas visuales»). Pasó de 8/18 (12-01) a 13/22.
+- **Qué hacer:** modelar tal cual (pack de fichas ilustradas de una página por condición, precio bajo) · destino sugerido RO y PT (BR, IT y FR ya tienen operadores del molde: Enfermagem Visual, Conhecimento Simplificado, Giulia Ferri, Crearis Digital, Révisions IFSI) · ángulo «una condición, una página; 240 veces».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=775996882268562>
+- **Landing:** no disponible (sin URL en el copy; embudo no verificado desde la nube: verificar en la PC formato, precio y checkout antes de decidir).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EU (tarde, 2026-12-07)**
+- Kit Online (p. 694829257056991): 13/50 piso con 7+ d, pero repartidos en SKUs sueltos (Statistics Made Visual 5, Watch Repair Visual Atlas 4, Mondes Miniatures 1…); ningún SKU llega a 10; tandas nuevas de hoy (Logistics Engineering, Kit Psychologue du Sport, Saturn Return); re-medir ~12-12.
+- Labdigital (p. 1332998043219880): 0/50 piso (est. 302; todo ≤ 6,1 d; Psychology Mastery Atlas, Anesthesia Study System, Physio Quickmaps, Glamping/Van Blueprint); cruza 7 d ~12-08/09; re-medir 12-09.
+- Hueco/saturación del molde nursing visual: BR Enfermagem Visual, Conhecimento Simplificado (R$ 2,99), Portal Educa Digital, Concursos Ilustrados; IT Giulia Ferri, Fenix Library; FR Crearis Digital, Révisions IFSI; RO solo físico (Dabomed, Pagina de Nursing).
+
 EU 2026-12-07: nada que pase la vara; se barrió `ebook completo`, `instant download pdf bundle`, `lifetime access digital guide`, `cheat sheet pdf illustrated pages`, `mind maps pdf bundle`, `workbook pdf download 2027 planner`, `study guide exam prep pdf pages drawn` + 9 conteos por page_id.
 
 **Señales del día EU (mañana, 2026-12-07)**
