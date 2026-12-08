@@ -541,6 +541,18 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-08 (mañana, C operadores): nada que pase la vara con tarjeta nueva; se midieron 9 operadores IT por page_id (Maestro Kaito, Acordes en Claro, Lingua Chiara, Giulia Ferraresi, Silvia Moretti, Impulso Digital, Metodo Universitario, Studio Quadri, La casa dell'elfo) + agenda Calistenia Asiática → IT.
+
+**Señales del día IT (mañana, 2026-12-08, C operadores)**
+- Maestro Kaito (p. 1323428457528453, calistenia, clon de Ryu Nakamura; agenda 12-08): 44/50 piso con 7+ d (est. 127; tandas de 11-21 a 12-02, ≥ 8 fechas, último ad 12-02 = 6 d), pero títulos solo «⭐ 4,9/5», oferta y embudo no identificables desde la nube y marca personal probable: no pasa el gate; verificar en la PC (landing, precio, si la cara vende) antes de decidir si va como destino IT de Calistenia Asiática.
+- Acordes en Claro (p. 1205940002609789, ya con tarjeta CO 11-16): en IT 26/50 piso con 7+ d (est. 356; tanda «teoria disegnata sul manico del basso» desde 11-28, SKU bajo + «Perché La, Mi e Re stanno insieme»); el operador ya corre en IT con cohorte ≥10, no es hueco de destino; re-medir ~12-12.
+- Giulia Ferraresi (p. 1299765756564104, Kit Contabile Pratico 2027, ya con tarjeta): ≈37/46 con 7+ d (est. 48), tanda nueva de 5 ads el 12-07; sigue viva; re-medir ~12-15.
+- Metodo Universitario (p. 1512954825682163, ya con tarjeta): 17/50 piso con 7+ d (est. 87), tanda grande nueva del 12-06/07 («Metodo OCME», «Guarda il Video Gratis»: VSL/video gratis); re-medir ~12-15.
+- Studio Quadri (p. 721617357705716, ya con tarjeta): 30/50 piso con 7+ d (est. 106); los títulos hablan de quadri elettrici («schema unifilare», «distinta materiali», «domanda per elettricisti»): puede ser software/servicio, no infoproducto; oferta sigue sin identificar.
+- Impulso Digital (p. 1200804286458567, ya con tarjeta): 18/18 con 7+ d (est. 18), 6 ads de casos clínicos nuevos (11-27); estable, sin crecer.
+- Lingua Chiara (p. 1034177656443347, «520 mappe di spagnolo» €12,90): 0/50 piso (est. 420, todo ≤ 4,4 d, tanda 12-08 de 9 ads); cruza 7 d ~12-09/12; re-medir ~12-12.
+- Apagados: Silvia Moretti 0 activos, La casa dell'elfo 0 activos.
+
 ### 🎯 «La Mappa del Magistrato Tributario 2027» (mapas de repaso para concursos públicos, por concurso) — Mappe per Concorsi IT · `red-la-mappa-concorsi-it` · 2026-12-07 (tarde) · sesión IT
 - **Qué es:** mapas visuales de repaso por concurso («La Mappa del Magistrato Tributario 2027», «Agente Immobiliare 2027»; hermanas: ASL, SNA, OCF, «il programma in 142 mappe»). Formato (PDF/ebook) y precio no verificados.
 - **Por qué es ganador:** cohorte 11/25 con 7+ d (25 = total; un solo page_id 1305895875950801) · tanda 11-11 de 10 ads sigue viva a ≈ 26 d (hace 12 d estaba 0/50 con todo ≤ 3,4 d) · 4 fechas de creación (11-11, 11-29, 12-02, 12-06), operador vivo · red clon que escala: página hermana con 35 ads de hoy.
