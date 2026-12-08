@@ -2745,6 +2745,8 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+EU 2026-12-08: nada que pase la vara; se barrió woodworking plans pdf, DIY furniture plans, shed plans, garage workshop plans (US) + marcenaria BR, falegnameria IT, menuiserie FR, tâmplărie RO. Señales: Creek and Chisel ≥20/50 piso (ya con tarjeta, sigue con tandas nuevas); Xapima WoodWorking Plans 0/12 y Prodigital 0/3 (lanzamientos del 12-07/08, re-medir ~12-12); WoodCarrito BR 22/22 (señal para BR); Aprende en Casa «100 projetos de carpintaria» apagada en IT/RO.
+
 
 ### 🎯 240 Visual Nursing Study Sheets (fichas visuales de enfermería, PDF) — Digital Box US · `fabricas-atlas-visual-labdigital-us` · 2026-12-07 · sesión EU
 - **Qué es:** pack digital de «240 fichas visuales de enfermería» (una condición por página; sepsis, cetoacidosis, triaje), en inglés, USD; precio no visible en el copy.

@@ -479,3 +479,5 @@
 
 ## [2026-12-07] caza-auto | MX B kits-psicologos-plantillas-mx (tarde) → 1 candidato a bandeja
 ## [2026-12-07] caza-auto | CO B teoria-musical-visual-guias (tarde) → 0 candidatos a bandeja
+
+## [2026-12-08] caza-auto | EU B planos-carpinteria-creek-and-chisel-us → 0 candidatos a bandeja
