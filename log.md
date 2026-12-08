@@ -487,3 +487,4 @@
 ## [2026-12-08] caza-auto | FR A huella — → 2 candidatos a bandeja
 ## [2026-12-08] caza-auto | RO B apagon-stiinta-bunicilor-ro → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | MX C operadores → 0 candidatos a bandeja
+## [2026-12-08] caza-auto | CO A huella → 0 candidatos a bandeja

@@ -2413,6 +2413,13 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+CO 2026-12-08 (mañana, A huella): nada que pase la vara; se barrió acceso inmediato PDF, WhatsApp PDF, guía paso a paso COP, plantillas Excel/Canva, planner, fichas, ebook, kit digital, checklist y 24 conteos por page_id.
+
+**Señales del día CO (mañana, A huella):**
+- Motrix (p. 668830276310176): 27/49 con 7+ d pero catálogo mezclado (físicos); hoy 8 ads «Cada libro de la Biblia en 1 página» (pack bíblico): re-medir ~12-15.
+- Crece Contigo 5/11 («Guía de los 7 Rayos», COP), EducaNet 4/10 ($13.000, «recibes primero por WhatsApp»), Lola Sánchez IA Docentes 4/9 (USD): bajo la vara.
+- Planner Hoy Solo 3 (ya conocido): 13 activos, ad más viejo ≈ 7 d; re-medir ~12-10. Maestro del Fogón 50 piso y Finca Productiva 19: tanda única del 12-05 (cursos de oficios $12.000).
+
 CO 2026-12-07 (tarde): nada que pase la vara; se barrió guitarra clásica, saxofón, trompeta, teoría musical, acordeón, armónica, violonchelo (Tus Clases De Guitarra 14/26 es membresía ya descartada; Acordes en Claro ≥50 piso pero 0 con 7+ d).
 
 
