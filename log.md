@@ -494,3 +494,4 @@
 ## [2026-12-08] caza-auto | FR B fiches-concours-memofiches-fr (tarde) → 1 candidato a bandeja
 ## [2026-12-08] caza-auto | RO B manuale-biblioteca-nova-skills-ro (tarde) → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | MX B cuadernillo-personalizado-ninos-mx (tarde) → 1 candidato a bandeja
+## [2026-12-08] caza-auto | CO B packs-concurso-docente-co (tarde) → 2 candidatos a bandeja

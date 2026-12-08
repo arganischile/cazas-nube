@@ -2461,6 +2461,29 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Kit Visual Concurso Docente / Mapa de la Procuraduría (mapas de estudio en PDF) — Maestro del Temario CO · `packs-concurso-docente-co` · 2026-12-08 · sesión CO (tarde)
+- **Qué es:** kit de mapas visuales del temario del concurso docente (y «El Mapa de la Procuraduría 2027») · «Desde $ 19.900 COP · pago único», «Pack Completo · 3 bonos»; formato PDF presumido, no verificado.
+- **Por qué es ganador:** cohorte 15/28 activos con 7+ d (ad más viejo ≈ 24,7 d) · 11 fechas de creación, último 12-07 (operador vivo) · un solo page_id · ancla de precio «$ 355.000 o $ 19.900: haga la cuenta» · 0 en BR/PT/IT/FR/RO.
+- **Qué hacer:** fuente CO: llevar el molde «todo el temario del concurso en mapas, 31/51 días» a un examen público local de BR/PT/IT/FR/RO (cuidado: BR ya tiene varios operadores de mapas de concurso); ángulo: contraste contra la preparación presencial + bonos.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1434001323126723
+- **Landing:** embudo no verificado desde la nube: verificar en la PC (que entregue PDF y no plataforma/app) antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+### 🎯 Resúmenes del concurso docente y de la Procuraduría — Resúmenes Acelerados CO · `packs-concurso-docente-co` · 2026-12-08 · sesión CO (tarde)
+- **Qué es:** resúmenes de estudio para el concurso docente y el de la Procuraduría, CTA «QUIERO LOS RESÚMENES…» (probable cierre por WhatsApp/Messenger); precio y formato n/i.
+- **Por qué es ganador:** cohorte 15/48 activos con 7+ d (ad más viejo ≈ 13,6 d) · ≥ 7 fechas de creación, último 12-07 · un solo page_id · 2 SKUs (Docente y Procuraduría) · 0 en BR/PT/IT/FR/RO.
+- **Qué hacer:** si en la PC se confirma que entrega PDF, modelar «resúmenes por concurso» con el mismo cierre (arbitraje de embudo: landing a 3-4× el precio); mismo público que Maestro del Temario e Imperio Digital (ya con tarjeta), distinto molde.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1450425171489936
+- **Landing:** WA: ficha reconstruida · vende: resúmenes de concurso (docente / Procuraduría) · precio dicho: n/i · no se sabe: formato, precio, bonos, teléfono · escalera: n/e.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día CO (tarde, B perforar):**
+- Imperio Digital (p. 1063181760202096, ya con tarjeta 11-20): bajó a 9/13 con 7+ d; sin tanda desde 12-05; re-medir ~12-12.
+- Mapas de la Carrera (p. 1472738682589061): 3/28, ola de 12-06/07 (Ley 675, PIAR, Psicología, Estadística; mismo molde que Maestro del Temario); re-medir ~12-12.
+- Hamilton Colombia (p. 260070050769660) 0/12 (simulacro por capítulos, ≤ 7 d); TuempleoPublico.co 2/7 («475+ preguntas y 21+ PDF por $28.900»); Ready Kits Club 2/12 (suscripción US$ 12,90, app de práctica): bajo la vara.
+
 CO 2026-12-08 (mañana, A huella): nada que pase la vara; se barrió acceso inmediato PDF, WhatsApp PDF, guía paso a paso COP, plantillas Excel/Canva, planner, fichas, ebook, kit digital, checklist y 24 conteos por page_id.
 
 **Señales del día CO (mañana, A huella):**
