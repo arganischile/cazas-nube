@@ -1923,6 +1923,11 @@ RO 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda RO venc
 RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda RO; nada que pase la vara.
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
+MX 2026-12-08: nada que pase la vara; modo C, se re-midieron Tus Clases Online, Negocio en Regla, Inspección Lista, Pixelpack, Mapaclpladder, Axo y Yo, Mundo Digital y PlantillasPremium (todos con tarjeta previa o sin cohorte).
+
+**Señales del día MX 2026-12-08**
+- Pixelpack 35/38 (tarjeta previa; sin ad nuevo desde ~12-04 salvo 3; USD 9,99); Mapaclpladder 32/50 piso (72 est., 18 ads de ≤ 3 d; bajó de 40); Axo y Yo 18/30 (12 ads nuevos 12-06/07, MXN $99-149; baja de 23/26); PlantillasPremium 14/14 (sin ads nuevos desde ~12-01); Mundo Digital 0 activos (apagó los 18).
+- Negocio en Regla 5/21 (bajó de 10/41: apagó ≈ 20 ads; hoy 8 de ≤ 5 d, SKU único «carpeta de seguridad e higiene», USD); Inspección Lista 0/10 (≤ 6 d; cruzan 7 d desde 12-09); Tus Clases Online 0/50 piso (187 est., todo ≤ 2,8 d, tanda navideña/recetas: rotación sin cohorte).
 
 ### 🎯 Plantillas editables por profesión (psicólogos y otras) — Cer Solutions MX · `kits-psicologos-plantillas-mx` · 2026-12-07 · sesión MX (tarde)
 - **Qué es:** packs de «plantillas editables para <profesión>» (psicólogos, farmacias, ferreterías «+250 plantillas 50 % OFF», agentes de seguros), USD; precio y formato exacto no verificados (¿posts de redes en Canva o formatos de consultorio?).
