@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-08: nada que pase la vara; se barrió fichas/atividades de alfabetização y educación especial (BR/PT). Señales del día BR: Aprender em casa 21/33 en PT (ya tarjeta, sigue con 12 ads nuevos); Mundo Do Saber Kids 5/11; Profe Pack PT 5/5 (USD); Maria Figueiredo 0/10 (≤ 5 d), Alfabetiza AÍ 0/11 (≤ 2 d): re-medir ~12-12.
+
 ### 🎯 Cartilhas visuais de saúde (XABCDE do Trauma · Espirometria +40 mapas) — Cartilhas visuais (p. 1139907819209061) BR · `planilhas-fisioterapia-mapas-visuais-br` · 2026-12-07 · sesión BR
 - **Qué es:** cartillas/mapas visuales en PDF para profesionales y estudiantes de salud («Cartilha visual do XABCDE DO TRAUMA», «Espirometria em +40 Mapas Visuais»); precio no verificado (hermano Mapas Visuais & ilustrados vende en ~R$ 10-20).
 - **Por qué es ganador:** cohorte 10/17 con 7+ d (ads desde ≈ 2026-10-29, 8 fechas de creación distintas, el último creado el 12-05; ≈ 38 d de longevidad); SKU nuevo (Espirometria) lanzado esta semana = operador vivo; PT ALL = 0.
