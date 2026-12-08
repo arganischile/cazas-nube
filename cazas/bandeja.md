@@ -26,6 +26,8 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+BR 2026-12-08 (tarde): nada que pase la vara; se barrió redação (modelos, repertório, proposta de intervenção, OAB, nota 1000, argumentos prontos, kit ENEM 2027, discursiva [0 ACTIVE/ALL], conectivos, produção textual) en BR + PT. Señales del día BR: Amanda Redação 12/12 (ya tarjeta; bajó de 15/21, sin ads nuevos desde 11-30); Profthiagoauditor 14/16 (prof. con nombre, marca personal probable); Tomás López 10/10 y Michele Araújo 10/10 = posibles zombis (último ad > 49 d); Instituto Carlos André 20/20 tanda única de cursos; Método de Redação Pronta 1/10 (re-medir ~12-10); Nota de Corte 3/6 (Kit UNESP 2027, re-medir ~12-12). Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 BR 2026-12-08: nada que pase la vara; se barrió fichas/atividades de alfabetização y educación especial (BR/PT). Señales del día BR: Aprender em casa 21/33 en PT (ya tarjeta, sigue con 12 ads nuevos); Mundo Do Saber Kids 5/11; Profe Pack PT 5/5 (USD); Maria Figueiredo 0/10 (≤ 5 d), Alfabetiza AÍ 0/11 (≤ 2 d): re-medir ~12-12.
 
 ### 🎯 Cartilhas visuais de saúde (XABCDE do Trauma · Espirometria +40 mapas) — Cartilhas visuais (p. 1139907819209061) BR · `planilhas-fisioterapia-mapas-visuais-br` · 2026-12-07 · sesión BR
