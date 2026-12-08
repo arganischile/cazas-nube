@@ -1000,6 +1000,30 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «31 histoires kamishibaï + 248 planches» (teatro de papel japonés para imprimir) — Ludo Kids · FR · `kamishibai-imprimible-ludo-kids-fr` · 2026-12-08 · sesión FR
+- **Qué es:** 31 cuentos en formato kamishibaï (el teatrito de papel japonés) con 248 láminas para imprimir y contar en clase o en casa. El copy dice «dès 5 €» y «31 histoires + 248 planches pour 5 €». La misma página vende también 25 musicogrammes a 9,90 €. Cuenta en BRL: es un operador brasileño que vende en francés.
+- **Por qué es ganador:** **44 de 50 ads activos en FR tienen 7+ días** (es un piso: hay 95 estimados), todos de un solo page_id. Cerca de 29 son del kamishibaï (tandas del 11-15 al 11-20) y 15 de los musicogrammes (11-25). Hay 6 fechas de creación hasta el 12-03; el ad más viejo entrega desde el 11-16 (≈ 22 d). Página genérica, sin cara.
+- **Qué hacer:** modelarlo tal cual como pack de cuentos kamishibaï nativos con láminas A4 apaisadas y el texto al dorso, para maestras de jardín y madres. Destino: **RO** (sin oferta vista). En **IT** la ventana se está cerrando: Chiara Lombardi lanzó el 12-07 «31 fiabe kamishibai · 16,99 €», la misma oferta, con 1 día de vida. Ángulo: «la classe en silence en 3 minutes». Los musicogrammes ya están en la cola IT (Silvia Moretti).
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1064674326719515&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Verificar en la PC el checkout, el precio real y si son solo PDF. Snapshots: https://www.facebook.com/ads/library/?id=1873810173791594 · https://www.facebook.com/ads/library/?id=4522208851428335 · https://www.facebook.com/ads/library/?id=29767315112874619
+- Score 2/4 provisorio (duplicación ×50 y escalonamiento ✓; precio dicho en el copy, embudo sin ver) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-08-fr-A-huella.md`
+
+### 🎯 «100 cartes visuelles» sobre el trauma (para terapeutas) — Le trauma · FR · `cartes-visuelles-trauma-fr` · 2026-12-08 · sesión FR
+- **Qué es:** 100 tarjetas visuales digitales sobre el trauma psicológico, con acceso inmediato. Por el formato apunta a terapeutas y estudiantes, como PsiOS o Esprit Académique. Precio no visto: hubo un «Black Friday −74 %». Cuenta en USD.
+- **Por qué es ganador:** **12 de 50 ads activos en FR tienen 7+ días** (es un piso: hay 77 estimados), todos de un solo page_id y del mismo SKU (49 de 50 con el título «[100 CARTES VISUELLES] Accès immédiat»). Hay 7 fechas (11-26 → 12-06); el ad más viejo lleva ≈ 12 d y 10 ads del 12-01 cruzan los 7 d hoy. Página genérica, sin cara.
+- **Qué hacer:** hacer el mismo mazo nativo, de 100 tarjetas de un tema por carta (tipos de trauma, síntomas, técnicas de estabilización, frases para la sesión), en PDF para imprimir y para el celular. Destino: **IT**, después **BR/PT**: la página no tiene ads en IT, BR, PT ni RO. Ángulo: «la carte à poser sur la table en séance».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1396189266918590&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Verificar en la PC el precio, el checkout y el contenido. Snapshots: https://www.facebook.com/ads/library/?id=1062759283506575 · https://www.facebook.com/ads/library/?id=893828423821212 · https://www.facebook.com/ads/library/?id=1128312940203471
+- Score 2/4 provisorio (duplicación ×50 y escalonamiento ✓; precio y embudo sin ver) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-08-fr-A-huella.md`
+
+**Señales del día FR (2026-12-08, mañana, A huella):**
+- La Bible de l'Orthodontiste Carlos Mendoza (1291782660694608) **13/20** en FR, USD, 4 fechas (11-27 → 12-06): «La planification qui change tout», «Un plan de traitement en 4 étapes». Pasa el número, pero el nombre de persona y «La formation est faite. Et lundi ?» piden verificar en la PC si es PDF o curso y si hay cara. Re-medir ~12-11.
+- Ola de fábricas BR/LatAm en francés lanzada entre el 12-05 y el 12-08, todavía sin cohorte: Centre Clés Auto France 0/25 (210 fiches clés automobiles), Clara Laurent 0/28, Olivia Parker 0/33, DECO MAGIC KIT 0/18, FullLearn 0/12, Lumi Éditions 0/9. Re-medir ~12-12/15.
+- Savoir & Créativité (1453463587849108) 6/27 (papercraft imprimible «Découpez, pliez, construisez le monde»); Neuropratike 0/7 (orthophonie dès 9,90 €; 3 ads cruzan 7 d mañana).
+- `17 €`, `27 €`, `kit prêt à l'emploi`, `lien de téléchargement` y `systeme.io` son ruido (matcher por número, dropship, short-dramas, coaches).
+
 ### 🎯 «Les 6 étapes du sommeil serein» (método de sueño del bebé) — Dodo Les Petits · FR · `sommeil-bebe-6-etapes-dodo-les-petits-fr` · 2026-12-07 · sesión FR
 - **Qué es:** un método en 6 pasos para que el bebé y el niño chico duerman («6 étapes vers un sommeil serein»). Un ad dice «Toc toc : regarde ce qu'il y a dedans», que sugiere una guía o mini-curso para mostrar por dentro. Formato y precio no vistos. Cuenta en EUR.
 - **Por qué es ganador:** **12 de 23 ads activos en FR tienen 7+ días**, todos de un solo page_id y del mismo SKU. Hay 8 fechas (10-07 → 12-04); el ad más viejo lleva ≈ 61 d. El 12-03/04 sumó una tanda de 11 ads, que cruza los 7 d ~12-10/11. Página genérica, sin nombre de persona.

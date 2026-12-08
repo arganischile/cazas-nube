@@ -484,3 +484,4 @@
 
 ## [2026-12-08] caza-auto | BR B huella-br-aprender-em-casa-pt → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | IT C operadores → 0 candidatos a bandeja
+## [2026-12-08] caza-auto | FR A huella — → 2 candidatos a bandeja
