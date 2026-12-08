@@ -1664,6 +1664,7 @@ FR 2026-11-19 (modo C operadores): nada nuevo que pase la vara; se midieron 11 o
 FR 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda FR vencidos; nada que pase la vara.
 
 <!-- TARJETAS-RO: la sesión RO inserta sus tarjetas del día justo debajo de esta línea -->
+RO 2026-12-08 (tarde): nada que pase la vara; se barrió manuale oficios/service auto/electrician, fișe medicina, jocuri copii (Nova Skills 0 activos, 50 ALL, último ≈ 11-25).
 RO 2026-12-08: nada que pase la vara; se barrió apagón/supraviețuire (9 keywords nativas, Știința Bunicilor 0 activos, «When the Power Goes Out» físico ≈1,2 d).
 ### 🎯 «Manualul abilităților pierdute · 246 de abilități + 2 cărți cadou» — Michael Thompson RO · `libros-pdf-mintea-edu-digital-ro` (barrido lateral: manuales de abilități/supervivencia) · 2026-12-07 tarde · sesión RO
 - **Qué es:** manual digital de «abilități pierdute» (246 abilități de los abuelos: săpun de casă din cenușă, cuțit ascuțit pe piatră, frigider fără curent, metoda plicurilor…) + 2 libros de regalo; creativo «3 cărți la prețul uneia»; USD. Precio y formato (PDF) no verificados.
