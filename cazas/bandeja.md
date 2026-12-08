@@ -1957,6 +1957,20 @@ RO 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda RO venc
 RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda RO; nada que pase la vara.
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 PDFs de fichas para logopedia, TEA y funciones ejecutivas (niños y adolescentes) — Publicaciones Upbility MX · `cuadernillo-personalizado-ninos-mx` (hallazgo lateral) · 2026-12-08 · sesión MX (tarde)
+- **Qué es:** la versión en español de la editorial de la tarjeta FR del 12-01 (Publications de l'Upbility): eBooks y fichas PDF para padres, terapeutas y docentes. Títulos vistos: «206 fichas para construir oraciones», «60 fichas de pensamiento crítico», «10 habilidades sociales, paso a paso», «6 habilidades para la vida cotidiana», guía de lectura de una logopeda, «4 libros en PDF» con ticket Black Friday. Precio no visible por API.
+- **Por qué es ganador:** cohorte MX **40/50 con 7+ d** (piso: la API devuelve 50 y estima ~508 ads), un solo page_id, 5 fechas de creación entre 11-20 y 12-03. Ads de 5,2 d el más nuevo, así que sigue vivo. Editorial, no marca personal. EUR (la moneda no dice el país del operador).
+- **Qué hacer:** modelar un pack de fichas PDF de logopedia/funciones ejecutivas con ángulos de la vida diaria («Cuando no sabe decir lo que siente», «Deja que prepare su mochila solo», «Menos pantallas, más juego en casa»). Es fuente: llevarlo a **BR/PT/IT/RO**; mismo operador que la tarjeta FR, así que juzgarlas juntas y verificar en la PC en qué idiomas corre.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=179640522819200
+- **Landing:** no verificada desde la nube (el copy del ad no viene en la API). Snapshots: https://www.facebook.com/ads/library/?id=1611680897654147 · https://www.facebook.com/ads/library/?id=1689055452592773
+- Score 2/4 (volumen alto, catálogo multi-título, no una sola oferta) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día MX 2026-12-08 (tarde)**
+- Axo y Yo (cuadernillo con su nombre $99-149): sigue siendo el único operador digital del eje; ya con tarjeta, medido en la mañana (18/30).
+- Preescolar Divertido (p. 677718125418156) 4/7, bajo la vara; Libros Mágicos 0/1.
+- Lectura Viva (p. 1432295806628980, «+70 fichas de TCC infantil», USD) 3 ads de 1,2 d; Future Academy (p. 105834021174292, cuento personalizado nieto) 2 ads de ≤ 1 d; Mi Mundo Didáctico (p. 740604129144058) 5 ads de ≤ 1 d: re-medir ~12-16.
+
 MX 2026-12-08: nada que pase la vara; modo C, se re-midieron Tus Clases Online, Negocio en Regla, Inspección Lista, Pixelpack, Mapaclpladder, Axo y Yo, Mundo Digital y PlantillasPremium (todos con tarjeta previa o sin cohorte).
 
 **Señales del día MX 2026-12-08**
