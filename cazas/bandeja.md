@@ -543,6 +543,22 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «100 capolavori da colorare» (PDF imprimible: obras maestras para colorear con números, en casa/clase/con nietos) — Il Giardino delle Intenzioni · `cuadros-diseno-quadri` (hallazgo lateral, arte para colorear) · 2026-12-08 (tarde) · sesión IT
+- **Qué es:** PDF de «100 capolavori da colorare e scoprire» (Monet, Van Gogh «con i numeri»; «Tutto in un unico PDF da stampare»); ángulos: clase («Monet nella tua classe, in tre passi»), pareja («Colorare insieme: una lezione d'arte per due»), «serata senza schermi», regalo, nietos. Precio no verificado.
+- **Por qué es ganador:** cohorte 17/21 con 7+ d (un solo page_id 1405622072626714, ACTIVE, 21 total) · 8+ fechas de creación (11-16, 11-19, 11-23, 12-01, 12-05, 12-07), tanda mayor del 11-19 todavía viva a ≈ 19 d, operador vivo (4 ads de 12-05/07) · USD, factoría de ángulos.
+- **Qué hacer:** verificar en la PC embudo, precio y formato; si es PDF de bajo ticket, modelar «arte para colorear con números» · destino IT (ya corre), FR/PT/RO/BR sin este operador (0 en `colorare i capolavori`; medir con nativas «colorier les chefs-d'œuvre», «colorir obras de arte», «colorat pictură pe numere»). Clon: Mister Shop (p. 1263507180180992) lanzó la misma idea el 12-08 (7 ads de ≤ 1,3 d, «Klimt, Hokusai, Van Gogh – colorando»).
+- **Ads Library:** [IT · Il Giardino delle Intenzioni (1405622072626714)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1405622072626714)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC.
+- ⚠ **Gate a juzgar por el dueño:** un ángulo es «pomeriggi con i nipoti» (actividad con abuelos, cercano al nicho excluido actividades-adulto-mayor), pero el grueso del copy apunta a clase, pareja y familia, no a seniors; el producto es arte para colorear, no actividad terapéutica.
+- Score 3/4 (cohorte ✓, un eje ✓, sin marca personal ✓; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día IT (tarde, 2026-12-08, cuadros-diseno-quadri)**
+- Tableau Studio (p. 1291651387373852): 0/9 con 7+ d, 9 ads idénticos «Progetta i tuoi quadri in 15 minuti» de ≈ 1,2 d (USD; diseñar cuadros, probable app/software); re-medir ~12-16.
+- Mister Shop (p. 1263507180180992): 55 ads ALL, multi-nicho (freezer/recetas = excluido, proteínas, polaco/portugués); arte para colorear 0/7 (≤ 1,3 d, idea copiada de Il Giardino); re-medir ~12-16.
+- Arte in relieve (p. 1483347548185244, quadri materici, «50 modelli + 3 bonus», USD): 0 ACTIVE (≈ 25 ads en ALL de 10-02 a 11-12); cementerio.
+- Studio Quadri (p. 721617357705716) = quadri elettrici (tableros eléctricos): el nodo mezclaba arte con electricidad; nada de «quadri da stampare» en IT (`quadri da stampare pdf` 8 ads, `poster stampabili download` 0, `stampe decorative pareti pdf` 0).
+
 IT 2026-12-08 (mañana, C operadores): nada que pase la vara con tarjeta nueva; se midieron 9 operadores IT por page_id (Maestro Kaito, Acordes en Claro, Lingua Chiara, Giulia Ferraresi, Silvia Moretti, Impulso Digital, Metodo Universitario, Studio Quadri, La casa dell'elfo) + agenda Calistenia Asiática → IT.
 
 **Señales del día IT (mañana, 2026-12-08, C operadores)**

@@ -490,3 +490,4 @@
 ## [2026-12-08] caza-auto | CO A huella → 0 candidatos a bandeja
 ## [2026-12-08] caza-auto | EU B red-mapas-mentais-ingles-us → 1 candidato a bandeja
 ## [2026-12-08] caza-auto | BR B redacao-modelos-prontos-amanda-br → 0 candidatos a bandeja
+## [2026-12-08] caza-auto | IT B cuadros-diseno-quadri (tarde) → 1 candidato a bandeja
