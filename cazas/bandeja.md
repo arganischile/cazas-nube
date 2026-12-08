@@ -2796,6 +2796,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+
+### 🎯 520 Visual Spanish Maps (español para angloparlantes, PDF) — Fluency Mapped US · `mapas-espanol-fluency-mapped-us` · 2026-12-08 (tarde) · sesión EU
+- **Qué es:** pack PDF «520 Visual Spanish Maps · Zero to Speaking» (un mapa = una situación real; ser/estar, por/para, subjuntivo…), en inglés para angloparlantes, USD; el copy dice «520 Spanish Maps for $14.90 · one time».
+- **Por qué es ganador:** cohorte 26/50 piso con 7+ d (est. 71 activos, `limit 50`) de un solo page_id y una sola oferta · ad más viejo ≈ 40 d · tandas de creación 10-30, 11-06, 11-17, 11-23, 12-01 y 12-06 (último ad hace 2,8 d: operador vivo) · página de marca sin persona. Mismo molde ya clonado por Spanish Made Visual (0/14, de 12-03) y Fluent Maps (7/46).
+- **Qué hacer:** modelar el molde «520 mapas A1→C2, una situación por página, $14,90» · ojo: el molde ya corre en IT (Lingua Chiara, Mappe di Spagnolo), FR (Camille Dubois «L'espagnol illustré», La Carte de l'Anglais), RO (Engleza pe Tavă 11/11, C&P 10/10) y BR (José Torres) casi todo en tandas de < 6 d; destino con menos competencia medida: PT con otro idioma (español para portugueses; PT sin operador en esta caza) · ángulo «ser o estar, una página, sin adivinar».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1382560178271800>
+- **Landing:** no disponible (sin URL en el copy; embudo no verificado desde la nube: verificar en la PC formato, precio y checkout antes de decidir).
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día EU (tarde, 2026-12-08)**
+- Maestrías Digitales (p. 1242730725591726): est. 344 activos, 0/50 con 7+ d (todo creado 12-07/08); packs «ALL OF US HISTORY/SCIENCE/MATH/CIVICS IN 100-120 MAPS» + 1.229 Sermon PowerPoints, «$27 instead of $127»; re-medir ~12-15.
+- Zonaebook.pro (p. 858351214021820): 46/50 con 7+ d pero repartidos en SKUs «Teacher Ready» / Atlas (plomería, carpintería, ballet, Fire Service ≈ 4-6 c/u); ningún SKU llega a 10; fábrica multi-SKU.
+- Spanish Made Visual (p. 1456443927546734): 0/14+ (todo 12-03, 5,3 d), cruza 7 d ~12-10; Fluent Maps (p. 1291488517375234) 7/46; Teacher Sarah 0/3 (de 12-06).
 EU 2026-12-08: nada que pase la vara; se barrió woodworking plans pdf, DIY furniture plans, shed plans, garage workshop plans (US) + marcenaria BR, falegnameria IT, menuiserie FR, tâmplărie RO. Señales: Creek and Chisel ≥20/50 piso (ya con tarjeta, sigue con tandas nuevas); Xapima WoodWorking Plans 0/12 y Prodigital 0/3 (lanzamientos del 12-07/08, re-medir ~12-12); WoodCarrito BR 22/22 (señal para BR); Aprende en Casa «100 projetos de carpintaria» apagada en IT/RO.
 
 
