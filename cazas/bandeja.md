@@ -2868,6 +2868,14 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+EU 2026-12-09: nada que pase la vara; se barrió (modo C, conteos por page_id) Skillsheet Books, Fenix Library, Labdigital, Spanish Made Visual, Digital Box, Julie Harper, Methodyco, Zentra Digital y The Kit Library.
+
+**Señales del día EU (mañana, 2026-12-09)**
+- Spanish Made Visual (p. 1456443927546734): 0/15 (todo creado 12-03, 6,0 d); cruza 7 d ~12-10 mañana con ~15 ads: candidato a tarjeta si pasa 10; re-medir 12-10 tarde.
+- Zentra Digital (p. 1105623172639006): 17/50 piso con 7+ d (est. 66), una sola oferta «210/400 Visual Psychopathology Study Sheets» (ya con tarjeta del 12-01).
+- Julie Harper (p. 1249670194904132) 25/50 piso (sube de 15/56) y Methodyco (p. 1513329658523239) 27/50 piso (est. 100): ambos ya con tarjeta, siguen vivos.
+- Fenix Library (p. 1455853117614278): est. 943 activos (era 342), 0/50 piso, todo de hoy (AP Calculus, Film & game scoring); Skillsheet Books 0/50 piso (est. 175, ≈ 5 ads por SKU, ≤ 1,2 d); Labdigital 3/50 piso; Digital Box 13/22 sin cambio (cruzan 6 más ~12-10).
+
 ### 🎯 520 Visual Spanish Maps (español para angloparlantes, PDF) — Fluency Mapped US · `mapas-espanol-fluency-mapped-us` · 2026-12-08 (tarde) · sesión EU
 - **Qué es:** pack PDF «520 Visual Spanish Maps · Zero to Speaking» (un mapa = una situación real; ser/estar, por/para, subjuntivo…), en inglés para angloparlantes, USD; el copy dice «520 Spanish Maps for $14.90 · one time».
 - **Por qué es ganador:** cohorte 26/50 piso con 7+ d (est. 71 activos, `limit 50`) de un solo page_id y una sola oferta · ad más viejo ≈ 40 d · tandas de creación 10-30, 11-06, 11-17, 11-23, 12-01 y 12-06 (último ad hace 2,8 d: operador vivo) · página de marca sin persona. Mismo molde ya clonado por Spanish Made Visual (0/14, de 12-03) y Fluent Maps (7/46).
