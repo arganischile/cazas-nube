@@ -2576,6 +2576,13 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+CO 2026-12-09 (tarde, B perforar ebooks-planet-oficios-co): nada que pase la vara; se barrió `paquete oficio pdf manual paso a paso`, `manual instalación aire acondicionado pdf` (0), `paquete albañilería pdf` (0), `manual electricidad residencial pdf`, `curso plomería gasfitería pdf` (0) + Ebooks Planet ACTIVE 0 (ALL previo 1130 est.).
+
+**Señales del día CO (tarde, B perforar oficios):**
+- Juan Diego El Maestro (p. 1309511375589074): 10/26 activos con 7+ d en CO (COP, 8 fechas de creación 11-09→12-09, tanda nueva de hoy), título único «¡Primero recibe y luego pagas!»; el API no trae el cuerpo: oferta no identificada (aparece con `manual electricidad`/`curso video`; ¿pago contra entrega o PDF?) y nombre con tinte de marca personal → no pasa el gate; verificar en la PC qué vende.
+- Ebooks Planet (p. 717018201488574): 0 ACTIVE en CO; apagó la ola de oficios.
+- Nivel Pro Digital (p. 990571154140447, PEN): 1 ad «Domina los Controles Eléctricos», sin cohorte. Hernan Junior: 1 ad «Manual Técnico Aire Acondicionado Inverter PDF», sin cohorte.
+
 ### 🎯 Pack de +5.000 actividades educativas por US$ 9 (PDF imprimible, primaria/preescolar) — Portal da Pedagogia CO · `hojas-actividades-primaria-anos-iniciais-co` · 2026-12-09 · sesión CO (mañana)
 - **Qué es:** mega-pack de «+5.000 actividades educativas / materiales» para imprimir, «POR SOLO US$ 9» (variante EN «5,000+ activities from just $15»); mismo operador corre «+25 mil materiales por R$10» en BR; formato PDF presumido por el copy, entrega y checkout n/v.
 - **Por qué es ganador:** cohorte 14/25 activos con 7+ d en CO (ad más viejo ≈ 19,2 d; tandas de 11-20 y 11-23 + tanda nueva de 12-08 con 12 ads → operador vivo, 3 fechas de creación) · un solo page_id (1317235804801190) · BR 35 activos, ads desde hace ≈ 55 d · 0 en IT/FR/RO (genéricas).

@@ -515,3 +515,4 @@
 ## [2026-12-09] caza-auto | FR B annee-eveil-prete-assmat-fr (tarde) → 2 candidatos a bandeja
 ## [2026-12-09] caza-auto | RO B nursing-ghiduri-ro (tarde) → 0 candidatos a bandeja
 ## [2026-12-09] caza-auto | MX B esoterismo-pendulo-regarte-mx (tarde) → 1 candidato a bandeja
+## [2026-12-09] caza-auto | CO B ebooks-planet-oficios-co (tarde) → 0 candidatos a bandeja
