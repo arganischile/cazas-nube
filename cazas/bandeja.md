@@ -26,6 +26,17 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 CLP e Ladder Visual 2026 (+200 Mapas Visuais para Automação) — Mapaclpladder (p. 1253942927808210) BR · `mapas-refrigeracao-visual-br` · 2026-12-09 (tarde) · sesión BR
+- **Qué es:** pack de «+200 mapas visuales» en PDF para técnicos de automatización industrial (programar CLP/PLC y lógica ladder); precio no verificado (moneda USD en la biblioteca; hermanos del molde en ~R$ 10-20).
+- **Por qué es ganador:** cohorte 23/25 activos con 7+ d (los otros 2: 5,6 d y 1 d); ≥ 6 fechas de creación (10-15 → 12-09) y 1 ad de hoy = operador vivo; ≈ 55 d de campaña desde ~10-15; un solo SKU repetido; PT/IT/FR/RO ALL = 0.
+- **Qué hacer:** modelar tal cual (mapas visuales de diagnóstico/programación por rubro técnico); destino BR y medir el hueco en PT/IT/FR/RO (cero hoy); mismo molde que Tudo para Eletricista, Cartilhas visuais y Mapas e Guias Visuais.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1253942927808210
+- **Landing:** no disponible en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+- Señales del día BR (2026-12-09 tarde, B refrigeração): **Ofício Masculino · Manuais & Apostilas (p. 1390775214110797) ≈31/34 activos con 7+ d** (≥ 9 fechas de creación, desde ~09-24 hasta 11-23, BRL; títulos solo de estrellas «9.8/10» y «120+ Iscas Artificiais em Mapas Visuais»: oferta/rubro no identificado, multi-tema; verificar en la PC) · **Fundação Refrigeração (p. 1230876866767299) 25/30 activos con 7+ d** (USD, título = nombre de la página «Fundação Refrigeração Residencial», 5 ads nuevos 12-03/04; oferta no identificada: ¿curso en video o PDF?; verificar en la PC) · Diagnóstico Automotivo (p. 1409972375541750) 6/23 («+150 Mapas visuais para Diagnosticar Sem errar» y «150 Diagnósticos de Elétricos e Híbridos», 17 ads de ≤ 4 d; re-medir ~12-13) · Inversor na Mão (p. 1449559251564827) 1/10 («200 mapas visuais de inversor CFW300/CFW500», 8 ads de hoy; re-medir ~12-14) · Manual do Técnico 0/8 (teclados musicales R$ 17,90, ≤ 3 d) · Petterson Henrique 0/7 (manual de diagnóstico de máquina de lavar, ≤ 2 d) · Felipe Almeida ≈0/365 (USD, todo ≤ 5 d, sin título) · Sandro Ferreira 1/2 (split sin vazamento, persona).
+
 ### 🎯 Mapas e Guias Visuais — guía visual «Teste antes de trocar a peça» — Mapas e Guias Visuais (p. 1394868680373327) BR · `huella-br-metodo-eletricista-pro` · 2026-12-09 · sesión BR
 - **Qué es:** guía/mapas visuales en PDF de diagnóstico técnico («Teste antes de trocar a peça»: probar componentes antes de reemplazarlos); precio no verificado (moneda USD en la biblioteca).
 - **Por qué es ganador:** cohorte 20/45 con 7+ d (≥ 12 fechas de creación, 11-19 → 12-01; 17 ads nuevos 12-06→12-09 = operador vivo); un solo SKU repetido; subió de 6/42 (12-01) a 20/45; PT/IT/FR/RO ALL = 0.
