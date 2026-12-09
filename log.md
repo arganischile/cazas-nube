@@ -501,3 +501,5 @@
 ## [2026-12-09] caza-auto | BR C operadores operadores-br → 1 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | IT A huella → 1 candidatos a bandeja
+
+## [2026-12-09] caza-auto | FR B histoires-bibliques-camille-laurent-fr → 0 candidatos a bandeja

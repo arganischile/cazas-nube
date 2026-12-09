@@ -1049,6 +1049,14 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+FR 2026-12-09 (mañana, B histoires-bibliques-camille-laurent-fr): nada que pase la vara; se barrió étude biblique PDF, quiz biblique, journal de prière, activités bibliques enfants, plan de lecture Bible, Jésus enfants PDF, versets bibliques, prières puissantes, catéchèse PDF, dévotionnel femme, activités catholiques imprimables, leçon catéchisme, histoires de la Bible, chrétien PDF (+ IT/BR/RO).
+
+**Señales del día FR (2026-12-09, mañana, B histoires-bibliques-camille-laurent-fr):**
+- Camille Laurent (1407481519105013), ya con tarjeta: sigue 50/50 piso en FR (anatomie ≈ 21, histoires ≈ 19, Jésus 10), pero no lanza un ad desde el 11-16; si no saca nada nuevo, cae del umbral ~12-16.
+- Cementerio cristiano en FR, todos en 0 activos: Semillitas de Fe / Elise M. Fontaine, Carla Pereira y Activaplay («+120 Ressources Pour Enseigner la Messe»), Le Quotidien de la Foi, Grandir dans la Foi, Le Havre de Foi y Ellise.
+- El molde bíblico infantil está vivo en IT: Martina Rossi «+1.000 storie bibliche illustrate» (mismo timestamp de creación que Camille Laurent), Laura Mendonça «100 attività bibliche 9,97 €», Gabriele Esposito, La Bibbia da Costruire y Mariana Williams. Le corresponde a la sesión IT.
+- Lanzamientos FR sin cohorte, a re-medir ~12-14: Graines de Foi «150 petits mots de Noël + 200 versets» 0/5 y Nathan West «La Bible illustrée pour enfants» 0/4.
+
 ### 🎯 «Polizia Locale in 120 Schede Visuali» y otros SKUs de concursos y exámenes — Guias Práticos · IT · `fiches-concours-memofiches-fr` · 2026-12-08 (tarde) · sesión FR
 - **Qué es:** una fábrica de «schede visuali» (fichas visuales) para concursos y exámenes en italiano. Vende Polizia Locale en 120 fichas, Istruttore Amministrativo, la verificación final de ASO (asistente dental) y la patente nautica. El copy es de problema: «le norme ti si confondono in testa?». Formato probable: PDF. Precio no visto. Cuenta en USD; el nombre de la página es portugués (operador brasileño). Es el mismo molde que Mémofiches en FR («120 fiches concours policier»).
 - **Por qué es ganador:** **10 de 12 ads activos en IT tienen 7+ días**, todos de un solo page_id. Son 4 fechas (11-13, 11-16, 11-24 y 12-03) y el ad más viejo de Polizia Locale lleva ≈ 24,5 d. Ningún SKU pasa de 3 ads con 7+ días: es una fábrica que testea un SKU por semana y apaga rápido (69 ads en ALL, con CQC Merci y otros ya apagados). Página genérica, sin cara.
