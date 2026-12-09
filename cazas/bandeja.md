@@ -554,6 +554,26 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «Le sillabe in 7 giorni» (kit de lectura infantil: método de sílabas en 7 días + familia de materiales) — Laura · Consigli per la famiglia IT · `lectura-sillabe-laura-it` (nodo nuevo) · 2026-12-09 · sesión IT
+- **Qué es:** familia de kits de lectura para niños 5-7 años: «Le sillabe in 7 giorni, 10 minuti al giorno» (≈ 11 ads con 7+ d), más «11 volumi, 220 domande, 7 regali» y «60 storie da leggere»; formato digital/PDF inferido del copy, precio no verificado.
+- **Por qué es ganador:** cohorte 18/42 con 7+ d por creación (15/42 por inicio de entrega), un solo page_id 1319498561255203, total ACTIVE completo (42) · 9 fechas de creación (11-19 → 12-07) y ads de 12-03/07 = operador vivo · USD · mismo molde en RO (Mirela «Silabe în 7 zile», 7 ads ≈ 19 d; Linkia «Citesc singur» ≥ 25 ads ≈ 26 d).
+- **Qué hacer:** verificar en la PC embudo, precio y si «Laura» es marca personal; si es PDF de bajo ticket, modelar «sílabas en 7 días» · destino IT ya corre; FR sin operador de peso (Claire Morel 1 ad), RO ya tiene 2 operadores; BR/PT saturado (kits R$ 9,90-29,90, todos ≤ 9 d). Ángulo: «conoce las letras pero no lee», 10 min por día.
+- **Ads Library:** [IT · Laura · Consigli per la famiglia (1319498561255203)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1319498561255203)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC.
+- ⚠ Multi-SKU: el eje sillabe tiene ≈ 11 con 7+ d, preguntas/volúmenes ≈ 7; el 12-05 se anotó como señal (17/41). Nombre de página con nombre propio: juzgar marca personal en la PC.
+- Score 3/4 (cohorte ✓, un eje ✓ aprox., sin marca personal ✓ por títulos; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día IT (mañana, 2026-12-09, A huella)**
+- Studio Facile (p. 1232011766670582): 0/≥50 piso (est. 545), toda la tanda ≤ 1,5 d «X, con i disegni» / «Sfoglia il libro»; multi-tema, sigue sin eje ≥ 10; re-medir ~12-16.
+- Cassetta del terapeuta (p. 705288162663196): 0/50 piso (est. 153, BRL, «+500 carte sistemiche», mappa energetica/numerologia); 10 ads del 12-07 cruzan 7 d el 12-14; juzgar si es terapia/esoterismo; re-medir ~12-14.
+- Inkora Digital (p. 1342967245572080): tanda nueva del 12-08/09 («Assistente di Studio Odontoiatrico», «Il CNC»), ≤ 1 d; re-medir ~12-11.
+- Linkia (p. 1317513254778382): IT 0/5 (≤ 2 d, «Salviamo Babbo Natale»); RO ≥ 25 ads de ≈ 26 d «Citesc singur» (ALL); misma familia que Laura.
+- Mirela (RO, p. 1475208019007691): «Silabe în 7 zile» 7 ads ≈ 19 d, USD: mismo molde que Laura en RO.
+- Imparo a Leggere Giocando (p. 1446169198570167): 5 ads «Dalle sillabe alle parole» de ≈ 3 d, USD; re-medir ~12-12.
+- Piccola Luce (p. 1526798453847158): 5 ads de kit de Navidad 14,90 €, ≈ 3 d; BimboImparo (p. 463168916889488) 5 historias de Navidad 9,90 €, ≤ 2 d.
+
+
 ### 🎯 «100 capolavori da colorare» (PDF imprimible: obras maestras para colorear con números, en casa/clase/con nietos) — Il Giardino delle Intenzioni · `cuadros-diseno-quadri` (hallazgo lateral, arte para colorear) · 2026-12-08 (tarde) · sesión IT
 - **Qué es:** PDF de «100 capolavori da colorare e scoprire» (Monet, Van Gogh «con i numeri»; «Tutto in un unico PDF da stampare»); ángulos: clase («Monet nella tua classe, in tre passi»), pareja («Colorare insieme: una lezione d'arte per due»), «serata senza schermi», regalo, nietos. Precio no verificado.
 - **Por qué es ganador:** cohorte 17/21 con 7+ d (un solo page_id 1405622072626714, ACTIVE, 21 total) · 8+ fechas de creación (11-16, 11-19, 11-23, 12-01, 12-05, 12-07), tanda mayor del 11-19 todavía viva a ≈ 19 d, operador vivo (4 ads de 12-05/07) · USD, factoría de ángulos.
