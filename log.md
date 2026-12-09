@@ -511,3 +511,4 @@
 ## [2026-12-09] caza-auto | CO B hojas-actividades-primaria-anos-iniciais-co → 1 candidatos a bandeja
 ## [2026-12-09] caza-auto | EU B notas-terapeutas-session-ready-us (tarde) → 1 candidatos a bandeja
 ## [2026-12-09] caza-auto | BR B mapas-refrigeracao-visual-br (tarde) → 1 candidatos a bandeja
+## [2026-12-09] caza-auto | IT B appunti-infermieristica-margot-sinclair-it (tarde) → 1 candidato a bandeja

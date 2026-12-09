@@ -565,6 +565,20 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 «+100 Schede da consultare in 3 secondi» (fichas rápidas de enfermería/clínica, pack digital) — Giulia Ferri IT · `appunti-infermieristica-margot-sinclair-it` · 2026-12-09 (tarde) · sesión IT
+- **Qué es:** pack de «+100 schede» de consulta rápida para estudiantes/profesionales de enfermería, un solo título sostenido en casi todos los ads («da consultare in 3 secondi»). Formato (PDF) y precio inferidos del copy, no verificados; ads en USD.
+- **Por qué es ganador:** cohorte 13/50 con 7+ d por creación y por inicio de entrega (piso: 52 ACTIVE est., 84 ALL; un solo page_id 1424687570730566) · creaciones en ≥ 6 fechas (11-28 → 12-09) y tanda de 19 ads de hoy = operador vivo · primera vez que cruza la vara (el 12-02 y el 12-04 estaba en 0/23 y 0/13, ads ≤ 4 d).
+- **Qué hacer:** modelar tal cual (pack de fichas de una página por tema clínico, precio bajo) · destino IT (ya lo vende), PT/RO/FR con huecos según tarjeta previa del molde nursing visual · ángulo «consultalo en 3 segundos en el tirocinio».
+- **Ads Library:** [IT · Giulia Ferri (1424687570730566)](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&view_all_page_id=1424687570730566)
+- **Landing:** no disponible desde la nube (el ad no trae URL): verificar en la PC qué vende, precio y si «Giulia Ferri» es persona real con cara en el creativo (marca personal: no evidente en los títulos).
+- Score 3/4 (cohorte ✓, molde visto en varios mercados ✓, sin marca personal evidente ✓; embudo n/v) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (zombi descartado: creaciones en ≥ 3 fechas y ads de hoy).
+
+**Señales del día IT (tarde)**
+- Atlante di Farmacologia (p. 1402823649586567): 6-7 ads creados 12-08 + 4 del 12-03; cohorte 0 hoy (≤ 6 d); re-medir ~12-12.
+- Farmacologia Visiva (p. 1520405751160756) 1 ad de 12-08; Studio Facile 1-2 ads; Fenix Library 2 ads; Appuntistudiomedicina 1 ad («3 anni di Infermieristica. Un solo bundle.», EUR): todos < 10.
+- Margot Sinclair: 0 ads activos hoy (antes 8/36 el 12-02). Online Packages «Schede Infermiere Pronte» 1 ad. `concorso infermiere schemi pdf`, `OSS appunti studio`: 0.
+
 ### 🎯 «Le sillabe in 7 giorni» (kit de lectura infantil: método de sílabas en 7 días + familia de materiales) — Laura · Consigli per la famiglia IT · `lectura-sillabe-laura-it` (nodo nuevo) · 2026-12-09 · sesión IT
 - **Qué es:** familia de kits de lectura para niños 5-7 años: «Le sillabe in 7 giorni, 10 minuti al giorno» (≈ 11 ads con 7+ d), más «11 volumi, 220 domande, 7 regali» y «60 storie da leggere»; formato digital/PDF inferido del copy, precio no verificado.
 - **Por qué es ganador:** cohorte 18/42 con 7+ d por creación (15/42 por inicio de entrega), un solo page_id 1319498561255203, total ACTIVE completo (42) · 9 fechas de creación (11-19 → 12-07) y ads de 12-03/07 = operador vivo · USD · mismo molde en RO (Mirela «Silabe în 7 zile», 7 ads ≈ 19 d; Linkia «Citesc singur» ≥ 25 ads ≈ 26 d).
