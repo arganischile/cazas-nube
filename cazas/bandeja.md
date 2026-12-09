@@ -26,6 +26,17 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapas e Guias Visuais — guía visual «Teste antes de trocar a peça» — Mapas e Guias Visuais (p. 1394868680373327) BR · `huella-br-metodo-eletricista-pro` · 2026-12-09 · sesión BR
+- **Qué es:** guía/mapas visuales en PDF de diagnóstico técnico («Teste antes de trocar a peça»: probar componentes antes de reemplazarlos); precio no verificado (moneda USD en la biblioteca).
+- **Por qué es ganador:** cohorte 20/45 con 7+ d (≥ 12 fechas de creación, 11-19 → 12-01; 17 ads nuevos 12-06→12-09 = operador vivo); un solo SKU repetido; subió de 6/42 (12-01) a 20/45; PT/IT/FR/RO ALL = 0.
+- **Qué hacer:** modelar tal cual (mapas visuales de diagnóstico técnico por rubro); destino BR y medir el hueco en PT/IT/FR/RO (cero hoy); mismo molde que Tudo para Eletricista/Cartilhas visuais.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1394868680373327
+- **Landing:** no disponible en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir (¿qué rubro: autos, electrónica, electrodomésticos?).
+- Score 3/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+- Señales del día BR (2026-12-09, C operadores): Tudo sobre unhas 0/50 piso (est. 130, todo 12-04→12-07; relanzó) · Rafael Piano Fácil ≈26/50 piso (ya con tarjeta; 24 ads de 12-04/05 cruzan 7 d hoy-mañana) · Cartilhas visuais 10/16 (ya con tarjeta, sin ad nuevo desde 12-05) · Tudo para Eletricista 10/28 (ya con tarjeta; 10 ads nuevos hoy) · Guia dos Benefícios Sociais 6/6 (<10) · Calistenia/Ryu no medido.
+
 BR 2026-12-08 (tarde): nada que pase la vara; se barrió redação (modelos, repertório, proposta de intervenção, OAB, nota 1000, argumentos prontos, kit ENEM 2027, discursiva [0 ACTIVE/ALL], conectivos, produção textual) en BR + PT. Señales del día BR: Amanda Redação 12/12 (ya tarjeta; bajó de 15/21, sin ads nuevos desde 11-30); Profthiagoauditor 14/16 (prof. con nombre, marca personal probable); Tomás López 10/10 y Michele Araújo 10/10 = posibles zombis (último ad > 49 d); Instituto Carlos André 20/20 tanda única de cursos; Método de Redação Pronta 1/10 (re-medir ~12-10); Nota de Corte 3/6 (Kit UNESP 2027, re-medir ~12-12). Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 BR 2026-12-08: nada que pase la vara; se barrió fichas/atividades de alfabetização y educación especial (BR/PT). Señales del día BR: Aprender em casa 21/33 en PT (ya tarjeta, sigue con 12 ads nuevos); Mundo Do Saber Kids 5/11; Profe Pack PT 5/5 (USD); Maria Figueiredo 0/10 (≤ 5 d), Alfabetiza AÍ 0/11 (≤ 2 d): re-medir ~12-12.

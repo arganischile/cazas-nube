@@ -497,3 +497,5 @@
 ## [2026-12-08] caza-auto | CO B packs-concurso-docente-co (tarde) → 2 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | EU C operadores → 0 candidatos a bandeja
+
+## [2026-12-09] caza-auto | BR C operadores operadores-br → 1 candidatos a bandeja
