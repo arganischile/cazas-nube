@@ -1074,6 +1074,30 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Toute votre année de maternelle prête dès lundi, dans un seul livre» — L'Année Prête Maternelle · FR · `annee-eveil-prete-assmat-fr` · 2026-12-09 (tarde) · sesión FR
+- **Qué es:** el año completo de maternelle (PS, MS, GS) ya armado, sesión por sesión, para maestras de jardín. Viene en «un seul livre» y como classeur de grande section, con variantes para clases con TPS y para el rol de la ATSEM. Formato probable: PDF. Precio no visto. Cuenta en USD. Es la página hermana de L'Année d'Éveil Prête (tarjeta del 11-27), del mismo operador, pero con otro producto y otro público.
+- **Por qué es ganador:** **16 de 25 ads activos en FR tienen 7+ días**, todos de un solo page_id. Hay 13 fechas de creación (10-31 → 12-08) y el ad más viejo lleva ≈ 38,7 d. Sigue lanzando tandas (12-07 y 12-08). El 11-27 estaba en 7/16. Página genérica, sin cara.
+- **Qué hacer:** modelar tal cual: una «programmation annuelle» de jardín lista para usar, por sección, con el hook «prête dès lundi». Destino: **IT** (scuola dell'infanzia; Maestra Elena ya prueba el mercado a 5 €) o **RO** (grădiniță). En FR el operador corre dos páginas (maternelle y assmat), así que el ángulo nativo es el atajo para la maestra recién nombrada: «Nommée en GS ? Lisez ceci d'abord».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1425721103955559&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Verificar en la PC el precio, el checkout y si es PDF o libro impreso. Snapshots: https://www.facebook.com/ads/library/?id=1791581665285739 · https://www.facebook.com/ads/library/?id=1848286826179154 · https://www.facebook.com/ads/library/?id=1458601405713443
+- Score 2/4 provisorio (duplicación ×25 y escalonamiento ✓; precio y embudo sin ver) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-09-fr-B-annee-eveil-prete-assmat-fr-tarde.md`
+
+### 🎯 «+500 activités pour la maternelle et toute l'année programmée, dès 5 €» — Maestra Elena · FR (+ IT) · `annee-eveil-prete-assmat-fr` · 2026-12-09 (tarde) · sesión FR
+- **Qué es:** un pack de más de 500 actividades de maternelle con la programación del año, a 5 € según el copy. Cuenta en BRL: es un operador brasileño que vende en francés. Corre lo mismo en IT («+500 attività per la scuola dell'infanzia - oggi solo 5 €») y hay un clon en RO a 29,99 lei (Rachel Benneett M.).
+- **Por qué es ganador:** **24 de 35 ads activos en FR tienen 7+ días**, todos de un solo page_id. Son 4 fechas de creación (11-17, 11-20, 12-01 y 12-04) y el ad más viejo lleva ≈ 22,7 d. El 11-30 no pasaba el filtro de operador vivo (2 fechas); con las tandas del 12-01 y del 12-04 ya lo pasa. En IT está en 9/21.
+- **Qué hacer:** modelarlo como pack de entrada barato (5-7 €) de actividades de jardín más una programación anual, con L'Année Prête Maternelle como upsell natural. Destino: **RO** (el clon de Rachel Benneett está en 5/12, la ventana sigue abierta) o **PT**. En **IT** ya está el propio operador. Ángulo: «toute l'année programmée pour le prix d'un café».
+- **Ads Library:** <https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=FR&view_all_page_id=1394028280466352&search_type=page&media_type=all>
+- **Landing:** embudo no verificado desde la nube (la API no trae URL). Verificar en la PC el checkout, el precio real (5 € puede ser el piso con order bumps) y si la página muestra una cara: el nombre de la página es de persona y puede ser marca personal. Snapshots: https://www.facebook.com/ads/library/?id=1651534123041934 · https://www.facebook.com/ads/library/?id=2274723877261707 · https://www.facebook.com/ads/library/?id=1502898871683078
+- Score 2/4 provisorio (duplicación ×35 y escalonamiento ✓; precio dicho en el copy, embudo sin ver; nombre de persona a juzgar) · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube; longevidad por API, snapshot no verificado. Informe: `RAW/cazas-auto/2026-12-09-fr-B-annee-eveil-prete-assmat-fr-tarde.md`
+
+**Señales del día FR (2026-12-09, tarde, B annee-eveil-prete-assmat-fr):**
+- L'Année d'Éveil Prête (1436576162862622), ya con tarjeta: sube a **17/27** en FR (estaba en 10/21). Tiene 14 fechas (11-12 → 12-08) y hooks nuevos: «15 ans de métier», «Extension d'agrément», «Nouvel accueil».
+- Rachel Benneett M. (422138120985987): clon RO de Maestra Elena («Peste 500 de activități pentru grădiniță: azi doar 29,99 lei»), **5/12** con tandas del 11-20 al 12-08 y creativos en griego. Le corresponde a la sesión RO. Re-medir ~12-14.
+- Lanzamientos FR sin cohorte, a re-medir ~12-16: Kids Education (1326505117218602, BRL) «Vos activités de motricité déjà préparées» 0/8 y Mon Ass'Mat (700230426501311) 2/22, con ads sin título (sin oferta clara).
+- `activités d'éveil bébé`, `projet d'accueil assistante maternelle` y `activités 0-3 ans` son ruido puro: novelas, dramas doblados y ocio.
+
 FR 2026-12-09 (mañana, B histoires-bibliques-camille-laurent-fr): nada que pase la vara; se barrió étude biblique PDF, quiz biblique, journal de prière, activités bibliques enfants, plan de lecture Bible, Jésus enfants PDF, versets bibliques, prières puissantes, catéchèse PDF, dévotionnel femme, activités catholiques imprimables, leçon catéchisme, histoires de la Bible, chrétien PDF (+ IT/BR/RO).
 
 **Señales del día FR (2026-12-09, mañana, B histoires-bibliques-camille-laurent-fr):**
