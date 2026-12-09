@@ -2930,6 +2930,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Sistema clínico de materiales para terapia de voz (logopedas) — Adult Voice & Resonance Clinical System US · `notas-terapeutas-session-ready-us` · 2026-12-09 (tarde) · sesión EU
+- **Qué es:** sistema/kit de materiales para terapeutas de voz (worksheets + ruta «del assessment al siguiente paso»: «Stop Rebuilding Every Voice Session», «Turn Assessment Findings Into Treatment»), formato probable PDF/plantillas editables (no confirmado); precio no visible; anuncios en EUR aunque corren en US.
+- **Por qué es ganador:** 22 ads con 7+ d de 30 activos de un solo page_id (conteo completo, no piso) · creados ≈ 14,4 d (11-25/26) con 4+ fechas de creación distintas y tanda nueva de 7 ads entre 12-07 y 12-09 (operador vivo y escalando) · nombre de marca sin cara · una sola oferta, copy en inglés.
+- **Qué hacer:** modelar el molde «kit para el profesional: deja de armar cada sesión desde cero» en nicho de logopedia/foniatría · destino sugerido: IT (logopedisti) / FR (orthophonistes) / BR (fonoaudiólogos) / RO · ángulo: «tu próxima sesión ya está organizada».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=1239610002573947)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC oferta, formato y precio.
+- Score 2/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API (≈ 14 d, no hay ad más viejo).
+
+**Señales del día EU (tarde, 2026-12-09)**
+- Mayra Chacón (p. 1087759584429418): ≥ 35/50 piso con 7+ d, «Top 200 Drugs Simplified · Pharmacology Coloring Book & Study Guide» (EN/ES, tandas ~41-50 d); nombre de persona y posible libro físico: verificar en la PC antes de decidir.
+- Evergreen Counseling Resources (p. 125185153822013): 9/9 con 7+ d (jul→oct, «90 % Off» bundles CBT/IFS); 9 < 10, sin tarjeta.
+- The Clinical Documentation Kit 1 ad, Wise Spreadsheets Shop 1 ad, Saprospace 1, ClearMind 1; `occupational therapy resources bundle` = 0; speech therapy printable: nada modelable (Speech Cube 3, My Speech Shop físico).
+
 EU 2026-12-09: nada que pase la vara; se barrió (modo C, conteos por page_id) Skillsheet Books, Fenix Library, Labdigital, Spanish Made Visual, Digital Box, Julie Harper, Methodyco, Zentra Digital y The Kit Library.
 
 **Señales del día EU (mañana, 2026-12-09)**

@@ -509,3 +509,4 @@
 ## [2026-12-09] caza-auto | MX A huella → 0 candidatos a bandeja
 
 ## [2026-12-09] caza-auto | CO B hojas-actividades-primaria-anos-iniciais-co → 1 candidatos a bandeja
+## [2026-12-09] caza-auto | EU B notas-terapeutas-session-ready-us (tarde) → 1 candidatos a bandeja
