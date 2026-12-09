@@ -1997,6 +1997,14 @@ RO 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda RO venc
 RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda RO; nada que pase la vara.
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
+MX 2026-12-09: nada que pase la vara; se barrió libro digital/descarga inmediata, plantillas Canva, acceso de por vida, planner imprimible, kit imprimible, pack plantillas Excel, fichas imprimibles, ebook pago único + 7 conteos por page_id. Evidencia: API; snapshot y embudo no verificados desde la nube.
+
+**Señales del día MX 2026-12-09**
+- Gestión Profesional con Excel (961233043748737): 8/8 con 7+ d (creación 08-30→12-01, USD, «Descarga tus 48 plantillas»), a 2 de la vara y con solo 8 ads activos; oferta n/i; re-medir ~12-16.
+- Lucía Herrera (1220751484465091): 2/11 (acceso de por vida «desde US$ 5.90, garantía 7 días»); 9 ads cruzan 7 d entre 12-09 y 12-12; re-medir ~12-12.
+- Mente estoica (1375445832328328) 0/50 piso y Mariana Castillo (1484552834721907) 0/50 piso: tandas de ≤ 2,3 d y ≤ 1,2 d (lead magnet gratis / fábrica sin título); Todo Digital (916814288184704) 2/19, ≥ 12 ads de ≤ 1 d con «310 temas de inglés, una hoja por tema»; re-medir ~12-13.
+- Planner Hoy Solo 3 (ya con tarjeta): 5 ads de ~10 d, sin cohorte.
+
 ### 🎯 PDFs de fichas para logopedia, TEA y funciones ejecutivas (niños y adolescentes) — Publicaciones Upbility MX · `cuadernillo-personalizado-ninos-mx` (hallazgo lateral) · 2026-12-08 · sesión MX (tarde)
 - **Qué es:** la versión en español de la editorial de la tarjeta FR del 12-01 (Publications de l'Upbility): eBooks y fichas PDF para padres, terapeutas y docentes. Títulos vistos: «206 fichas para construir oraciones», «60 fichas de pensamiento crítico», «10 habilidades sociales, paso a paso», «6 habilidades para la vida cotidiana», guía de lectura de una logopeda, «4 libros en PDF» con ticket Black Friday. Precio no visible por API.
 - **Por qué es ganador:** cohorte MX **40/50 con 7+ d** (piso: la API devuelve 50 y estima ~508 ads), un solo page_id, 5 fechas de creación entre 11-20 y 12-03. Ads de 5,2 d el más nuevo, así que sigue vivo. Editorial, no marca personal. EUR (la moneda no dice el país del operador).
