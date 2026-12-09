@@ -2047,6 +2047,23 @@ RO 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda RO venc
 RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda RO; nada que pase la vara.
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 «Sistema Automático de Numerología» (+ mapa energético / péndulo en planilla) — Caja del Terapeuta MX · `esoterismo-pendulo-regarte-mx` · 2026-12-09 (tarde) · sesión MX
+- **Qué es:** kit digital para terapeutas: «Ten tu Sistema Automático de Numerología / Numerología Cabalística» y, en la misma página, «Generador del Mapa Energético», «Todo tu análisis con el péndulo en una hoja de cálculo» y «+500 Cartas Sistémicas, 8 barajas + 5 bonos» («listo para imprimir y entregar hoy»). Formato (planilla/PDF) y precio no se ven por API.
+- **Por qué es ganador:** cohorte MX **≥ 67/77** en el SKU de numerología (40 ya contados con 7+ d en los 50 devueltos, y los otros 27 de los 77 son aún más viejos que el más viejo devuelto, de ≈ 18 d); tandas del 11-27, 11-30/12-01, 12-04, 12-06/07 y 12-09 (≥ 5 fechas de creación, la última de hoy: operador vivo). Un solo page_id, página de marca sin persona. Moneda BRL en MX: operador brasileño exportando. Misma oferta que la tarjeta FR del 12-01 (Boîte du Thérapeute, `numerologie-generateur-2027-fr`) y que «Cassetta del terapeuta» IT (0/50, ≤ 2 d): una fábrica en 4+ idiomas, MX es su versión más madura. Estacional: «Mapa del Año 2027», pico dic-ene.
+- **Qué hacer:** modelar el generador/planilla «tu año numerológico 2027» (año personal, ciclos, mapa energético) y el pack de cartas imprimibles para terapeutas; ángulo «tu sistema listo para entregar hoy». Si se hace, se hace ya (estacional). Destino sugerido: **IT / RO / PT / BR** (FR ya tiene tarjeta; BR probablemente ya lo tiene el mismo operador).
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=566944816503112
+- **Landing:** no verificada desde la nube (la API no trae la URL). Snapshots para abrir en la PC: https://www.facebook.com/ads/library/?id=1340802341505132 · https://www.facebook.com/ads/library/?id=1713832000257142 · https://www.facebook.com/ads/library/?id=1630115992116865
+- Score 2/4 (cohorte ≥ 10 con ≥ 5 fechas; fábrica multi-idioma; formato y precio sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día MX 2026-12-09 (tarde, B perforar, esoterismo-pendulo)**
+- Regarte (1342388312284290, ya con tarjeta 11-28): 0/50 piso (est. 178) en lo devuelto, todo ≤ 6,3 d con una tanda nueva por día; los ads maduros quedan fuera del tope de 50; re-medir ~12-16.
+- Pasaporte Literario (1060340227166234): 20/20 con 7+ d (≈ 63 d y 106 d, «Libro de la Sabiduría», «¿Listo para el cambio real?») pero solo 2 fechas de creación y ninguna en 30 d: posible zombi; no pasa. La Isla Mágica (518319738040777): 8/8, bajo la vara. Desbloqueatupoder11 (570925872779880): 4/10, bajo la vara.
+- Colección Terapéutica Premium (703760402823862, BRL): 8/8 ≈ 18 d, mismo molde de numerología que Caja del Terapeuta (página hermana, no suma).
+- Péndulo MX: MundoDigi (1209505222250449) ≤ 1,6 d en lo devuelto (ya en `fabrica-clinica-mundodigi-mx`), Mario Talonia 1 ad; Radiestesia Terapéutica = evento gratis (BRL, ≤ 2,7 d), no producto.
+- Tarot/numerología sueltos: Mapas del Tarot (1313128295215521, BRL) 0/5 («78 visual maps», ≤ 6 d); Nena Tarot 2 ads; Eustaquio Aquino Zetina 4 ads de hoy («Mapa de vida + plan de 30 días»; persona, ignorar); Diario de Sabiduría 1 ad «100 rituales con velas».
+- Evidencia: API; snapshot y embudo no verificados desde la nube.
+
 MX 2026-12-09: nada que pase la vara; se barrió libro digital/descarga inmediata, plantillas Canva, acceso de por vida, planner imprimible, kit imprimible, pack plantillas Excel, fichas imprimibles, ebook pago único + 7 conteos por page_id. Evidencia: API; snapshot y embudo no verificados desde la nube.
 
 **Señales del día MX 2026-12-09**
