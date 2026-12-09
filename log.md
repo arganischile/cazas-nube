@@ -513,3 +513,4 @@
 ## [2026-12-09] caza-auto | BR B mapas-refrigeracao-visual-br (tarde) → 1 candidatos a bandeja
 ## [2026-12-09] caza-auto | IT B appunti-infermieristica-margot-sinclair-it (tarde) → 1 candidato a bandeja
 ## [2026-12-09] caza-auto | FR B annee-eveil-prete-assmat-fr (tarde) → 2 candidatos a bandeja
+## [2026-12-09] caza-auto | RO B nursing-ghiduri-ro (tarde) → 0 candidatos a bandeja
