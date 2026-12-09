@@ -2509,6 +2509,20 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Pack de +5.000 actividades educativas por US$ 9 (PDF imprimible, primaria/preescolar) — Portal da Pedagogia CO · `hojas-actividades-primaria-anos-iniciais-co` · 2026-12-09 · sesión CO (mañana)
+- **Qué es:** mega-pack de «+5.000 actividades educativas / materiales» para imprimir, «POR SOLO US$ 9» (variante EN «5,000+ activities from just $15»); mismo operador corre «+25 mil materiales por R$10» en BR; formato PDF presumido por el copy, entrega y checkout n/v.
+- **Por qué es ganador:** cohorte 14/25 activos con 7+ d en CO (ad más viejo ≈ 19,2 d; tandas de 11-20 y 11-23 + tanda nueva de 12-08 con 12 ads → operador vivo, 3 fechas de creación) · un solo page_id (1317235804801190) · BR 35 activos, ads desde hace ≈ 55 d · 0 en IT/FR/RO (genéricas).
+- **Qué hacer:** fuente CO (el operador es brasileño: BR ya lo tiene, no sirve de destino): llevar el molde «pack gigante de actividades por 9-10 USD, precio-ancla de centavos por actividad» a IT, FR o RO (medir con nativas antes: schede didattiche, fiches d'activités, fișe de lucru); ángulo: cantidad absurda + precio de impulso. Ojo: el mismo operador también anuncia «lojinha digital pronta»/«primera venta sin crear productos» (PLR), verificar si el pack es de terceros.
+- **Ads Library:** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=CO&view_all_page_id=1317235804801190
+- **Landing:** embudo no verificado desde la nube: verificar en la PC (que entregue PDF y el precio real; en 11-23 US figuraba «$15») antes de decidir.
+- Score 3/4 · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API).
+
+**Señales del día CO (mañana, B perforar):**
+- Aprende Jugando en Casa (p. 1411123785421243): 6/19 activos con 7+ d (Montessori «20 actividades + 4 bonos», «5 recursos por $17.900»); sube, re-medir ~12-14.
+- Mentes Brillantes Kids (p. 1095584503634788): 6/12 (WA «Recíbelo gratis hoy», +1595 familias, USD); Mate Jugando 6/6 (150 act. mate US$ 9,90, ads de ≈ 14 d); Aprendo Kids 1/8 (tanda de 8 d): todos < 10.
+- Atividades Anos Iniciais / Notorio Media / Creative Mom Party: 0 activos en CO hoy.
+
 ### 🎯 Kit Visual Concurso Docente / Mapa de la Procuraduría (mapas de estudio en PDF) — Maestro del Temario CO · `packs-concurso-docente-co` · 2026-12-08 · sesión CO (tarde)
 - **Qué es:** kit de mapas visuales del temario del concurso docente (y «El Mapa de la Procuraduría 2027») · «Desde $ 19.900 COP · pago único», «Pack Completo · 3 bonos»; formato PDF presumido, no verificado.
 - **Por qué es ganador:** cohorte 15/28 activos con 7+ d (ad más viejo ≈ 24,7 d) · 11 fechas de creación, último 12-07 (operador vivo) · un solo page_id · ancla de precio «$ 355.000 o $ 19.900: haga la cuenta» · 0 en BR/PT/IT/FR/RO.
