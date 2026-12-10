@@ -2615,6 +2615,15 @@ MX 2026-11-16 (tarde 2): nada que pase la vara; se barrió cuaderno imprimible, 
 MX 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda MX vencidos; nada que pase la vara.
 
 <!-- TARJETAS-CO: la sesión CO inserta sus tarjetas del día justo debajo de esta línea -->
+CO 2026-12-10 (mañana, C operadores): nada que pase la vara; se re-midieron Claridad y Acción, Mini Genios, Recursos Digitales, Mundo de La Costura, Arte en Tus Manos, Edu Digital y Acordes en Claro (todos con tarjeta previa u oferta n/i).
+
+**Señales del día CO (mañana, C operadores):**
+- Arte en Tus Manos (p. 1350045274849539): subió a 44/45 con 7+ d (BRL, 8 SKUs de moldes, 1 ad nuevo 12-09); ya tiene tarjeta del 11-19.
+- Claridad y Acción (p. 771123896085843): 39/50 piso (est. 84), 11 ads nuevos 12-06 de «Workspace» personal; ya tiene tarjeta del 11-18.
+- Mini Genios (p. 739087692611672): 27/27, solo «+1000 ebooks vendidos», sin ad nuevo; oferta n/i (API sin copy ni URL): verificar en la PC. Recursos Digitales (p. 1233128043210260): 14/14, último ad 12-01, oferta n/i.
+- Edu Digital (p. 100629922105479): 11/50 piso (est. 157); +8 ads de «La Pausa Japonesa» cruzan 7 d hoy; SKUs nuevos «Vuelve a elegirte · Libro + 3 regalos» e «Inventor»; ya tiene tarjeta del 11-23.
+- Mundo de La Costura 0/35 (re-lanzó todo 12-08→12-10); Acordes en Claro 0/50 piso (cruza 7 d desde ~12-11).
+
 CO 2026-12-09 (tarde, B perforar ebooks-planet-oficios-co): nada que pase la vara; se barrió `paquete oficio pdf manual paso a paso`, `manual instalación aire acondicionado pdf` (0), `paquete albañilería pdf` (0), `manual electricidad residencial pdf`, `curso plomería gasfitería pdf` (0) + Ebooks Planet ACTIVE 0 (ALL previo 1130 est.).
 
 **Señales del día CO (tarde, B perforar oficios):**

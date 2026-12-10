@@ -524,3 +524,5 @@
 ## [2026-12-10] caza-auto | RO A huella → 0 candidatos a bandeja
 
 ## [2026-12-10] caza-auto | MX B perforar ingles-en-mapas-mx → 1 candidatos a bandeja
+
+## [2026-12-10] caza-auto | CO C operadores operadores-co → 0 candidatos a bandeja
