@@ -576,6 +576,8 @@ BR 2026-11-14: nada que pase la vara; se barrió guia prático pdf, planilha pro
 
 <!-- TARJETAS-IT: la sesión IT inserta sus tarjetas del día justo debajo de esta línea -->
 
+IT 2026-12-10 (mañana): nada que pase la vara; se barrió fumetti/abilità bambini, educazione finanziaria bambini, storie emozioni, regole della casa, paghetta. Señales: red «legge di Murphy a fumetti» (Oops Crew 0/11, La legge di Murphy per bambini 0/18, Mundo Pequeño 0/12; tandas 12-05→12-09, cruzan 7 d ~12-12/13; re-medir 12-13); Familienstark (p. 1309191692280540, «I soldi spiegati ai bambini dai 4 anni», EUR) 0/11, tanda 12-08; Lisa Niles 0/50 piso (libros «3 al prezzo di 1», multi-idioma, probable físico).
+
 ### 🎯 «+100 Schede da consultare in 3 secondi» (fichas rápidas de enfermería/clínica, pack digital) — Giulia Ferri IT · `appunti-infermieristica-margot-sinclair-it` · 2026-12-09 (tarde) · sesión IT
 - **Qué es:** pack de «+100 schede» de consulta rápida para estudiantes/profesionales de enfermería, un solo título sostenido en casi todos los ads («da consultare in 3 secondi»). Formato (PDF) y precio inferidos del copy, no verificados; ads en USD.
 - **Por qué es ganador:** cohorte 13/50 con 7+ d por creación y por inicio de entrega (piso: 52 ACTIVE est., 84 ALL; un solo page_id 1424687570730566) · creaciones en ≥ 6 fechas (11-28 → 12-09) y tanda de 19 ads de hoy = operador vivo · primera vez que cruza la vara (el 12-02 y el 12-04 estaba en 0/23 y 0/13, ads ≤ 4 d).
