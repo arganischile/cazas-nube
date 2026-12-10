@@ -2071,6 +2071,21 @@ RO 2026-11-15: domingo, lint de la cola; sin nodos, operadores ni agenda RO venc
 RO 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda RO; nada que pase la vara.
 
 <!-- TARJETAS-MX: la sesión MX inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Inglés Interactivo (oferta de inglés sin identificar: ¿PDF/libro, curso grabado o app?) — Inglés Interactivo MX · `ingles-en-mapas-mx` (hijo `ingles-interactivo-mx`) · 2026-12-10 · sesión MX
+- **Qué es:** página de marca sin persona visible que vende algo de «inglés interactivo» en MX (USD). Los 30 ads llevan el mismo título, «+de 1345 clientes satisfechos»: no nombra entregable, formato ni precio. Puede ser el molde conocido del eje (mapas/fichas de inglés A1–C2) o un curso/app.
+- **Por qué es ganador:** cohorte MX **13/30 con 7+ d** (30 = total, ACTIVE = ALL; no es piso), un solo page_id, 5 fechas de creación en la cohorte (10 → 17 d) y 12 ads nuevos de hoy: operador vivo. 0 ads en BR/PT/IT/FR/RO (ALL). Longevidad por API, snapshot no verificado.
+- **Qué hacer:** primero verificar en la PC qué vende y a qué precio. Si es PDF/libro de inglés: modelar el entregable y llevarlo a **BR / PT / IT / RO / FR** cambiando el par de idiomas (inglés para italianos, rumanos, etc.; BR/PT ya están saturados con mapas de inglés). Si es curso en vivo o app: descartar con el dueño (fuera de lo que se busca).
+- **Ads Library (MX):** https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=MX&view_all_page_id=1413790835146449
+- **Landing:** embudo no verificado desde la nube: verificar en la PC antes de decidir. Snapshots: https://www.facebook.com/ads/library/?id=2288297445070433 · https://www.facebook.com/ads/library/?id=4328258977308279 · https://www.facebook.com/ads/library/?id=1183372717364752
+- Score 1/4 (volumen y longevidad sí; producto y precio sin verificar) · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube (longevidad por API, snapshot no verificado desde la nube).
+
+**Señales del día MX 2026-12-10**
+- Digital Services (1121252657730555): 10/20 con 7+ d (MXN, «+3000 estudiantes» + «Domina la IA en 7 días»), multi-SKU, probable curso: no pasa; ya visto 5/8 el 11-26.
+- Atril Estudio (1282575998279080): 0/50 piso (362 est.), todo ≤ 4,2 d en lo devuelto; SKU nuevo «220 fichas del DSM-5-TR en mapas»; 2 ads de 7,5 d vistos por keyword; producto de inglés sin identificar.
+- Mapas Mentales (1459342837260295) 0/9 y To Be Simple (1430852573443272) 0/7: «A1–C2» de hoy y de ayer; Profesor Patitas (1163091020220239, MXN) 0/6 de ≤ 2,1 d; re-medir ~12-14.
+- 300 Mapas Mentales (1276104028925482): 4/9; Wordletic (871282156060405) ≥ 50 piso, ≤ 6,8 d, más bien app; Kit de Idiomas (1425534540639320) 5 ads de hoy.
+
 ### 🎯 «Sistema Automático de Numerología» (+ mapa energético / péndulo en planilla) — Caja del Terapeuta MX · `esoterismo-pendulo-regarte-mx` · 2026-12-09 (tarde) · sesión MX
 - **Qué es:** kit digital para terapeutas: «Ten tu Sistema Automático de Numerología / Numerología Cabalística» y, en la misma página, «Generador del Mapa Energético», «Todo tu análisis con el péndulo en una hoja de cálculo» y «+500 Cartas Sistémicas, 8 barajas + 5 bonos» («listo para imprimir y entregar hoy»). Formato (planilla/PDF) y precio no se ven por API.
 - **Por qué es ganador:** cohorte MX **≥ 67/77** en el SKU de numerología (40 ya contados con 7+ d en los 50 devueltos, y los otros 27 de los 77 son aún más viejos que el más viejo devuelto, de ≈ 18 d); tandas del 11-27, 11-30/12-01, 12-04, 12-06/07 y 12-09 (≥ 5 fechas de creación, la última de hoy: operador vivo). Un solo page_id, página de marca sin persona. Moneda BRL en MX: operador brasileño exportando. Misma oferta que la tarjeta FR del 12-01 (Boîte du Thérapeute, `numerologie-generateur-2027-fr`) y que «Cassetta del terapeuta» IT (0/50, ≤ 2 d): una fábrica en 4+ idiomas, MX es su versión más madura. Estacional: «Mapa del Año 2027», pico dic-ene.
