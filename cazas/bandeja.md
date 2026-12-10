@@ -3003,6 +3003,20 @@ CO 2026-11-17: nada que pase la vara; se barrió guía pdf acceso inmediato, pla
 - Hueco mapas mentales en CO: operadores ya presentes (300 Mapas Mentales, Marta Aguirre Oratoria, Isadora Martínez, Aprenda Com Mapas, Visión de águila 0/2, Inglés Con Mucho Vocabulario 0/3), todos en tandas de <4 días: ninguno con cohorte.
 
 <!-- TARJETAS-EU: la sesión EU inserta sus tarjetas del día justo debajo de esta línea -->
+### 🎯 Generadores/planillas de numerología, mapa energético y cartas para terapeutas — Reescrevendo seu Caminho US · `esoterismo-pendulo-regarte-mx` · 2026-12-10 (mañana) · sesión EU
+- **Qué es:** kit digital para terapeutas holísticos: «Sistema de Numerologia Automática/Cabalística», «Gerador do Mapa Energético», «Gerador de Relatório de Reiki», «Mapa do Ano 2027», «Análise com Pêndulo numa Planilha», +500 cartas / 8 baralhos imprimibles; copy en portugués, precio no visible.
+- **Por qué es ganador:** 26 ads con 7+ d de 29 en el término «Numerologia» (piso por page_id; página con ~118 activos US, 334 est. en BR/PT/IT/FR/RO) · tandas de ≈ 31, 25, 21, 11 y 6 d (≥ 6 fechas, operador vivo y escalando) · marca sin cara · misma fábrica que Caja del Terapeuta (MX), Boîte du Thérapeute (FR) y Cassetta del terapeuta (IT): cuarto operador del molde.
+- **Qué hacer:** modelar el molde «generador automático para el terapeuta: tu análisis listo en minutos» · destino sugerido: IT/FR/RO (mercados donde la fábrica ya corre) y BR/PT (origen) · ángulo: «entrega de alto nivel sin armar nada a mano».
+- **Ads Library:** [US](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&view_all_page_id=378526395348946)
+- **Landing:** no disponible desde la nube (la API no trae URL): verificar en la PC formato (planilla/PDF), precio y marca.
+- Evidencia: API; snapshot y embudo no verificados desde la nube · Score 3/4 · Decisión: —
+
+**Señales del día EU (2026-12-10):**
+- Cris Iglesias (p. 103246615891078): 22/47 con 7+ d, «Pedrarias para iniciantes + 200 moldes para bordar», acceso vitalicio, BRL; nombre de página = persona, marca personal sin verificar → sin tarjeta, verificar en la PC.
+- Coleção Terapêutica Premium (p. 702053146325386): 3 ads de ≈ 25 d con el mismo creativo de numerología (hermana de la fábrica; no se suma).
+- Rei do Laboratório (p. 102568438185479): «Manual de Prescrição em Psiquiatria», 3 ads ≥ 41 d, no pasa vara.
+- Laura (p. 896031483590144): «Pablo en Mapas Mentales», 5 ads del 12-10, USD; re-medir ~12-17.
+
 
 ### 🎯 Sistema clínico de materiales para terapia de voz (logopedas) — Adult Voice & Resonance Clinical System US · `notas-terapeutas-session-ready-us` · 2026-12-09 (tarde) · sesión EU
 - **Qué es:** sistema/kit de materiales para terapeutas de voz (worksheets + ruta «del assessment al siguiente paso»: «Stop Rebuilding Every Voice Session», «Turn Assessment Findings Into Treatment»), formato probable PDF/plantillas editables (no confirmado); precio no visible; anuncios en EUR aunque corren en US.
