@@ -26,6 +26,17 @@ histórico.
 
 <!-- TARJETAS-BR: la sesión BR inserta sus tarjetas del día justo debajo de esta línea -->
 
+### 🎯 Mapa do Recenseador · IBGE 2027 — Mapa do Recenseador (p. 1405247959346709) BR · `huella-br-guia-pratico-pdf` · 2026-12-10 · sesión BR
+- **Qué es:** material para candidatos a recenseador del IBGE 2027 (concurso/proceso de contratación); formato (mapa/apostila PDF) y precio **no identificados** (la API solo trae el título «Mapa do Recenseador · IBGE 2027», 3 ads sin título); BRL.
+- **Por qué es ganador:** cohorte 7+ **15 / 31** activos en BR · un solo page_id · 10 fechas de creación (11-26 → 12-10), ads de hoy = operador vivo · sin cara ni persona en el nombre de la página · ≈ 14 d de campaña (nuevo, subiendo).
+- **Qué hacer:** identificar en la PC qué es (¿mapa/guía PDF o curso?) y el precio; si es PDF barato por concurso, modelar «guía visual de concurso por cargo» · destino sugerido: Portugal / Italia (concursos locales; PT sin medir para este eje) · ángulo: un solo SKU de bajo precio antes de la prueba.
+- **Ads Library:** [BR](https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1405247959346709)
+- **Landing:** no disponible en la API; embudo no verificado desde la nube: verificar en la PC antes de decidir.
+- Score 2/4 · escalera n/e · Decisión: —
+- Evidencia: API; snapshot y embudo no verificados desde la nube. Longevidad por API, snapshot no verificado. Riesgo: oferta estacional ligada a un evento (IBGE 2027).
+
+- Señales del día BR (2026-12-10 A huella): Gabi Terapeuta Cristã (p. 131495830051160) 13/27 («150 Roteiros de Aconselhamento Cristão para Casais» + «Curso em Vídeo Mentoras de Fé»; mezcla PDF y curso/persona, no pasa gate) · Silvane Prof (1005303809337904) 10/43, bajó de 19/30 (sigue sin oferta identificada) · Sofia Bellini (1281725115035239) 10/26 USD (títulos solo de estrellas; persona, oferta n/i) · PV ECOM 3/12 (planilha/devocional R$ 19,90; re-medir ~12-17) · Mariana Oliveira 5/8 (+100 Mapas Mentais de Nutrição) · Aprenda SolidCam/Klipper 7/10 (cursos «Aprenda X Completo», fábrica con tandas) · Clube dos Mapas 4/20, Italiano Ilustrado 3/14, Portal7br 4/18 · tandas de hoy sin cohorte: Inglês em 1 Página 0/14, Eliza Antunes 0/15 (guías visuales cabeleireiras), Acervo.Educa 0/21, DuoChunk 0/4, KiCad 0/9, Guia Pronto 0/16 · PT «guia prático pdf»: Fenix Library, Nova Mind, ProfessionalHub, General Digital Educação (USD) todos < 7 d.
+
 ### 🎯 CLP e Ladder Visual 2026 (+200 Mapas Visuais para Automação) — Mapaclpladder (p. 1253942927808210) BR · `mapas-refrigeracao-visual-br` · 2026-12-09 (tarde) · sesión BR
 - **Qué es:** pack de «+200 mapas visuales» en PDF para técnicos de automatización industrial (programar CLP/PLC y lógica ladder); precio no verificado (moneda USD en la biblioteca; hermanos del molde en ~R$ 10-20).
 - **Por qué es ganador:** cohorte 23/25 activos con 7+ d (los otros 2: 5,6 d y 1 d); ≥ 6 fechas de creación (10-15 → 12-09) y 1 ad de hoy = operador vivo; ≈ 55 d de campaña desde ~10-15; un solo SKU repetido; PT/IT/FR/RO ALL = 0.
