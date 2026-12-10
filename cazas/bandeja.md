@@ -1087,6 +1087,16 @@ IT 2026-11-17 (tarde): nada que pase la vara; se barrió atlante visivo, mappe m
 IT 2026-11-15 (tarde): domingo, lint de la cola; sin nodos, operadores ni agenda IT vencidos; nada que pase la vara.
 
 <!-- TARJETAS-FR: la sesión FR inserta sus tarjetas del día justo debajo de esta línea -->
+FR 2026-12-10 (mañana, C operadores): nada que pase la vara; se re-midieron 17 operadores FR (Pretty Little Teacher, Car Station, La fée du budget, FocusDaily, Make you Happy, Camille Laurent, Maju, Fenix Library, Mission parent, Bianca, SkillNova, Mesa Ligera, Kaito Vale, Cartes de Fluidité, Báu do Terapeuta/Terapeuta Moderno, PsiOS, The Pencil Method) + agenda Calistenia (Coach Kaito FR).
+
+**Señales del día FR (2026-12-10, mañana, C operadores):**
+- La fée du budget (387445394447918), ya con tarjeta: **0 activos** en FR (estaba en 19/22 el 12-03). ALL est. 99, último ad 11-27: apagó el Planner 37 €.
+- Camille Laurent (1407481519105013), ya con tarjetas: 50/50 piso (anatomie 24/24, histoires 16/16, Jésus 10/10), pero sin ad nuevo desde 11-16 (24 d). Si no publica antes de ~12-16 pasa a posible zombi.
+- FocusDaily 48/50 piso (2 ads nuevos «budget 2027») y Pretty Little Teacher 21/50 piso (est. 103, tandas de promo 12-04/06), ambos ya con tarjeta: siguen escalando.
+- Make you Happy (822298371243648): el SKU budget llega a 6/6 y el Notion (ya con tarjeta) baja a 3/7. Total 13/19.
+- Kaito Vale (1141489242390653): bajó de 32/32 a 14/14 y no crea ads desde 11-11 (29 d). Oferta sin identificar (títulos vacíos): identificar en la PC.
+- Cartes de Fluidité (1212359138623437), ya con tarjeta: volvió a publicar con 39 ads el 12-06 sobre el mismo SKU «Parle-la»; 11/50 piso.
+- Car Station y Fenix Library re-lanzaron todo (0/11 y 0/50 piso, est. 390; Fenix pasa a Rekordbox/CDJ y titre pro ITS). Maju 0 activos (ALL 569, último 12-05). Coach Kaito Nakamura FR: sigue en 0.
 ### 🎯 «Toute votre année de maternelle prête dès lundi, dans un seul livre» — L'Année Prête Maternelle · FR · `annee-eveil-prete-assmat-fr` · 2026-12-09 (tarde) · sesión FR
 - **Qué es:** el año completo de maternelle (PS, MS, GS) ya armado, sesión por sesión, para maestras de jardín. Viene en «un seul livre» y como classeur de grande section, con variantes para clases con TPS y para el rol de la ATSEM. Formato probable: PDF. Precio no visto. Cuenta en USD. Es la página hermana de L'Année d'Éveil Prête (tarjeta del 11-27), del mismo operador, pero con otro producto y otro público.
 - **Por qué es ganador:** **16 de 25 ads activos en FR tienen 7+ días**, todos de un solo page_id. Hay 13 fechas de creación (10-31 → 12-08) y el ad más viejo lleva ≈ 38,7 d. Sigue lanzando tandas (12-07 y 12-08). El 11-27 estaba en 7/16. Página genérica, sin cara.

@@ -519,3 +519,4 @@
 ## [2026-12-10] caza-auto | EU A huella → 1 candidato a bandeja
 ## [2026-12-10] caza-auto | BR A huella → 1 candidato a bandeja
 ## [2026-12-10] caza-auto | IT B perforar fumetti-abilita-bambini-oops-crew-it → 0 candidatos a bandeja
+## [2026-12-10] caza-auto | FR C operadores → 0 candidatos a bandeja
